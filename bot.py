@@ -1,44 +1,48 @@
-```python
 import os
 import urllib.request
 import urllib.parse
 import xml.etree.ElementTree as ET
-import json
+from html import unescape
 
 TOKEN = os.environ["TELEGRAM_TOKEN"]
 CHAT_ID = os.environ["TELEGRAM_CHAT_ID"]
 
 BUSQUEDAS = [
     "vuelos baratos Buenos Aires enero febrero 2027",
-    "ofertas viajes Argentina verano 2027",
-    "ofertas vuelos Brasil Buenos Aires 2027",
-    "ofertas vuelos Chile Buenos Aires 2027",
-    "paquetes turisticos Brasil verano 2027",
-    "hoteles ofertas Argentina verano 2027",
-    "promociones micros vacaciones Argentina",
-    "ofertas viajes fin de semana largo Argentina",
-    "ofertas turismo Carnaval 2027 Brasil"
+    "vuelos ofertas Brasil Buenos Aires verano 2027",
+    "vuelos baratos Chile Buenos Aires 2027",
+    "ofertas vacaciones Argentina enero febrero 2027",
+    "paquetes turisticos Brasil febrero 2027",
+    "hoteles baratos Argentina verano 2027",
+    "ofertas hoteles Brasil verano 2027",
+    "ofertas turismo Chile verano 2027",
+    "micros ofertas vacaciones Argentina 2027",
+    "ofertas viajes fin de semana largo 2027",
+    "ofertas turismo Carnaval Brasil 2027"
 ]
+
+MAX_RESULTADOS = 15
 
 
 def enviar_telegram(mensaje):
-
     url = f"https://api.telegram.org/bot{TOKEN}/sendMessage"
 
     datos = urllib.parse.urlencode({
         "chat_id": CHAT_ID,
         "text": mensaje,
         "disable_web_page_preview": True
-    }).encode()
+    }).encode("utf-8")
 
-    solicitud = urllib.request.Request(url, data=datos)
+    solicitud = urllib.request.Request(
+        url,
+        data=datos
+    )
 
     with urllib.request.urlopen(solicitud, timeout=30) as respuesta:
         return respuesta.read()
 
 
 def buscar_ofertas(consulta):
-
     parametros = urllib.parse.urlencode({
         "q": consulta,
         "hl": "es-419",
@@ -60,13 +64,12 @@ def buscar_ofertas(consulta):
 
     resultados = []
 
-    for item in raiz.findall(".//item")[:5]:
-
-        titulo = item.findtext("title", "Sin título")
+    for item in raiz.findall(".//item")[:3]:
+        titulo = item.findtext("title", "Sin titulo")
         enlace = item.findtext("link", "")
 
         resultados.append({
-            "titulo": titulo,
+            "titulo": unescape(titulo),
             "enlace": enlace
         })
 
@@ -74,42 +77,52 @@ def buscar_ofertas(consulta):
 
 
 def main():
-
-    enviar_telegram(
-        "✈️ OFERTAS VIAJERAS\n"
-        "Iniciando búsqueda de promociones.\n"
-        "🇦🇷 Argentina | 🇧🇷 Brasil | 🇨🇱 Chile"
-    )
-
-    total = 0
+    ofertas = []
+    enlaces_vistos = set()
+    errores = 0
 
     for consulta in BUSQUEDAS:
-
         try:
-            ofertas = buscar_ofertas(consulta)
+            resultados = buscar_ofertas(consulta)
 
-            for oferta in ofertas:
+            for oferta in resultados:
+                enlace = oferta["enlace"]
 
-                mensaje = (
-                    "🌎 POSIBLE OFERTA DE VIAJE\n\n"
-                    + oferta["titulo"]
-                    + "\n\n🔗 Consultar publicación:\n"
-                    + oferta["enlace"]
-                )
-
-                enviar_telegram(mensaje)
-                total += 1
+                if enlace and enlace not in enlaces_vistos:
+                    enlaces_vistos.add(enlace)
+                    ofertas.append(oferta)
 
         except Exception as error:
-            print("Error en búsqueda:", consulta, error)
+            print("Error:", consulta, error)
+            errores += 1
 
-    enviar_telegram(
-        f"✅ Búsqueda finalizada.\n"
-        f"Publicaciones encontradas: {total}\n"
-        f"Próxima búsqueda según programación."
+    mensaje = "✈️ OFERTAS VIAJERAS\n"
+    mensaje += "🇦🇷 Argentina | 🇧🇷 Brasil | 🇨🇱 Chile\n\n"
+    mensaje += "📅 Búsqueda: enero y febrero 2027\n"
+    mensaje += "🏖️ También buscamos fines de semana largos.\n\n"
+
+    if ofertas:
+        mensaje += "🔎 PUBLICACIONES ENCONTRADAS:\n\n"
+
+        for numero, oferta in enumerate(
+            ofertas[:MAX_RESULTADOS], start=1
+        ):
+            mensaje += (
+                f"{numero}. {oferta['titulo']}\n"
+                f"🔗 {oferta['enlace']}\n\n"
+            )
+    else:
+        mensaje += "No se encontraron publicaciones.\n\n"
+
+    mensaje += (
+        f"📊 Total de publicaciones: {len(ofertas)}\n"
+        f"⚠️ Búsquedas con error: {errores}\n\n"
+        "ℹ️ Publicaciones para consultar. "
+        "Los precios deben verificarse antes de reservar."
     )
+
+    enviar_telegram(mensaje)
 
 
 if __name__ == "__main__":
     main()
-```
