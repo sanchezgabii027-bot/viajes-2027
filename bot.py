@@ -25,21 +25,45 @@ MAX_RESULTADOS = 15
 
 
 def enviar_telegram(mensaje):
+
     url = f"https://api.telegram.org/bot{TOKEN}/sendMessage"
 
-    datos = urllib.parse.urlencode({
-        "chat_id": CHAT_ID,
-        "text": mensaje,
-        "disable_web_page_preview": True
-    }).encode("utf-8")
+    limite = 3500
 
-    solicitud = urllib.request.Request(
-        url,
-        data=datos
-    )
+    partes = []
 
-    with urllib.request.urlopen(solicitud, timeout=30) as respuesta:
-        return respuesta.read()
+    while len(mensaje) > limite:
+
+        corte = mensaje.rfind("\n", 0, limite)
+
+        if corte == -1:
+            corte = limite
+
+        partes.append(mensaje[:corte])
+        mensaje = mensaje[corte:].lstrip()
+
+    if mensaje:
+        partes.append(mensaje)
+
+    for parte in partes:
+
+        datos = urllib.parse.urlencode({
+            "chat_id": CHAT_ID,
+            "text": parte,
+            "disable_web_page_preview": True
+        }).encode("utf-8")
+
+        solicitud = urllib.request.Request(
+            url,
+            data=datos
+        )
+
+        with urllib.request.urlopen(
+            solicitud,
+            timeout=30
+        ) as respuesta:
+
+            print("Mensaje enviado correctamente")
 
 
 def buscar_ofertas(consulta):
