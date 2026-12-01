@@ -6,14 +6,20 @@ import urllib.parse
 TOKEN = os.environ["TRAVELPAYOUTS_TOKEN"]
 
 DESTINOS = {
-    "AR": "ARGENTINA",
-    "BR": "BRASIL",
-    "CL": "CHILE"
+    "COR": "Cordoba",
+    "MDZ": "Mendoza",
+    "SLA": "Salta",
+    "BRC": "Bariloche",
+    "IGR": "Iguazu",
+    "FLN": "Florianopolis",
+    "GIG": "Rio de Janeiro",
+    "GRU": "Sao Paulo",
+    "SCL": "Santiago de Chile",
+    "PMC": "Puerto Montt",
+    "CJC": "Calama"
 }
 
-for codigo, pais in DESTINOS.items():
-
-    print("\nPAIS:", pais)
+for codigo, nombre in DESTINOS.items():
 
     parametros = urllib.parse.urlencode({
         "currency": "usd",
@@ -34,10 +40,7 @@ for codigo, pais in DESTINOS.items():
 
     solicitud = urllib.request.Request(
         url,
-        headers={
-            "X-Access-Token": TOKEN,
-            "Accept": "application/json"
-        }
+        headers={"X-Access-Token": TOKEN}
     )
 
     try:
@@ -49,28 +52,23 @@ for codigo, pais in DESTINOS.items():
                 respuesta.read().decode("utf-8")
             )
 
-        print("API EXITOSA:", datos.get("success"))
+        print("\nDESTINO:", nombre)
 
         for vuelo in datos.get("data", []):
 
             ida = vuelo.get("depart_date", "")
             vuelta = vuelo.get("return_date", "")
 
-            if ida.startswith(("2027-01", "2027-02")):
-
-                if vuelo.get("actual") is True:
-
-                    print(
-                        vuelo.get("origin"),
-                        "->",
-                        vuelo.get("destination"),
-                        "PRECIO USD:",
-                        vuelo.get("value"),
-                        "IDA:",
-                        ida,
-                        "VUELTA:",
-                        vuelta
-                    )
+            if (
+                ida.startswith(("2027-01", "2027-02"))
+                and vuelo.get("actual") is True
+                and vuelta
+            ):
+                print(
+                    "PRECIO USD:", vuelo.get("value"),
+                    "| IDA:", ida,
+                    "| VUELTA:", vuelta
+                )
 
     except Exception as error:
-        print("ERROR:", pais, error)
+        print("ERROR:", nombre, error)
