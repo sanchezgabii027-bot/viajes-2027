@@ -8,17 +8,16 @@ TOKEN = os.environ["TELEGRAM_TOKEN"]
 CHAT_ID = os.environ["TELEGRAM_CHAT_ID"]
 
 BUSQUEDAS = [
-    "vuelos baratos Buenos Aires enero febrero 2027",
-    "vuelos ofertas Brasil Buenos Aires verano 2027",
-    "vuelos baratos Chile Buenos Aires 2027",
-    "ofertas vacaciones Argentina enero febrero 2027",
-    "paquetes turisticos Brasil febrero 2027",
-    "hoteles baratos Argentina verano 2027",
-    "ofertas hoteles Brasil verano 2027",
-    "ofertas turismo Chile verano 2027",
-    "micros ofertas vacaciones Argentina 2027",
-    "ofertas viajes fin de semana largo 2027",
-    "ofertas turismo Carnaval Brasil 2027"
+    "viajes baratos para dos personas Argentina enero 2027",
+    "paquetes para dos personas Brasil febrero 2027",
+    "vuelos y hotel para dos personas Buenos Aires Brasil",
+    "viajes económicos para dos personas Chile 2027",
+    "paquetes turísticos dos personas menos de 1000000 pesos",
+    "ofertas vacaciones dos personas enero febrero 2027",
+    "escapadas económicas dos personas fin de semana largo 2027",
+    "ofertas Carnaval 2027 dos personas Brasil",
+    "hotel y transporte para dos personas Argentina 2027",
+    "promociones viajes pareja verano 2027"
 ]
 
 MAX_RESULTADOS = 15
