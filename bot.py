@@ -119,15 +119,15 @@ def main():
             print("Error:", consulta, error)
             errores += 1
 
-   mensaje = (
-    "✈️ OFERTAS VIAJERAS\n"
-    "👥 Viajes para 2 personas\n"
-    "💰 Presupuesto máximo: $1.000.000 ARS TOTAL\n"
-    "🏨 Transporte + alojamiento\n"
-    "🇦🇷 Argentina | 🇧🇷 Brasil | 🇨🇱 Chile\n"
-    "📅 Enero y febrero 2027\n"
-    "🏖️ Fines de semana largos\n\n"
-)
+    mensaje = (
+        "✈️ OFERTAS VIAJERAS\n"
+        "👥 Viajes para 2 personas\n"
+        "💰 Presupuesto máximo: $1.000.000 ARS TOTAL\n"
+        "🏨 Transporte + alojamiento\n"
+        "🇦🇷 Argentina | 🇧🇷 Brasil | 🇨🇱 Chile\n"
+        "📅 Enero y febrero 2027\n"
+        "🏖️ Fines de semana largos\n\n"
+    )
 
     if ofertas:
         mensaje += "🔎 PUBLICACIONES ENCONTRADAS:\n\n"
@@ -145,8 +145,7 @@ def main():
     mensaje += (
         f"📊 Total de publicaciones: {len(ofertas)}\n"
         f"⚠️ Búsquedas con error: {errores}\n\n"
-        "ℹ️ Publicaciones para consultar. "
-        "Los precios deben verificarse antes de reservar."
+        "ℹ️ Precios pendientes de verificación."
     )
 
     enviar_telegram(mensaje)
