@@ -2,72 +2,75 @@ import os
 import json
 import urllib.request
 import urllib.parse
-import urllib.error
 
 TOKEN = os.environ["TRAVELPAYOUTS_TOKEN"]
 
-parametros = urllib.parse.urlencode({
-    "currency": "usd",
-    "period_type": "year",
-    "page": 1,
-    "limit": 30,
-    "origin": "BUE",
-    "show_to_affiliates": "true",
-    "sorting": "price",
-    "trip_class": 0
-})
+DESTINOS = {
+    "AR": "ARGENTINA",
+    "BR": "BRASIL",
+    "CL": "CHILE"
+}
 
-url = (
-    "https://api.travelpayouts.com/v2/prices/latest?"
-    + parametros
-)
+for codigo, pais in DESTINOS.items():
 
-solicitud = urllib.request.Request(
-    url,
-    headers={
-        "X-Access-Token": TOKEN,
-        "Accept": "application/json"
-    }
-)
+    print("\nPAIS:", pais)
 
-try:
-    with urllib.request.urlopen(
-        solicitud, timeout=30
-    ) as respuesta:
+    parametros = urllib.parse.urlencode({
+        "currency": "usd",
+        "period_type": "year",
+        "page": 1,
+        "limit": 100,
+        "origin": "BUE",
+        "destination": codigo,
+        "show_to_affiliates": "true",
+        "sorting": "price",
+        "trip_class": 0
+    })
 
-        datos = json.loads(
-            respuesta.read().decode("utf-8")
-        )
+    url = (
+        "https://api.travelpayouts.com/v2/prices/latest?"
+        + parametros
+    )
 
-    print("RESPUESTA DE TRAVELPAYOUTS")
-    print("Éxito:", datos.get("success"))
-    print("--------------------------------")
+    solicitud = urllib.request.Request(
+        url,
+        headers={
+            "X-Access-Token": TOKEN,
+            "Accept": "application/json"
+        }
+    )
 
-    for vuelo in datos.get("data", []):
+    try:
+        with urllib.request.urlopen(
+            solicitud, timeout=30
+        ) as respuesta:
 
-        vigente = vuelo.get("actual")
+            datos = json.loads(
+                respuesta.read().decode("utf-8")
+            )
 
-        if vigente is True:
-            estado = "VIGENTE"
-        elif vigente is False:
-            estado = "NO VIGENTE"
-        else:
-            estado = "SIN INFORMACION"
+        print("API EXITOSA:", datos.get("success"))
 
-        print("ORIGEN:", vuelo.get("origin"))
-        print("DESTINO:", vuelo.get("destination"))
-        print("PRECIO USD:", vuelo.get("value"))
-        print("IDA:", vuelo.get("depart_date"))
-        print("VUELTA:", vuelo.get("return_date"))
-        print("ENCONTRADO:", vuelo.get("found_at"))
-        print("ESTADO:", estado)
-        print("--------------------------------")
+        for vuelo in datos.get("data", []):
 
-except urllib.error.HTTPError as error:
-    print("ERROR HTTP:", error.code)
-    print(error.read().decode("utf-8"))
-    raise
+            ida = vuelo.get("depart_date", "")
+            vuelta = vuelo.get("return_date", "")
 
-except Exception as error:
-    print("ERROR:", str(error))
-    raise
+            if ida.startswith(("2027-01", "2027-02")):
+
+                if vuelo.get("actual") is True:
+
+                    print(
+                        vuelo.get("origin"),
+                        "->",
+                        vuelo.get("destination"),
+                        "PRECIO USD:",
+                        vuelo.get("value"),
+                        "IDA:",
+                        ida,
+                        "VUELTA:",
+                        vuelta
+                    )
+
+    except Exception as error:
+        print("ERROR:", pais, error)
