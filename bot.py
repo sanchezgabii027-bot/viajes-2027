@@ -14,6 +14,7 @@ PRESUPUESTO_ARS = 1600000
 MAX_VUELOS_POR_DESTINO = 3
 MAX_HOTELES_POR_DESTINO = 5
 
+
 DESTINOS = [
     {
         "nombre": "Santiago de Chile",
@@ -26,6 +27,24 @@ DESTINOS = [
         "bandera": "🇧🇷",
         "iata": "FLN",
         "location_key": "g303576"
+    },
+    {
+        "nombre": "Bariloche",
+        "bandera": "🇦🇷",
+        "iata": "BRC",
+        "location_key": "g312848"
+    },
+    {
+        "nombre": "Puerto Iguazú",
+        "bandera": "🇦🇷",
+        "iata": "IGR",
+        "location_key": "g312806"
+    },
+    {
+        "nombre": "Río de Janeiro",
+        "bandera": "🇧🇷",
+        "iata": "GIG",
+        "location_key": "g303506"
     }
 ]
 
