@@ -15,6 +15,7 @@ MAX_VUELOS_POR_DESTINO = 3
 MAX_HOTELES_POR_DESTINO = 5
 
 
+
 DESTINOS = [
     {
         "nombre": "Santiago de Chile",
@@ -45,8 +46,33 @@ DESTINOS = [
         "bandera": "🇧🇷",
         "iata": "GIG",
         "location_key": "g303506"
+    },
+    {
+        "nombre": "Mendoza",
+        "bandera": "🇦🇷",
+        "iata": "MDZ",
+        "location_key": "g312781"
+    },
+    {
+        "nombre": "Córdoba",
+        "bandera": "🇦🇷",
+        "iata": "COR",
+        "location_key": "g312768"
+    },
+    {
+        "nombre": "Foz do Iguaçu",
+        "bandera": "🇧🇷",
+        "iata": "IGU",
+        "location_key": "g303444"
+    },
+    {
+        "nombre": "Puerto Montt",
+        "bandera": "🇨🇱",
+        "iata": "PMC",
+        "location_key": "g294298"
     }
 ]
+
 
 
 def consultar_json(url, headers=None):
