@@ -364,8 +364,7 @@ def main():
                 hoteles,
                 dolar
             )
-
-                       for oferta in ofertas:
+                 for oferta in ofertas:
                 identificador = "|".join([
                     oferta["destino"],
                     oferta["salida"],
