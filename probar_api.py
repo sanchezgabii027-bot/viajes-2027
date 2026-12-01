@@ -10,7 +10,7 @@ parametros = urllib.parse.urlencode({
     "currency": "usd",
     "period_type": "year",
     "page": 1,
-    "limit": 10,
+    "limit": 30,
     "origin": "BUE",
     "show_to_affiliates": "true",
     "sorting": "price",
@@ -31,22 +31,37 @@ solicitud = urllib.request.Request(
 )
 
 try:
-    with urllib.request.urlopen(solicitud, timeout=30) as respuesta:
-        datos = json.loads(respuesta.read().decode("utf-8"))
+    with urllib.request.urlopen(
+        solicitud, timeout=30
+    ) as respuesta:
+
+        datos = json.loads(
+            respuesta.read().decode("utf-8")
+        )
 
     print("RESPUESTA DE TRAVELPAYOUTS")
     print("Éxito:", datos.get("success"))
+    print("--------------------------------")
 
-    for vuelo in datos.get("data", [])[:10]:
-        print(
-            vuelo.get("origin"),
-            "->",
-            vuelo.get("destination"),
-            "Precio:",
-            vuelo.get("value"),
-            vuelo.get("depart_date"),
-            vuelo.get("return_date")
-        )
+    for vuelo in datos.get("data", []):
+
+        vigente = vuelo.get("actual")
+
+        if vigente is True:
+            estado = "VIGENTE"
+        elif vigente is False:
+            estado = "NO VIGENTE"
+        else:
+            estado = "SIN INFORMACION"
+
+        print("ORIGEN:", vuelo.get("origin"))
+        print("DESTINO:", vuelo.get("destination"))
+        print("PRECIO USD:", vuelo.get("value"))
+        print("IDA:", vuelo.get("depart_date"))
+        print("VUELTA:", vuelo.get("return_date"))
+        print("ENCONTRADO:", vuelo.get("found_at"))
+        print("ESTADO:", estado)
+        print("--------------------------------")
 
 except urllib.error.HTTPError as error:
     print("ERROR HTTP:", error.code)
