@@ -388,7 +388,7 @@ def main():
         mensaje = (
             "✈️ OFERTAS VIAJERAS\n\n"
             "👥 2 adultos\n"
-            "💰 Presupuesto máximo: $1.000.000 ARS\n"
+            "💰 Presupuesto máximo: $1.600.000 ARS\n"
             "💳 Conversión: dólar tarjeta\n"
             f"💵 Cotización utilizada: ${dolar:,.2f}\n"
             f"📅 Actualización dólar: {fecha_dolar}\n"
@@ -427,7 +427,7 @@ def main():
         enviar_telegram(
             "✈️ OFERTAS VIAJERAS\n\n"
             "No encontramos nuevas combinaciones verificables "
-            "dentro del presupuesto de $1.000.000 ARS.\n\n"
+            "dentro del presupuesto de $1.600.000 ARS.\n\n"
             "Seguiremos buscando."
         )
 
