@@ -398,7 +398,7 @@ seleccionadas = ofertas_nuevas[:10]
             "🔥 OPORTUNIDADES ENCONTRADAS:\n\n"
         )
 
-        for numero, oferta in enumerate(ofertas_nuevas[:10], start=1):
+        for numero, oferta in enumerate(seleccionadas, start=1):
             mensaje += (
                 f"{numero}. {oferta['bandera']} "
                 f"{oferta['destino']}\n"
@@ -432,7 +432,8 @@ seleccionadas = ofertas_nuevas[:10]
             "dentro del presupuesto de $1.600.000 ARS.\n\n"
             "Seguiremos buscando."
         )
-
+    for oferta in seleccionadas:
+        historial.add(oferta["id"])
     guardar_historial(historial)
 
     print("Ofertas nuevas:", len(ofertas_nuevas))
