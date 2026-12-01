@@ -365,18 +365,18 @@ def main():
                 dolar
             )
 
-            for oferta in ofertas:
+                       for oferta in ofertas:
                 identificador = "|".join([
                     oferta["destino"],
                     oferta["salida"],
                     oferta["regreso"],
-                    oferta["hotel"]
+                    oferta["hotel"],
+                    str(round(oferta["total_usd"], 2))
                 ])
 
                 if identificador not in historial:
                     oferta["id"] = identificador
                     ofertas_nuevas.append(oferta)
-                    historial.add(identificador)
 
         except Exception as error:
             print("Error en destino:", destino["nombre"], error)
