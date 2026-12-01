@@ -1,50 +1,59 @@
 import os
+import json
 import urllib.request
 import urllib.parse
+import urllib.error
 import xml.etree.ElementTree as ET
 from html import unescape
 
 TOKEN = os.environ["TELEGRAM_TOKEN"]
 CHAT_ID = os.environ["TELEGRAM_CHAT_ID"]
 
+ARCHIVO_HISTORIAL = "enviadas.json"
+MAX_RESULTADOS = 10
+PRESUPUESTO = 1000000
+
 BUSQUEDAS = [
     "viajes baratos para dos personas Argentina enero 2027",
     "paquetes para dos personas Brasil febrero 2027",
     "vuelos y hotel para dos personas Buenos Aires Brasil",
     "viajes económicos para dos personas Chile 2027",
-    "paquetes turísticos dos personas menos de 1000000 pesos",
     "ofertas vacaciones dos personas enero febrero 2027",
-    "escapadas económicas dos personas fin de semana largo 2027",
-    "ofertas Carnaval 2027 dos personas Brasil",
-    "hotel y transporte para dos personas Argentina 2027",
-    "promociones viajes pareja verano 2027"
+    "escapadas económicas fin de semana largo 2027",
+    "ofertas Carnaval 2027 Brasil",
+    "hoteles económicos Argentina verano 2027",
+    "promociones viajes pareja verano 2027",
+    "paquetes turísticos económicos Brasil 2027"
 ]
 
-MAX_RESULTADOS = 15
+PALABRAS_CLAVE = [
+    "oferta",
+    "descuento",
+    "promo",
+    "promoción",
+    "barato",
+    "económico",
+    "rebaja",
+    "liquidación",
+    "último momento",
+    "paquete"
+]
 
 
 def enviar_telegram(mensaje):
 
     url = f"https://api.telegram.org/bot{TOKEN}/sendMessage"
 
-    limite = 3500
+    while mensaje:
 
-    partes = []
+        parte = mensaje[:3500]
 
-    while len(mensaje) > limite:
+        if len(mensaje) > 3500:
+            corte = parte.rfind("\n")
+            if corte > 0:
+                parte = parte[:corte]
 
-        corte = mensaje.rfind("\n", 0, limite)
-
-        if corte == -1:
-            corte = limite
-
-        partes.append(mensaje[:corte])
-        mensaje = mensaje[corte:].lstrip()
-
-    if mensaje:
-        partes.append(mensaje)
-
-    for parte in partes:
+        mensaje = mensaje[len(parte):].lstrip()
 
         datos = urllib.parse.urlencode({
             "chat_id": CHAT_ID,
@@ -58,14 +67,34 @@ def enviar_telegram(mensaje):
         )
 
         with urllib.request.urlopen(
-            solicitud,
-            timeout=30
+            solicitud, timeout=30
         ) as respuesta:
+            print(respuesta.read().decode("utf-8"))
 
-            print("Mensaje enviado correctamente")
+
+def cargar_historial():
+
+    try:
+        with open(ARCHIVO_HISTORIAL, "r", encoding="utf-8") as archivo:
+            return set(json.load(archivo))
+
+    except (FileNotFoundError, json.JSONDecodeError):
+        return set()
+
+
+def guardar_historial(historial):
+
+    with open(ARCHIVO_HISTORIAL, "w", encoding="utf-8") as archivo:
+        json.dump(
+            sorted(historial),
+            archivo,
+            ensure_ascii=False,
+            indent=2
+        )
 
 
 def buscar_ofertas(consulta):
+
     parametros = urllib.parse.urlencode({
         "q": consulta,
         "hl": "es-419",
@@ -80,75 +109,132 @@ def buscar_ofertas(consulta):
         headers={"User-Agent": "Mozilla/5.0"}
     )
 
-    with urllib.request.urlopen(solicitud, timeout=30) as respuesta:
+    with urllib.request.urlopen(
+        solicitud, timeout=30
+    ) as respuesta:
         contenido = respuesta.read()
 
     raiz = ET.fromstring(contenido)
-
     resultados = []
 
-    for item in raiz.findall(".//item")[:3]:
-        titulo = item.findtext("title", "Sin titulo")
+    for item in raiz.findall(".//item")[:5]:
+
+        titulo = unescape(
+            item.findtext("title", "Sin título")
+        )
+
         enlace = item.findtext("link", "")
 
-        resultados.append({
-            "titulo": unescape(titulo),
-            "enlace": enlace
-        })
+        if enlace:
+            resultados.append({
+                "titulo": titulo,
+                "enlace": enlace
+            })
 
     return resultados
 
 
+def puntuar_oferta(titulo):
+
+    texto = titulo.lower()
+    puntos = 0
+
+    for palabra in PALABRAS_CLAVE:
+        if palabra in texto:
+            puntos += 2
+
+    if "dos personas" in texto:
+        puntos += 3
+
+    if "brasil" in texto or "chile" in texto:
+        puntos += 1
+
+    if "enero" in texto or "febrero" in texto:
+        puntos += 2
+
+    if "fin de semana largo" in texto:
+        puntos += 3
+
+    return puntos
+
+
 def main():
-    ofertas = []
-    enlaces_vistos = set()
+
+    historial = cargar_historial()
+    nuevas = []
     errores = 0
 
     for consulta in BUSQUEDAS:
+
         try:
             resultados = buscar_ofertas(consulta)
 
             for oferta in resultados:
+
                 enlace = oferta["enlace"]
 
-                if enlace and enlace not in enlaces_vistos:
-                    enlaces_vistos.add(enlace)
-                    ofertas.append(oferta)
+                if enlace not in historial:
+
+                    oferta["puntos"] = puntuar_oferta(
+                        oferta["titulo"]
+                    )
+
+                    nuevas.append(oferta)
+                    historial.add(enlace)
 
         except Exception as error:
             print("Error:", consulta, error)
             errores += 1
 
-    mensaje = (
-        "✈️ OFERTAS VIAJERAS\n"
-        "👥 Viajes para 2 personas\n"
-        "💰 Presupuesto máximo: $1.000.000 ARS TOTAL\n"
-        "🏨 Transporte + alojamiento\n"
-        "🇦🇷 Argentina | 🇧🇷 Brasil | 🇨🇱 Chile\n"
-        "📅 Enero y febrero 2027\n"
-        "🏖️ Fines de semana largos\n\n"
+    nuevas.sort(
+        key=lambda oferta: oferta["puntos"],
+        reverse=True
     )
 
-    if ofertas:
-        mensaje += "🔎 PUBLICACIONES ENCONTRADAS:\n\n"
+    seleccionadas = nuevas[:MAX_RESULTADOS]
+
+    if seleccionadas:
+
+        mensaje = (
+            "✈️ OFERTAS VIAJERAS\n\n"
+            "👥 Para dos personas\n"
+            "💰 Presupuesto objetivo: $1.000.000 ARS\n"
+            "🏨 Transporte + alojamiento\n"
+            "🇦🇷 Argentina | 🇧🇷 Brasil | 🇨🇱 Chile\n"
+            "📅 Enero y febrero 2027\n\n"
+            "🔥 NUEVAS PUBLICACIONES:\n\n"
+        )
 
         for numero, oferta in enumerate(
-            ofertas[:MAX_RESULTADOS], start=1
+            seleccionadas, start=1
         ):
+
             mensaje += (
                 f"{numero}. {oferta['titulo']}\n"
+                f"⭐ Relevancia: {oferta['puntos']} puntos\n"
                 f"🔗 {oferta['enlace']}\n\n"
             )
+
+        mensaje += (
+            "ℹ️ Son publicaciones ordenadas por relevancia. "
+            "Los precios y la disponibilidad deben verificarse."
+        )
+
+        enviar_telegram(mensaje)
+
     else:
-        mensaje += "No se encontraron publicaciones.\n\n"
 
-    mensaje += (
-        f"📊 Total de publicaciones: {len(ofertas)}\n"
-        f"⚠️ Búsquedas con error: {errores}\n\n"
-        "ℹ️ Precios pendientes de verificación."
-    )
+        enviar_telegram(
+            "✈️ OFERTAS VIAJERAS\n\n"
+            "No encontramos publicaciones nuevas.\n"
+            "Seguiremos buscando oportunidades."
+        )
 
-    enviar_telegram(mensaje)
+    guardar_historial(historial)
+
+    print("Nuevas publicaciones:", len(nuevas))
+    print("Historial guardado:", len(historial))
+    print("Errores de búsqueda:", errores)
 
 
 if __name__ == "__main__":
