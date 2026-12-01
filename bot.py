@@ -1,51 +1,49 @@
+
 import os
 import json
 import urllib.request
 import urllib.parse
-import urllib.error
-import xml.etree.ElementTree as ET
-from html import unescape
+from datetime import date
 
 TOKEN = os.environ["TELEGRAM_TOKEN"]
 CHAT_ID = os.environ["TELEGRAM_CHAT_ID"]
+TRAVELPAYOUTS_TOKEN = os.environ["TRAVELPAYOUTS_TOKEN"]
 
 ARCHIVO_HISTORIAL = "enviadas.json"
-MAX_RESULTADOS = 10
-PRESUPUESTO = 1000000
+PRESUPUESTO_ARS = 1000000
+MAX_VUELOS_POR_DESTINO = 3
+MAX_HOTELES_POR_DESTINO = 5
 
-BUSQUEDAS = [
-    "viajes baratos para dos personas Argentina enero 2027",
-    "paquetes para dos personas Brasil febrero 2027",
-    "vuelos y hotel para dos personas Buenos Aires Brasil",
-    "viajes económicos para dos personas Chile 2027",
-    "ofertas vacaciones dos personas enero febrero 2027",
-    "escapadas económicas fin de semana largo 2027",
-    "ofertas Carnaval 2027 Brasil",
-    "hoteles económicos Argentina verano 2027",
-    "promociones viajes pareja verano 2027",
-    "paquetes turísticos económicos Brasil 2027"
+DESTINOS = [
+    {
+        "nombre": "Santiago de Chile",
+        "bandera": "🇨🇱",
+        "iata": "SCL",
+        "location_key": "g294305"
+    },
+    {
+        "nombre": "Florianópolis",
+        "bandera": "🇧🇷",
+        "iata": "FLN",
+        "location_key": "g303576"
+    }
 ]
 
-PALABRAS_CLAVE = [
-    "oferta",
-    "descuento",
-    "promo",
-    "promoción",
-    "barato",
-    "económico",
-    "rebaja",
-    "liquidación",
-    "último momento",
-    "paquete"
-]
+
+def consultar_json(url, headers=None):
+    solicitud = urllib.request.Request(
+        url,
+        headers=headers or {"User-Agent": "Mozilla/5.0"}
+    )
+
+    with urllib.request.urlopen(solicitud, timeout=30) as respuesta:
+        return json.loads(respuesta.read().decode("utf-8"))
 
 
 def enviar_telegram(mensaje):
-
     url = f"https://api.telegram.org/bot{TOKEN}/sendMessage"
 
     while mensaje:
-
         parte = mensaje[:3500]
 
         if len(mensaje) > 3500:
@@ -61,29 +59,21 @@ def enviar_telegram(mensaje):
             "disable_web_page_preview": True
         }).encode("utf-8")
 
-        solicitud = urllib.request.Request(
-            url,
-            data=datos
-        )
+        solicitud = urllib.request.Request(url, data=datos)
 
-        with urllib.request.urlopen(
-            solicitud, timeout=30
-        ) as respuesta:
+        with urllib.request.urlopen(solicitud, timeout=30) as respuesta:
             print(respuesta.read().decode("utf-8"))
 
 
 def cargar_historial():
-
     try:
         with open(ARCHIVO_HISTORIAL, "r", encoding="utf-8") as archivo:
             return set(json.load(archivo))
-
     except (FileNotFoundError, json.JSONDecodeError):
         return set()
 
 
 def guardar_historial(historial):
-
     with open(ARCHIVO_HISTORIAL, "w", encoding="utf-8") as archivo:
         json.dump(
             sorted(historial),
@@ -93,148 +83,314 @@ def guardar_historial(historial):
         )
 
 
-def buscar_ofertas(consulta):
+def obtener_dolar_tarjeta():
+    url = "https://dolarapi.com/v1/dolares/tarjeta"
+    datos = consultar_json(url)
 
+    cotizacion = float(datos["venta"])
+
+    if cotizacion <= 0:
+        raise ValueError("Cotización del dólar tarjeta inválida")
+
+    return cotizacion, datos.get("fechaActualizacion", "Sin fecha")
+
+
+def buscar_vuelos(destino):
     parametros = urllib.parse.urlencode({
-        "q": consulta,
-        "hl": "es-419",
-        "gl": "AR",
-        "ceid": "AR:es-419"
+        "currency": "usd",
+        "period_type": "year",
+        "page": 1,
+        "limit": 100,
+        "origin": "BUE",
+        "destination": destino["iata"],
+        "show_to_affiliates": "true",
+        "sorting": "price",
+        "trip_class": 0
     })
 
-    url = "https://news.google.com/rss/search?" + parametros
-
-    solicitud = urllib.request.Request(
-        url,
-        headers={"User-Agent": "Mozilla/5.0"}
+    url = (
+        "https://api.travelpayouts.com/v2/prices/latest?"
+        + parametros
     )
 
-    with urllib.request.urlopen(
-        solicitud, timeout=30
-    ) as respuesta:
-        contenido = respuesta.read()
+    headers = {
+        "X-Access-Token": TRAVELPAYOUTS_TOKEN,
+        "Accept": "application/json"
+    }
 
-    raiz = ET.fromstring(contenido)
-    resultados = []
+    datos = consultar_json(url, headers)
+    resultados = datos.get("data") or []
 
-    for item in raiz.findall(".//item")[:5]:
+    vuelos_validos = []
 
-        titulo = unescape(
-            item.findtext("title", "Sin título")
+    for vuelo in resultados:
+        try:
+            if vuelo.get("actual") is not True:
+                continue
+
+            salida = date.fromisoformat(vuelo["depart_date"])
+            regreso = date.fromisoformat(vuelo["return_date"])
+
+            if salida.year != 2027:
+                continue
+
+            if salida.month not in (1, 2):
+                continue
+
+            noches = (regreso - salida).days
+
+            if not (1 <= noches <= 3 or 7 <= noches <= 14):
+                continue
+
+            precio = float(vuelo["value"])
+
+            if precio <= 0:
+                continue
+
+            vuelo["noches"] = noches
+            vuelo["precio_usd"] = precio
+            vuelos_validos.append(vuelo)
+
+        except (KeyError, ValueError, TypeError):
+            continue
+
+    vuelos_validos.sort(key=lambda x: x["precio_usd"])
+
+    # Evitar repetir fechas de vuelos iguales.
+    unicos = {}
+    for vuelo in vuelos_validos:
+        clave = (
+            vuelo["depart_date"],
+            vuelo["return_date"]
         )
 
-        enlace = item.findtext("link", "")
+        if clave not in unicos:
+            unicos[clave] = vuelo
 
-        if enlace:
-            resultados.append({
-                "titulo": titulo,
-                "enlace": enlace
-            })
-
-    return resultados
+    return list(unicos.values())[:MAX_VUELOS_POR_DESTINO]
 
 
-def puntuar_oferta(titulo):
+def buscar_hoteles(destino):
+    parametros = urllib.parse.urlencode({
+        "location_key": destino["location_key"],
+        "limit": 10
+    })
 
-    texto = titulo.lower()
-    puntos = 0
+    url = "https://data.xotelo.com/api/list?" + parametros
+    datos = consultar_json(url)
 
-    for palabra in PALABRAS_CLAVE:
-        if palabra in texto:
-            puntos += 2
+    resultado = datos.get("result") or {}
+    hoteles = resultado.get("list") or []
 
-    if "dos personas" in texto:
-        puntos += 3
+    return hoteles[:MAX_HOTELES_POR_DESTINO]
 
-    if "brasil" in texto or "chile" in texto:
-        puntos += 1
 
-    if "enero" in texto or "febrero" in texto:
-        puntos += 2
+def consultar_tarifa_hotel(hotel, salida, regreso):
+    parametros = urllib.parse.urlencode({
+        "hotel_key": hotel["key"],
+        "chk_in": salida,
+        "chk_out": regreso,
+        "adults": 2,
+        "rooms": 1,
+        "currency": "USD"
+    })
 
-    if "fin de semana largo" in texto:
-        puntos += 3
+    url = "https://data.xotelo.com/api/rates?" + parametros
+    datos = consultar_json(url)
 
-    return puntos
+    resultado = datos.get("result") or {}
+    tarifas = resultado.get("rates") or []
+
+    tarifas_validas = []
+
+    for tarifa in tarifas:
+        try:
+            precio = float(tarifa["rate"])
+
+            if precio > 0:
+                tarifas_validas.append({
+                    "proveedor": tarifa.get("name", "Proveedor"),
+                    "precio_noche": precio
+                })
+
+        except (KeyError, ValueError, TypeError):
+            continue
+
+    if not tarifas_validas:
+        return None
+
+    return min(
+        tarifas_validas,
+        key=lambda x: x["precio_noche"]
+    )
+
+
+def calcular_ofertas(destino, vuelos, hoteles, dolar):
+    ofertas = []
+
+    for vuelo in vuelos:
+        salida = vuelo["depart_date"]
+        regreso = vuelo["return_date"]
+        noches = vuelo["noches"]
+
+        # Travelpayouts devuelve el precio del billete.
+        # Se estima para dos pasajeros.
+        vuelos_dos_personas = vuelo["precio_usd"] * 2
+
+        for hotel in hoteles:
+            try:
+                tarifa = consultar_tarifa_hotel(
+                    hotel,
+                    salida,
+                    regreso
+                )
+
+                if tarifa is None:
+                    continue
+
+                alojamiento = tarifa["precio_noche"] * noches
+                total_usd = vuelos_dos_personas + alojamiento
+                total_ars = total_usd * dolar
+
+                if total_ars > PRESUPUESTO_ARS:
+                    continue
+
+                ofertas.append({
+                    "destino": destino["nombre"],
+                    "bandera": destino["bandera"],
+                    "salida": salida,
+                    "regreso": regreso,
+                    "noches": noches,
+                    "hotel": hotel["name"],
+                    "hotel_url": hotel.get("url", ""),
+                    "proveedor": tarifa["proveedor"],
+                    "vuelo_usd": vuelos_dos_personas,
+                    "hotel_usd": alojamiento,
+                    "total_usd": total_usd,
+                    "total_ars": total_ars
+                })
+
+            except Exception as error:
+                print(
+                    "Error consultando hotel:",
+                    hotel.get("name", "Sin nombre"),
+                    error
+                )
+
+    ofertas.sort(key=lambda x: x["total_ars"])
+    return ofertas
 
 
 def main():
-
     historial = cargar_historial()
-    nuevas = []
     errores = 0
+    ofertas_nuevas = []
 
-    for consulta in BUSQUEDAS:
+    try:
+        dolar, fecha_dolar = obtener_dolar_tarjeta()
+        print("Dólar tarjeta:", dolar)
+        print("Fecha cotización:", fecha_dolar)
 
-        try:
-            resultados = buscar_ofertas(consulta)
-
-            for oferta in resultados:
-
-                enlace = oferta["enlace"]
-
-                if enlace not in historial:
-
-                    oferta["puntos"] = puntuar_oferta(
-                        oferta["titulo"]
-                    )
-
-                    nuevas.append(oferta)
-                    historial.add(enlace)
-
-        except Exception as error:
-            print("Error:", consulta, error)
-            errores += 1
-
-    nuevas.sort(
-        key=lambda oferta: oferta["puntos"],
-        reverse=True
-    )
-
-    seleccionadas = nuevas[:MAX_RESULTADOS]
-
-    if seleccionadas:
-
-        mensaje = (
-            "✈️ OFERTAS VIAJERAS\n\n"
-            "👥 Para dos personas\n"
-            "💰 Presupuesto objetivo: $1.000.000 ARS\n"
-            "🏨 Transporte + alojamiento\n"
-            "🇦🇷 Argentina | 🇧🇷 Brasil | 🇨🇱 Chile\n"
-            "📅 Enero y febrero 2027\n\n"
-            "🔥 NUEVAS PUBLICACIONES:\n\n"
+    except Exception as error:
+        print("No se pudo consultar el dólar tarjeta:", error)
+        enviar_telegram(
+            "⚠️ OFERTAS VIAJERAS\n\n"
+            "No pudimos actualizar el dólar tarjeta. "
+            "Se cancela esta búsqueda para evitar cálculos incorrectos."
         )
+        return
 
-        for numero, oferta in enumerate(
-            seleccionadas, start=1
-        ):
+    for destino in DESTINOS:
+        try:
+            vuelos = buscar_vuelos(destino)
+            hoteles = buscar_hoteles(destino)
 
-            mensaje += (
-                f"{numero}. {oferta['titulo']}\n"
-                f"⭐ Relevancia: {oferta['puntos']} puntos\n"
-                f"🔗 {oferta['enlace']}\n\n"
+            print(
+                destino["nombre"],
+                "- vuelos:",
+                len(vuelos),
+                "- hoteles:",
+                len(hoteles)
             )
 
+            ofertas = calcular_ofertas(
+                destino,
+                vuelos,
+                hoteles,
+                dolar
+            )
+
+            for oferta in ofertas:
+                identificador = "|".join([
+                    oferta["destino"],
+                    oferta["salida"],
+                    oferta["regreso"],
+                    oferta["hotel"]
+                ])
+
+                if identificador not in historial:
+                    oferta["id"] = identificador
+                    ofertas_nuevas.append(oferta)
+                    historial.add(identificador)
+
+        except Exception as error:
+            print("Error en destino:", destino["nombre"], error)
+            errores += 1
+
+    ofertas_nuevas.sort(key=lambda x: x["total_ars"])
+
+    if ofertas_nuevas:
+        mensaje = (
+            "✈️ OFERTAS VIAJERAS\n\n"
+            "👥 2 adultos\n"
+            "💰 Presupuesto máximo: $1.000.000 ARS\n"
+            "💳 Conversión: dólar tarjeta\n"
+            f"💵 Cotización utilizada: ${dolar:,.2f}\n"
+            f"📅 Actualización dólar: {fecha_dolar}\n"
+            "🏨 Vuelo + alojamiento\n\n"
+            "🔥 OPORTUNIDADES ENCONTRADAS:\n\n"
+        )
+
+        for numero, oferta in enumerate(ofertas_nuevas[:10], start=1):
+            mensaje += (
+                f"{numero}. {oferta['bandera']} "
+                f"{oferta['destino']}\n"
+                f"📅 {oferta['salida']} al {oferta['regreso']}\n"
+                f"🌙 {oferta['noches']} noches\n"
+                f"🏨 {oferta['hotel']}\n"
+                f"✈️ Vuelos para dos: USD {oferta['vuelo_usd']:.2f}\n"
+                f"🛏️ Hotel: USD {oferta['hotel_usd']:.2f}\n"
+                f"💵 Total estimado: USD {oferta['total_usd']:.2f}\n"
+                f"🇦🇷 Total en pesos: "
+                f"${oferta['total_ars']:,.0f}\n"
+                f"🔎 Proveedor hotel: {oferta['proveedor']}\n"
+            )
+
+            if oferta["hotel_url"]:
+                mensaje += f"🔗 Hotel: {oferta['hotel_url']}\n"
+
+            mensaje += "\n"
+
         mensaje += (
-            "ℹ️ Son publicaciones ordenadas por relevancia. "
-            "Los precios y la disponibilidad deben verificarse."
+            "ℹ️ Precios orientativos, sujetos a disponibilidad, "
+            "impuestos y confirmación al reservar."
         )
 
         enviar_telegram(mensaje)
 
     else:
-
         enviar_telegram(
             "✈️ OFERTAS VIAJERAS\n\n"
-            "No encontramos publicaciones nuevas.\n"
-            "Seguiremos buscando oportunidades."
+            "No encontramos nuevas combinaciones verificables "
+            "dentro del presupuesto de $1.000.000 ARS.\n\n"
+            "Seguiremos buscando."
         )
 
     guardar_historial(historial)
 
-    print("Nuevas publicaciones:", len(nuevas))
+    print("Ofertas nuevas:", len(ofertas_nuevas))
     print("Historial guardado:", len(historial))
-    print("Errores de búsqueda:", errores)
+    print("Errores:", errores)
 
 
 if __name__ == "__main__":
