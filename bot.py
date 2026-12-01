@@ -119,10 +119,15 @@ def main():
             print("Error:", consulta, error)
             errores += 1
 
-    mensaje = "✈️ OFERTAS VIAJERAS\n"
-    mensaje += "🇦🇷 Argentina | 🇧🇷 Brasil | 🇨🇱 Chile\n\n"
-    mensaje += "📅 Búsqueda: enero y febrero 2027\n"
-    mensaje += "🏖️ También buscamos fines de semana largos.\n\n"
+   mensaje = (
+    "✈️ OFERTAS VIAJERAS\n"
+    "👥 Viajes para 2 personas\n"
+    "💰 Presupuesto máximo: $1.000.000 ARS TOTAL\n"
+    "🏨 Transporte + alojamiento\n"
+    "🇦🇷 Argentina | 🇧🇷 Brasil | 🇨🇱 Chile\n"
+    "📅 Enero y febrero 2027\n"
+    "🏖️ Fines de semana largos\n\n"
+)
 
     if ofertas:
         mensaje += "🔎 PUBLICACIONES ENCONTRADAS:\n\n"
