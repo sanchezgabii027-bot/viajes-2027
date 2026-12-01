@@ -382,7 +382,9 @@ def main():
             print("Error en destino:", destino["nombre"], error)
             errores += 1
 
-    ofertas_nuevas.sort(key=lambda x: x["total_ars"])
+   ofertas_nuevas.sort(key=lambda x: x["total_ars"])
+
+seleccionadas = ofertas_nuevas[:10]
 
     if ofertas_nuevas:
         mensaje = (
