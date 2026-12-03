@@ -408,10 +408,11 @@ def enviar_resumen_diario(ofertas_guardadas, dolar, fecha_dolar):
                 f"🌙 {oferta['noches']} noches\n"
                 f"🏨 {oferta['hotel']}\n"
                 f"✈️ Vuelos para dos: USD {oferta['vuelo_usd']:.2f}\n"
-                f"🛏️ Hotel: USD {oferta['hotel_usd']:.2f}\n"
-                f"💵 Total estimado: USD {oferta['total_usd']:.2f}\n"
-                f"🇦🇷 Total en pesos: ${oferta['total_ars']:,.0f}\n"
-                f"🔎 Proveedor hotel: {oferta['proveedor']}\n"
+                f"🛏️ Estadía completa: USD {oferta['hotel_usd']:.2f}\n"
+                f"🇦🇷 Alojamiento aprox. en pesos: ${oferta['hotel_usd'] * dolar:,.0f}\n"
+                f"✈️ Vuelos para dos: USD {oferta['vuelo_usd']:.2f}\n"
+                f"💵 Total estimado del viaje: USD {oferta['total_usd']:.2f}\n"
+                f"🇦🇷 Total estimado en pesos: ${oferta['total_ars']:,.0f}\n"
             )
 
             if oferta.get("hotel_url"):
