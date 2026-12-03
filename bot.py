@@ -358,7 +358,7 @@ def main():
                 len(hoteles)
             )
 
-                        ofertas = calcular_ofertas(
+            ofertas = calcular_ofertas(
                 destino,
                 vuelos,
                 hoteles,
