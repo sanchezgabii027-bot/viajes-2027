@@ -177,7 +177,7 @@ def buscar_vuelos(destino):
 
             noches = (regreso - salida).days
 
-            if not (1 <= noches <= 3 or 7 <= noches <= 14):
+            if not (5 <= noches <= 7):
                 continue
 
             precio = float(vuelo["value"])
