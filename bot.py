@@ -2,16 +2,22 @@ import os
 import json
 import urllib.request
 import urllib.parse
-from datetime import date
+from datetime import date, datetime, timedelta
+from zoneinfo import ZoneInfo
 
 TOKEN = os.environ["TELEGRAM_TOKEN"]
 CHAT_ID = os.environ["TELEGRAM_CHAT_ID"]
 TRAVELPAYOUTS_TOKEN = os.environ["TRAVELPAYOUTS_TOKEN"]
 
 ARCHIVO_HISTORIAL = "enviadas.json"
+ARCHIVO_OFERTAS = "ofertas_guardadas.json"
+ARCHIVO_RESUMEN = "estado_resumen.json"
+
 PRESUPUESTO_ARS = 1600000
 MAX_VUELOS_POR_DESTINO = 3
 MAX_HOTELES_POR_DESTINO = 5
+
+ZONA_HORARIA = ZoneInfo("America/Argentina/Buenos_Aires")
 
 DESTINOS = [
     {"nombre": "Santiago de Chile", "bandera": "🇨🇱", "iata": "SCL", "location_key": "g294305"},
@@ -74,6 +80,44 @@ def guardar_historial(historial):
     with open(ARCHIVO_HISTORIAL, "w", encoding="utf-8") as archivo:
         json.dump(
             sorted(historial),
+            archivo,
+            ensure_ascii=False,
+            indent=2
+        )
+
+
+def cargar_ofertas_guardadas():
+    try:
+        with open(ARCHIVO_OFERTAS, "r", encoding="utf-8") as archivo:
+            return json.load(archivo)
+
+    except (FileNotFoundError, json.JSONDecodeError):
+        return {}
+
+
+def guardar_ofertas_guardadas(ofertas):
+    with open(ARCHIVO_OFERTAS, "w", encoding="utf-8") as archivo:
+        json.dump(
+            ofertas,
+            archivo,
+            ensure_ascii=False,
+            indent=2
+        )
+
+
+def cargar_estado_resumen():
+    try:
+        with open(ARCHIVO_RESUMEN, "r", encoding="utf-8") as archivo:
+            return json.load(archivo)
+
+    except (FileNotFoundError, json.JSONDecodeError):
+        return {}
+
+
+def guardar_estado_resumen(estado):
+    with open(ARCHIVO_RESUMEN, "w", encoding="utf-8") as archivo:
+        json.dump(
+            estado,
             archivo,
             ensure_ascii=False,
             indent=2
@@ -276,10 +320,129 @@ def calcular_ofertas(destino, vuelos, hoteles, dolar):
     return ofertas
 
 
+def generar_identificador(oferta):
+    return "|".join([
+        oferta["destino"],
+        oferta["salida"],
+        oferta["regreso"],
+        oferta["hotel"],
+        str(round(oferta["total_usd"], 2))
+    ])
+
+
+def actualizar_ofertas_guardadas(ofertas_nuevas, ofertas_guardadas, ahora):
+    fecha_actual = ahora.isoformat()
+
+    for oferta in ofertas_nuevas:
+        identificador = generar_identificador(oferta)
+
+        oferta["id"] = identificador
+        oferta["fecha_busqueda"] = fecha_actual
+
+        ofertas_guardadas[identificador] = oferta
+
+    limite = ahora - timedelta(hours=36)
+
+    ofertas_actualizadas = {}
+
+    for identificador, oferta in ofertas_guardadas.items():
+        try:
+            fecha_oferta = datetime.fromisoformat(
+                oferta["fecha_busqueda"]
+            )
+
+            if fecha_oferta >= limite:
+                ofertas_actualizadas[identificador] = oferta
+
+        except (KeyError, ValueError, TypeError):
+            continue
+
+    mejores = sorted(
+        ofertas_actualizadas.values(),
+        key=lambda x: x["total_ars"]
+    )[:100]
+
+    return {
+        oferta["id"]: oferta
+        for oferta in mejores
+    }
+
+
+def enviar_resumen_diario(ofertas_guardadas, dolar, fecha_dolar):
+    ahora = datetime.now(ZONA_HORARIA)
+    hoy = ahora.date().isoformat()
+
+    estado = cargar_estado_resumen()
+
+    if estado.get("ultima_fecha") == hoy:
+        print("El resumen diario ya fue enviado hoy.")
+        return
+
+    ofertas = sorted(
+        ofertas_guardadas.values(),
+        key=lambda x: x["total_ars"]
+    )[:5]
+
+    mensaje = (
+        "📊 RESUMEN DIARIO - OFERTAS VIAJERAS\n\n"
+        "🏆 LAS 5 MEJORES OPORTUNIDADES\n\n"
+        "👥 2 adultos\n"
+        "💰 Presupuesto máximo: $1.600.000 ARS\n"
+        "💳 Conversión: dólar tarjeta\n"
+        f"💵 Cotización utilizada: ${dolar:,.2f}\n"
+        f"📅 Actualización dólar: {fecha_dolar}\n\n"
+    )
+
+    if not ofertas:
+        mensaje += (
+            "Por el momento no encontramos ofertas verificables "
+            "dentro del presupuesto.\n\n"
+            "Seguiremos buscando nuevas oportunidades."
+        )
+
+    else:
+        for numero, oferta in enumerate(ofertas, start=1):
+            mensaje += (
+                f"{numero}. {oferta['bandera']} {oferta['destino']}\n"
+                f"📅 {oferta['salida']} al {oferta['regreso']}\n"
+                f"🌙 {oferta['noches']} noches\n"
+                f"🏨 {oferta['hotel']}\n"
+                f"✈️ Vuelos para dos: USD {oferta['vuelo_usd']:.2f}\n"
+                f"🛏️ Hotel: USD {oferta['hotel_usd']:.2f}\n"
+                f"💵 Total estimado: USD {oferta['total_usd']:.2f}\n"
+                f"🇦🇷 Total en pesos: ${oferta['total_ars']:,.0f}\n"
+                f"🔎 Proveedor hotel: {oferta['proveedor']}\n"
+            )
+
+            if oferta.get("hotel_url"):
+                mensaje += f"🔗 Hotel: {oferta['hotel_url']}\n"
+
+            mensaje += "\n"
+
+        mensaje += (
+            "ℹ️ Estas son las mejores ofertas registradas "
+            "en las últimas 36 horas.\n"
+            "Los precios son orientativos y deben verificarse "
+            "al momento de reservar."
+        )
+
+    enviar_telegram(mensaje)
+
+    estado["ultima_fecha"] = hoy
+    guardar_estado_resumen(estado)
+
+    print("Resumen diario enviado:", hoy)
+
+
 def main():
     historial = cargar_historial()
+    ofertas_guardadas = cargar_ofertas_guardadas()
+
     errores = 0
     ofertas_nuevas = []
+    todas_las_ofertas = []
+
+    ahora = datetime.now(ZONA_HORARIA)
 
     try:
         dolar, fecha_dolar = obtener_dolar_tarjeta()
@@ -319,16 +482,12 @@ def main():
             )
 
             for oferta in ofertas:
-                identificador = "|".join([
-                    oferta["destino"],
-                    oferta["salida"],
-                    oferta["regreso"],
-                    oferta["hotel"],
-                    str(round(oferta["total_usd"], 2))
-                ])
+                identificador = generar_identificador(oferta)
+                oferta["id"] = identificador
+
+                todas_las_ofertas.append(oferta)
 
                 if identificador not in historial:
-                    oferta["id"] = identificador
                     ofertas_nuevas.append(oferta)
 
         except Exception as error:
@@ -339,6 +498,14 @@ def main():
             )
 
             errores += 1
+
+    ofertas_guardadas = actualizar_ofertas_guardadas(
+        todas_las_ofertas,
+        ofertas_guardadas,
+        ahora
+    )
+
+    guardar_ofertas_guardadas(ofertas_guardadas)
 
     ofertas_nuevas.sort(key=lambda x: x["total_ars"])
 
@@ -394,7 +561,18 @@ def main():
 
     guardar_historial(historial)
 
+    # Resumen diario: se envía desde las 9:00 de Argentina.
+    ahora = datetime.now(ZONA_HORARIA)
+
+    if ahora.hour >= 9:
+        enviar_resumen_diario(
+            ofertas_guardadas,
+            dolar,
+            fecha_dolar
+        )
+
     print("Ofertas nuevas:", len(ofertas_nuevas))
+    print("Ofertas guardadas:", len(ofertas_guardadas))
     print("Ofertas seleccionadas:", len(seleccionadas))
     print("Historial guardado:", len(historial))
     print("Errores:", errores)
