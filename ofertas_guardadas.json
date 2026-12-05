@@ -93,7 +93,7 @@
     "total_usd": 354.0,
     "total_ars": 757029.0,
     "id": "Córdoba|2027-02-25|2027-03-04|Posada Elisa|354.0",
-    "fecha_busqueda": "2026-12-04T21:52:14.387995-03:00"
+    "fecha_busqueda": "2026-12-04T23:49:13.280605-03:00"
   },
   "Puerto Iguazú|2027-01-08|2027-01-10|O2 Hotel Iguazú|362.0": {
     "destino": "Puerto Iguazú",
@@ -141,7 +141,7 @@
     "total_usd": 364.0,
     "total_ars": 778414.0,
     "id": "Córdoba|2027-02-21|2027-02-28|Posada Elisa|364.0",
-    "fecha_busqueda": "2026-12-04T21:52:14.387995-03:00"
+    "fecha_busqueda": "2026-12-04T23:49:13.280605-03:00"
   },
   "Mendoza|2027-01-05|2027-01-06|Diplomatic Hotel|370.0": {
     "destino": "Mendoza",
@@ -173,7 +173,7 @@
     "total_usd": 372.0,
     "total_ars": 795522.0,
     "id": "Córdoba|2027-01-06|2027-01-13|Posada Elisa|372.0",
-    "fecha_busqueda": "2026-12-04T21:52:14.387995-03:00"
+    "fecha_busqueda": "2026-12-04T23:49:13.280605-03:00"
   },
   "Puerto Iguazú|2027-01-08|2027-01-10|Iguazu Jungle Hotel|412.0": {
     "destino": "Puerto Iguazú",
@@ -317,7 +317,7 @@
     "total_usd": 455.0,
     "total_ars": 973017.5,
     "id": "Córdoba|2027-02-21|2027-02-28|Gran Hotel Victoria|455.0",
-    "fecha_busqueda": "2026-12-04T21:52:14.387995-03:00"
+    "fecha_busqueda": "2026-12-04T23:49:13.280605-03:00"
   },
   "Puerto Iguazú|2027-02-21|2027-02-24|Hotel Saint George|457.0": {
     "destino": "Puerto Iguazú",
@@ -349,7 +349,7 @@
     "total_usd": 459.0,
     "total_ars": 981571.5,
     "id": "Córdoba|2027-02-25|2027-03-04|Gran Hotel Victoria|459.0",
-    "fecha_busqueda": "2026-12-04T21:52:14.387995-03:00"
+    "fecha_busqueda": "2026-12-04T23:49:13.280605-03:00"
   },
   "Córdoba|2027-02-21|2027-02-28|Gran Hotel Victoria|460.0": {
     "destino": "Córdoba",
@@ -429,7 +429,7 @@
     "total_usd": 470.0,
     "total_ars": 1005095.0,
     "id": "Córdoba|2027-01-06|2027-01-13|Gran Hotel Victoria|470.0",
-    "fecha_busqueda": "2026-12-04T21:52:14.387995-03:00"
+    "fecha_busqueda": "2026-12-04T23:49:13.280605-03:00"
   },
   "Puerto Iguazú|2027-01-08|2027-01-10|Mercure Iguazu Hotel Iru|488.0": {
     "destino": "Puerto Iguazú",
@@ -637,7 +637,7 @@
     "total_usd": 603.0,
     "total_ars": 1289515.5,
     "id": "Córdoba|2027-01-06|2027-01-13|NH Córdoba Urbano|603.0",
-    "fecha_busqueda": "2026-12-04T21:52:14.387995-03:00"
+    "fecha_busqueda": "2026-12-04T23:49:13.280605-03:00"
   },
   "Bariloche|2027-01-22|2027-01-24|Design Suites Bariloche|612.0": {
     "destino": "Bariloche",
@@ -781,7 +781,7 @@
     "total_usd": 634.0,
     "total_ars": 1355809.0,
     "id": "Córdoba|2027-02-25|2027-03-04|NH Córdoba Urbano|634.0",
-    "fecha_busqueda": "2026-12-04T21:52:14.387995-03:00"
+    "fecha_busqueda": "2026-12-04T23:49:13.280605-03:00"
   },
   "Mendoza|2027-01-01|2027-01-06|Argentino Hotel|636.0": {
     "destino": "Mendoza",
@@ -829,7 +829,7 @@
     "total_usd": 655.0,
     "total_ars": 1400717.5,
     "id": "Córdoba|2027-02-25|2027-03-04|Amerian Cordoba|655.0",
-    "fecha_busqueda": "2026-12-04T21:52:14.387995-03:00"
+    "fecha_busqueda": "2026-12-04T23:49:13.280605-03:00"
   },
   "Puerto Iguazú|2027-01-09|2027-01-14|Hotel Saint George|656.0": {
     "destino": "Puerto Iguazú",
@@ -925,7 +925,7 @@
     "total_usd": 670.0,
     "total_ars": 1432795.0,
     "id": "Puerto Iguazú|2027-01-19|2027-01-24|Hotel Saint George|670.0",
-    "fecha_busqueda": "2026-12-04T21:52:14.387995-03:00"
+    "fecha_busqueda": "2026-12-04T23:49:13.280605-03:00"
   },
   "Bariloche|2027-01-22|2027-01-24|Alma Del Lago Suites & Spa|672.0": {
     "destino": "Bariloche",
@@ -973,7 +973,7 @@
     "total_usd": 680.0,
     "total_ars": 1454180.0,
     "id": "Córdoba|2027-01-06|2027-01-13|Amerian Cordoba|680.0",
-    "fecha_busqueda": "2026-12-04T21:52:14.387995-03:00"
+    "fecha_busqueda": "2026-12-04T23:49:13.280605-03:00"
   },
   "Mendoza|2027-02-19|2027-02-22|Diplomatic Hotel|682.0": {
     "destino": "Mendoza",
@@ -1133,7 +1133,7 @@
     "total_usd": 698.0,
     "total_ars": 1492673.0,
     "id": "Mendoza|2027-01-01|2027-01-06|Argentino Hotel|698.0",
-    "fecha_busqueda": "2026-12-04T21:52:14.387995-03:00"
+    "fecha_busqueda": "2026-12-04T23:49:13.280605-03:00"
   },
   "Córdoba|2027-02-21|2027-02-28|Amerian Cordoba|700.0": {
     "destino": "Córdoba",
@@ -1149,7 +1149,7 @@
     "total_usd": 700.0,
     "total_ars": 1496950.0,
     "id": "Córdoba|2027-02-21|2027-02-28|Amerian Cordoba|700.0",
-    "fecha_busqueda": "2026-12-04T21:52:14.387995-03:00"
+    "fecha_busqueda": "2026-12-04T23:49:13.280605-03:00"
   },
   "Córdoba|2027-01-06|2027-01-13|Amerian Cordoba|701.0": {
     "destino": "Córdoba",
@@ -1261,7 +1261,7 @@
     "total_usd": 707.0,
     "total_ars": 1511919.5,
     "id": "Córdoba|2027-02-21|2027-02-28|NH Córdoba Urbano|707.0",
-    "fecha_busqueda": "2026-12-04T21:52:14.387995-03:00"
+    "fecha_busqueda": "2026-12-04T23:49:13.280605-03:00"
   },
   "Puerto Iguazú|2027-01-19|2027-01-24|Hotel Saint George|708.0": {
     "destino": "Puerto Iguazú",
@@ -1470,6 +1470,22 @@
     "total_ars": 1567520.5,
     "id": "Santiago de Chile|2027-01-06|2027-01-13|Hostal Providencia|733.0",
     "fecha_busqueda": "2026-12-04T11:54:34.052989-03:00"
+  },
+  "Mendoza|2027-01-01|2027-01-06|Amérian Executive Mendoza Hotel|733.0": {
+    "destino": "Mendoza",
+    "bandera": "🇦🇷",
+    "salida": "2027-01-01",
+    "regreso": "2027-01-06",
+    "noches": 5,
+    "hotel": "Amérian Executive Mendoza Hotel",
+    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312781-d673460-Reviews-Amerian_Executive_Mendoza_Hotel-Mendoza_Province_of_Mendoza_Cuyo.html",
+    "proveedor": "Agoda.com",
+    "vuelo_usd": 208.0,
+    "hotel_usd": 525.0,
+    "total_usd": 733.0,
+    "total_ars": 1567520.5,
+    "id": "Mendoza|2027-01-01|2027-01-06|Amérian Executive Mendoza Hotel|733.0",
+    "fecha_busqueda": "2026-12-04T23:49:13.280605-03:00"
   },
   "Mendoza|2027-01-01|2027-01-06|Amérian Executive Mendoza Hotel|736.0": {
     "destino": "Mendoza",
