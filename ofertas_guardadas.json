@@ -333,7 +333,7 @@
     "total_usd": 533.0,
     "total_ars": 1139820.5,
     "id": "Córdoba|2027-01-05|2027-01-12|Gran Hotel Victoria|533.0",
-    "fecha_busqueda": "2026-12-09T10:11:53.384978-03:00"
+    "fecha_busqueda": "2026-12-09T12:27:36.968762-03:00"
   },
   "Córdoba|2027-01-05|2027-01-12|Gran Hotel Victoria|535.0": {
     "destino": "Córdoba",
@@ -557,7 +557,7 @@
     "total_usd": 680.0,
     "total_ars": 1454180.0,
     "id": "Córdoba|2027-01-05|2027-01-12|NH Córdoba Urbano|680.0",
-    "fecha_busqueda": "2026-12-09T10:11:53.384978-03:00"
+    "fecha_busqueda": "2026-12-09T12:27:36.968762-03:00"
   },
   "Córdoba|2027-01-05|2027-01-12|NH Córdoba Urbano|682.0": {
     "destino": "Córdoba",
@@ -799,6 +799,22 @@
     "id": "Córdoba|2027-01-05|2027-01-12|Amerian Cordoba|722.0",
     "fecha_busqueda": "2026-12-08T23:55:09.871621-03:00"
   },
+  "Córdoba|2027-02-06|2027-02-12|Gran Hotel Victoria|724.0": {
+    "destino": "Córdoba",
+    "bandera": "🇦🇷",
+    "salida": "2027-02-06",
+    "regreso": "2027-02-12",
+    "noches": 6,
+    "hotel": "Gran Hotel Victoria",
+    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312768-d1820762-Reviews-Gran_Hotel_Victoria-Cordoba_Province_of_Cordoba_Central_Argentina.html",
+    "proveedor": "Booking.com",
+    "vuelo_usd": 310.0,
+    "hotel_usd": 414.0,
+    "total_usd": 724.0,
+    "total_ars": 1548274.0,
+    "id": "Córdoba|2027-02-06|2027-02-12|Gran Hotel Victoria|724.0",
+    "fecha_busqueda": "2026-12-09T12:27:36.968762-03:00"
+  },
   "Córdoba|2027-01-05|2027-01-12|Amerian Cordoba|729.0": {
     "destino": "Córdoba",
     "bandera": "🇦🇷",
@@ -813,7 +829,7 @@
     "total_usd": 729.0,
     "total_ars": 1558966.5,
     "id": "Córdoba|2027-01-05|2027-01-12|Amerian Cordoba|729.0",
-    "fecha_busqueda": "2026-12-09T10:11:53.384978-03:00"
+    "fecha_busqueda": "2026-12-09T12:27:36.968762-03:00"
   },
   "Puerto Iguazú|2027-01-19|2027-01-24|Hotel Saint George|730.0": {
     "destino": "Puerto Iguazú",
