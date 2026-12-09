@@ -333,7 +333,7 @@
     "total_usd": 533.0,
     "total_ars": 1143285.0,
     "id": "Córdoba|2027-01-05|2027-01-12|Gran Hotel Victoria|533.0",
-    "fecha_busqueda": "2026-12-09T14:18:29.994132-03:00"
+    "fecha_busqueda": "2026-12-09T15:46:43.588702-03:00"
   },
   "Córdoba|2027-01-05|2027-01-12|Gran Hotel Victoria|535.0": {
     "destino": "Córdoba",
@@ -493,7 +493,7 @@
     "total_usd": 656.0,
     "total_ars": 1407120.0,
     "id": "Córdoba|2027-02-06|2027-02-12|Gran Hotel Victoria|656.0",
-    "fecha_busqueda": "2026-12-09T14:18:29.994132-03:00"
+    "fecha_busqueda": "2026-12-09T15:46:43.588702-03:00"
   },
   "Córdoba|2027-02-06|2027-02-12|Gran Hotel Victoria|658.0": {
     "destino": "Córdoba",
@@ -589,7 +589,7 @@
     "total_usd": 680.0,
     "total_ars": 1458600.0,
     "id": "Córdoba|2027-01-05|2027-01-12|NH Córdoba Urbano|680.0",
-    "fecha_busqueda": "2026-12-09T14:18:29.994132-03:00"
+    "fecha_busqueda": "2026-12-09T15:46:43.588702-03:00"
   },
   "Córdoba|2027-01-06|2027-01-13|Amerian Cordoba|694.0": {
     "destino": "Córdoba",
@@ -909,6 +909,6 @@
     "total_usd": 743.0,
     "total_ars": 1593735.0,
     "id": "Córdoba|2027-01-05|2027-01-12|Amerian Cordoba|743.0",
-    "fecha_busqueda": "2026-12-09T14:18:29.994132-03:00"
+    "fecha_busqueda": "2026-12-09T15:46:43.588702-03:00"
   }
 }
