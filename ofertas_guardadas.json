@@ -45,7 +45,7 @@
     "total_usd": 414.0,
     "total_ars": 888030.0,
     "id": "Córdoba|2027-01-05|2027-01-12|Posada Elisa|414.0",
-    "fecha_busqueda": "2026-12-10T02:30:01.941103-03:00"
+    "fecha_busqueda": "2026-12-10T04:28:47.762473-03:00"
   },
   "Córdoba|2027-01-05|2027-01-12|Posada Elisa|416.0": {
     "destino": "Córdoba",
@@ -62,38 +62,6 @@
     "total_ars": 889616.0,
     "id": "Córdoba|2027-01-05|2027-01-12|Posada Elisa|416.0",
     "fecha_busqueda": "2026-12-08T19:44:35.445163-03:00"
-  },
-  "Córdoba|2027-02-25|2027-03-04|Gran Hotel Victoria|445.0": {
-    "destino": "Córdoba",
-    "bandera": "🇦🇷",
-    "salida": "2027-02-25",
-    "regreso": "2027-03-04",
-    "noches": 7,
-    "hotel": "Gran Hotel Victoria",
-    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312768-d1820762-Reviews-Gran_Hotel_Victoria-Cordoba_Province_of_Cordoba_Central_Argentina.html",
-    "proveedor": "Vio.com",
-    "vuelo_usd": 116.0,
-    "hotel_usd": 329.0,
-    "total_usd": 445.0,
-    "total_ars": 951632.5,
-    "id": "Córdoba|2027-02-25|2027-03-04|Gran Hotel Victoria|445.0",
-    "fecha_busqueda": "2026-12-08T15:43:36.322013-03:00"
-  },
-  "Córdoba|2027-02-21|2027-02-28|Gran Hotel Victoria|453.0": {
-    "destino": "Córdoba",
-    "bandera": "🇦🇷",
-    "salida": "2027-02-21",
-    "regreso": "2027-02-28",
-    "noches": 7,
-    "hotel": "Gran Hotel Victoria",
-    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312768-d1820762-Reviews-Gran_Hotel_Victoria-Cordoba_Province_of_Cordoba_Central_Argentina.html",
-    "proveedor": "Vio.com",
-    "vuelo_usd": 124.0,
-    "hotel_usd": 329.0,
-    "total_usd": 453.0,
-    "total_ars": 968740.5,
-    "id": "Córdoba|2027-02-21|2027-02-28|Gran Hotel Victoria|453.0",
-    "fecha_busqueda": "2026-12-08T15:43:36.322013-03:00"
   },
   "Córdoba|2027-02-06|2027-02-12|Posada Elisa|512.0": {
     "destino": "Córdoba",
@@ -141,7 +109,7 @@
     "total_usd": 514.0,
     "total_ars": 1102530.0,
     "id": "Córdoba|2027-02-06|2027-02-12|Posada Elisa|514.0",
-    "fecha_busqueda": "2026-12-10T02:30:01.941103-03:00"
+    "fecha_busqueda": "2026-12-10T04:28:47.762473-03:00"
   },
   "Córdoba|2027-02-06|2027-02-12|Posada Elisa|516.0": {
     "destino": "Córdoba",
@@ -253,7 +221,7 @@
     "total_usd": 540.0,
     "total_ars": 1158300.0,
     "id": "Córdoba|2027-01-05|2027-01-12|Gran Hotel Victoria|540.0",
-    "fecha_busqueda": "2026-12-10T02:30:01.941103-03:00"
+    "fecha_busqueda": "2026-12-10T04:28:47.762473-03:00"
   },
   "Córdoba|2027-01-05|2027-01-12|Gran Hotel Victoria|577.0": {
     "destino": "Córdoba",
@@ -349,7 +317,7 @@
     "total_usd": 658.0,
     "total_ars": 1411410.0,
     "id": "Córdoba|2027-02-06|2027-02-12|Gran Hotel Victoria|658.0",
-    "fecha_busqueda": "2026-12-10T02:30:01.941103-03:00"
+    "fecha_busqueda": "2026-12-10T04:28:47.762473-03:00"
   },
   "Córdoba|2027-02-06|2027-02-12|Gran Hotel Victoria|660.0": {
     "destino": "Córdoba",
@@ -429,7 +397,7 @@
     "total_usd": 680.0,
     "total_ars": 1458600.0,
     "id": "Córdoba|2027-01-05|2027-01-12|NH Córdoba Urbano|680.0",
-    "fecha_busqueda": "2026-12-10T02:30:01.941103-03:00"
+    "fecha_busqueda": "2026-12-10T04:28:47.762473-03:00"
   },
   "Córdoba|2027-01-05|2027-01-12|Amerian Cordoba|694.0": {
     "destino": "Córdoba",
@@ -447,22 +415,6 @@
     "id": "Córdoba|2027-01-05|2027-01-12|Amerian Cordoba|694.0",
     "fecha_busqueda": "2026-12-09T19:55:09.103461-03:00"
   },
-  "Córdoba|2027-02-21|2027-02-28|Amerian Cordoba|698.0": {
-    "destino": "Córdoba",
-    "bandera": "🇦🇷",
-    "salida": "2027-02-21",
-    "regreso": "2027-02-28",
-    "noches": 7,
-    "hotel": "Amerian Cordoba",
-    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312768-d482464-Reviews-Amerian_Cordoba-Cordoba_Province_of_Cordoba_Central_Argentina.html",
-    "proveedor": "Vio.com",
-    "vuelo_usd": 124.0,
-    "hotel_usd": 574.0,
-    "total_usd": 698.0,
-    "total_ars": 1492673.0,
-    "id": "Córdoba|2027-02-21|2027-02-28|Amerian Cordoba|698.0",
-    "fecha_busqueda": "2026-12-08T15:43:36.322013-03:00"
-  },
   "Córdoba|2027-01-05|2027-01-12|Amerian Cordoba|701.0": {
     "destino": "Córdoba",
     "bandera": "🇦🇷",
@@ -477,7 +429,7 @@
     "total_usd": 701.0,
     "total_ars": 1503645.0,
     "id": "Córdoba|2027-01-05|2027-01-12|Amerian Cordoba|701.0",
-    "fecha_busqueda": "2026-12-10T00:29:08.881099-03:00"
+    "fecha_busqueda": "2026-12-10T04:28:47.762473-03:00"
   },
   "Córdoba|2027-02-21|2027-02-28|NH Córdoba Urbano|705.0": {
     "destino": "Córdoba",
@@ -606,22 +558,6 @@
     "total_ars": 1578213.0,
     "id": "Córdoba|2027-01-05|2027-01-12|Amerian Cordoba|738.0",
     "fecha_busqueda": "2026-12-09T08:31:13.824903-03:00"
-  },
-  "Córdoba|2027-02-25|2027-03-04|Amerian Cordoba|739.0": {
-    "destino": "Córdoba",
-    "bandera": "🇦🇷",
-    "salida": "2027-02-25",
-    "regreso": "2027-03-04",
-    "noches": 7,
-    "hotel": "Amerian Cordoba",
-    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312768-d482464-Reviews-Amerian_Cordoba-Cordoba_Province_of_Cordoba_Central_Argentina.html",
-    "proveedor": "Vio.com",
-    "vuelo_usd": 116.0,
-    "hotel_usd": 623.0,
-    "total_usd": 739.0,
-    "total_ars": 1580351.5,
-    "id": "Córdoba|2027-02-25|2027-03-04|Amerian Cordoba|739.0",
-    "fecha_busqueda": "2026-12-08T15:43:36.322013-03:00"
   },
   "Córdoba|2027-01-05|2027-01-12|Amerian Cordoba|743.0": {
     "destino": "Córdoba",
