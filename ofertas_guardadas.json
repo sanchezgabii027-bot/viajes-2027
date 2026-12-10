@@ -15,21 +15,21 @@
     "id": "Córdoba|2027-01-05|2027-01-12|Posada Elisa|414.0",
     "fecha_busqueda": "2026-12-10T06:51:54.459326-03:00"
   },
-  "Córdoba|2027-01-05|2027-01-12|Posada Elisa|416.0": {
-    "destino": "Córdoba",
+  "Puerto Iguazú|2027-01-17|2027-01-22|Hotel Iguazu Royal|464.0": {
+    "destino": "Puerto Iguazú",
     "bandera": "🇦🇷",
-    "salida": "2027-01-05",
-    "regreso": "2027-01-12",
-    "noches": 7,
-    "hotel": "Posada Elisa",
-    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312768-d4105711-Reviews-Posada_Elisa-Cordoba_Province_of_Cordoba_Central_Argentina.html",
+    "salida": "2027-01-17",
+    "regreso": "2027-01-22",
+    "noches": 5,
+    "hotel": "Hotel Iguazu Royal",
+    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312806-d2139779-Reviews-Hotel_Iguazu_Royal-Puerto_Iguazu_Province_of_Misiones_Litoral.html",
     "proveedor": "Booking.com",
-    "vuelo_usd": 178.0,
-    "hotel_usd": 238.0,
-    "total_usd": 416.0,
-    "total_ars": 889616.0,
-    "id": "Córdoba|2027-01-05|2027-01-12|Posada Elisa|416.0",
-    "fecha_busqueda": "2026-12-08T19:44:35.445163-03:00"
+    "vuelo_usd": 274.0,
+    "hotel_usd": 190.0,
+    "total_usd": 464.0,
+    "total_ars": 995280.0,
+    "id": "Puerto Iguazú|2027-01-17|2027-01-22|Hotel Iguazu Royal|464.0",
+    "fecha_busqueda": "2026-12-10T08:25:24.318886-03:00"
   },
   "Córdoba|2027-02-06|2027-02-12|Posada Elisa|512.0": {
     "destino": "Córdoba",
@@ -47,6 +47,22 @@
     "id": "Córdoba|2027-02-06|2027-02-12|Posada Elisa|512.0",
     "fecha_busqueda": "2026-12-09T19:55:09.103461-03:00"
   },
+  "Mendoza|2027-02-18|2027-02-25|Umbral Del Aconcagua|513.0": {
+    "destino": "Mendoza",
+    "bandera": "🇦🇷",
+    "salida": "2027-02-18",
+    "regreso": "2027-02-25",
+    "noches": 7,
+    "hotel": "Umbral Del Aconcagua",
+    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312781-d15752742-Reviews-Umbral_Del_Aconcagua-Mendoza_Province_of_Mendoza_Cuyo.html",
+    "proveedor": "Booking.com",
+    "vuelo_usd": 212.0,
+    "hotel_usd": 301.0,
+    "total_usd": 513.0,
+    "total_ars": 1100385.0,
+    "id": "Mendoza|2027-02-18|2027-02-25|Umbral Del Aconcagua|513.0",
+    "fecha_busqueda": "2026-12-10T08:25:24.318886-03:00"
+  },
   "Córdoba|2027-02-06|2027-02-12|Posada Elisa|514.0": {
     "destino": "Córdoba",
     "bandera": "🇦🇷",
@@ -62,22 +78,6 @@
     "total_ars": 1102530.0,
     "id": "Córdoba|2027-02-06|2027-02-12|Posada Elisa|514.0",
     "fecha_busqueda": "2026-12-10T06:51:54.459326-03:00"
-  },
-  "Córdoba|2027-02-06|2027-02-12|Posada Elisa|516.0": {
-    "destino": "Córdoba",
-    "bandera": "🇦🇷",
-    "salida": "2027-02-06",
-    "regreso": "2027-02-12",
-    "noches": 6,
-    "hotel": "Posada Elisa",
-    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312768-d4105711-Reviews-Posada_Elisa-Cordoba_Province_of_Cordoba_Central_Argentina.html",
-    "proveedor": "Booking.com",
-    "vuelo_usd": 312.0,
-    "hotel_usd": 204.0,
-    "total_usd": 516.0,
-    "total_ars": 1103466.0,
-    "id": "Córdoba|2027-02-06|2027-02-12|Posada Elisa|516.0",
-    "fecha_busqueda": "2026-12-08T19:44:35.445163-03:00"
   },
   "Córdoba|2027-01-05|2027-01-12|Gran Hotel Victoria|526.0": {
     "destino": "Córdoba",
@@ -95,21 +95,21 @@
     "id": "Córdoba|2027-01-05|2027-01-12|Gran Hotel Victoria|526.0",
     "fecha_busqueda": "2026-12-09T02:15:24.695618-03:00"
   },
-  "Córdoba|2027-01-05|2027-01-12|Gran Hotel Victoria|528.0": {
-    "destino": "Córdoba",
+  "Puerto Iguazú|2027-01-14|2027-01-21|Hotel Iguazu Royal|532.0": {
+    "destino": "Puerto Iguazú",
     "bandera": "🇦🇷",
-    "salida": "2027-01-05",
-    "regreso": "2027-01-12",
+    "salida": "2027-01-14",
+    "regreso": "2027-01-21",
     "noches": 7,
-    "hotel": "Gran Hotel Victoria",
-    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312768-d1820762-Reviews-Gran_Hotel_Victoria-Cordoba_Province_of_Cordoba_Central_Argentina.html",
-    "proveedor": "Vio.com",
-    "vuelo_usd": 178.0,
-    "hotel_usd": 350.0,
-    "total_usd": 528.0,
-    "total_ars": 1129128.0,
-    "id": "Córdoba|2027-01-05|2027-01-12|Gran Hotel Victoria|528.0",
-    "fecha_busqueda": "2026-12-08T19:44:35.445163-03:00"
+    "hotel": "Hotel Iguazu Royal",
+    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312806-d2139779-Reviews-Hotel_Iguazu_Royal-Puerto_Iguazu_Province_of_Misiones_Litoral.html",
+    "proveedor": "Booking.com",
+    "vuelo_usd": 266.0,
+    "hotel_usd": 266.0,
+    "total_usd": 532.0,
+    "total_ars": 1141140.0,
+    "id": "Puerto Iguazú|2027-01-14|2027-01-21|Hotel Iguazu Royal|532.0",
+    "fecha_busqueda": "2026-12-10T08:25:24.318886-03:00"
   },
   "Córdoba|2027-01-05|2027-01-12|Gran Hotel Victoria|533.0": {
     "destino": "Córdoba",
@@ -159,6 +159,54 @@
     "id": "Córdoba|2027-01-05|2027-01-12|Gran Hotel Victoria|540.0",
     "fecha_busqueda": "2026-12-10T06:51:54.459326-03:00"
   },
+  "Mendoza|2027-01-01|2027-01-07|Umbral Del Aconcagua|558.0": {
+    "destino": "Mendoza",
+    "bandera": "🇦🇷",
+    "salida": "2027-01-01",
+    "regreso": "2027-01-07",
+    "noches": 6,
+    "hotel": "Umbral Del Aconcagua",
+    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312781-d15752742-Reviews-Umbral_Del_Aconcagua-Mendoza_Province_of_Mendoza_Cuyo.html",
+    "proveedor": "Booking.com",
+    "vuelo_usd": 252.0,
+    "hotel_usd": 306.0,
+    "total_usd": 558.0,
+    "total_ars": 1196910.0,
+    "id": "Mendoza|2027-01-01|2027-01-07|Umbral Del Aconcagua|558.0",
+    "fecha_busqueda": "2026-12-10T08:25:24.318886-03:00"
+  },
+  "Mendoza|2027-01-20|2027-01-27|Umbral Del Aconcagua|602.0": {
+    "destino": "Mendoza",
+    "bandera": "🇦🇷",
+    "salida": "2027-01-20",
+    "regreso": "2027-01-27",
+    "noches": 7,
+    "hotel": "Umbral Del Aconcagua",
+    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312781-d15752742-Reviews-Umbral_Del_Aconcagua-Mendoza_Province_of_Mendoza_Cuyo.html",
+    "proveedor": "Booking.com",
+    "vuelo_usd": 238.0,
+    "hotel_usd": 364.0,
+    "total_usd": 602.0,
+    "total_ars": 1291290.0,
+    "id": "Mendoza|2027-01-20|2027-01-27|Umbral Del Aconcagua|602.0",
+    "fecha_busqueda": "2026-12-10T08:25:24.318886-03:00"
+  },
+  "Santiago de Chile|2027-02-16|2027-02-21|Nobile Hotel Estacion Central|637.0": {
+    "destino": "Santiago de Chile",
+    "bandera": "🇨🇱",
+    "salida": "2027-02-16",
+    "regreso": "2027-02-21",
+    "noches": 5,
+    "hotel": "Nobile Hotel Estacion Central",
+    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g294305-d17766285-Reviews-Nobile_Hotel_Estacion_Central-Santiago_Santiago_Metropolitan_Region.html",
+    "proveedor": "Trip.com",
+    "vuelo_usd": 412.0,
+    "hotel_usd": 225.0,
+    "total_usd": 637.0,
+    "total_ars": 1366365.0,
+    "id": "Santiago de Chile|2027-02-16|2027-02-21|Nobile Hotel Estacion Central|637.0",
+    "fecha_busqueda": "2026-12-10T08:25:24.318886-03:00"
+  },
   "Córdoba|2027-01-05|2027-01-12|NH Córdoba Urbano|652.0": {
     "destino": "Córdoba",
     "bandera": "🇦🇷",
@@ -175,21 +223,21 @@
     "id": "Córdoba|2027-01-05|2027-01-12|NH Córdoba Urbano|652.0",
     "fecha_busqueda": "2026-12-09T02:15:24.695618-03:00"
   },
-  "Córdoba|2027-01-05|2027-01-12|NH Córdoba Urbano|654.0": {
+  "Córdoba|2027-01-05|2027-01-12|Apart Hotel Magali|654.0": {
     "destino": "Córdoba",
     "bandera": "🇦🇷",
     "salida": "2027-01-05",
     "regreso": "2027-01-12",
     "noches": 7,
-    "hotel": "NH Córdoba Urbano",
-    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312768-d305445-Reviews-NH_Cordoba_Urbano-Cordoba_Province_of_Cordoba_Central_Argentina.html",
-    "proveedor": "NH Hotels",
+    "hotel": "Apart Hotel Magali",
+    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312768-d3210396-Reviews-Apart_Hotel_Magali-Cordoba_Province_of_Cordoba_Central_Argentina.html",
+    "proveedor": "Booking.com",
     "vuelo_usd": 178.0,
     "hotel_usd": 476.0,
     "total_usd": 654.0,
-    "total_ars": 1398579.0,
-    "id": "Córdoba|2027-01-05|2027-01-12|NH Córdoba Urbano|654.0",
-    "fecha_busqueda": "2026-12-08T19:44:35.445163-03:00"
+    "total_ars": 1402830.0,
+    "id": "Córdoba|2027-01-05|2027-01-12|Apart Hotel Magali|654.0",
+    "fecha_busqueda": "2026-12-10T08:25:24.318886-03:00"
   },
   "Córdoba|2027-02-06|2027-02-12|Gran Hotel Victoria|656.0": {
     "destino": "Córdoba",
@@ -222,22 +270,6 @@
     "total_ars": 1411410.0,
     "id": "Córdoba|2027-02-06|2027-02-12|Gran Hotel Victoria|658.0",
     "fecha_busqueda": "2026-12-10T04:28:47.762473-03:00"
-  },
-  "Córdoba|2027-02-06|2027-02-12|Gran Hotel Victoria|660.0": {
-    "destino": "Córdoba",
-    "bandera": "🇦🇷",
-    "salida": "2027-02-06",
-    "regreso": "2027-02-12",
-    "noches": 6,
-    "hotel": "Gran Hotel Victoria",
-    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312768-d1820762-Reviews-Gran_Hotel_Victoria-Cordoba_Province_of_Cordoba_Central_Argentina.html",
-    "proveedor": "Vio.com",
-    "vuelo_usd": 312.0,
-    "hotel_usd": 348.0,
-    "total_usd": 660.0,
-    "total_ars": 1411410.0,
-    "id": "Córdoba|2027-02-06|2027-02-12|Gran Hotel Victoria|660.0",
-    "fecha_busqueda": "2026-12-08T19:44:35.445163-03:00"
   },
   "Puerto Iguazú|2027-01-19|2027-01-24|Hotel Saint George|668.0": {
     "destino": "Puerto Iguazú",
