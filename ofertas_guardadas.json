@@ -45,7 +45,7 @@
     "total_usd": 414.0,
     "total_ars": 888030.0,
     "id": "Córdoba|2027-01-05|2027-01-12|Posada Elisa|414.0",
-    "fecha_busqueda": "2026-12-10T00:29:08.881099-03:00"
+    "fecha_busqueda": "2026-12-10T02:30:01.941103-03:00"
   },
   "Córdoba|2027-01-05|2027-01-12|Posada Elisa|416.0": {
     "destino": "Córdoba",
@@ -141,7 +141,7 @@
     "total_usd": 514.0,
     "total_ars": 1102530.0,
     "id": "Córdoba|2027-02-06|2027-02-12|Posada Elisa|514.0",
-    "fecha_busqueda": "2026-12-10T00:29:08.881099-03:00"
+    "fecha_busqueda": "2026-12-10T02:30:01.941103-03:00"
   },
   "Córdoba|2027-02-06|2027-02-12|Posada Elisa|516.0": {
     "destino": "Córdoba",
@@ -239,6 +239,22 @@
     "id": "Córdoba|2027-01-05|2027-01-12|Gran Hotel Victoria|535.0",
     "fecha_busqueda": "2026-12-09T08:31:13.824903-03:00"
   },
+  "Córdoba|2027-01-05|2027-01-12|Gran Hotel Victoria|540.0": {
+    "destino": "Córdoba",
+    "bandera": "🇦🇷",
+    "salida": "2027-01-05",
+    "regreso": "2027-01-12",
+    "noches": 7,
+    "hotel": "Gran Hotel Victoria",
+    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312768-d1820762-Reviews-Gran_Hotel_Victoria-Cordoba_Province_of_Cordoba_Central_Argentina.html",
+    "proveedor": "Vio.com",
+    "vuelo_usd": 176.0,
+    "hotel_usd": 364.0,
+    "total_usd": 540.0,
+    "total_ars": 1158300.0,
+    "id": "Córdoba|2027-01-05|2027-01-12|Gran Hotel Victoria|540.0",
+    "fecha_busqueda": "2026-12-10T02:30:01.941103-03:00"
+  },
   "Córdoba|2027-01-05|2027-01-12|Gran Hotel Victoria|577.0": {
     "destino": "Córdoba",
     "bandera": "🇦🇷",
@@ -333,7 +349,7 @@
     "total_usd": 658.0,
     "total_ars": 1411410.0,
     "id": "Córdoba|2027-02-06|2027-02-12|Gran Hotel Victoria|658.0",
-    "fecha_busqueda": "2026-12-10T00:29:08.881099-03:00"
+    "fecha_busqueda": "2026-12-10T02:30:01.941103-03:00"
   },
   "Córdoba|2027-02-06|2027-02-12|Gran Hotel Victoria|660.0": {
     "destino": "Córdoba",
@@ -413,7 +429,7 @@
     "total_usd": 680.0,
     "total_ars": 1458600.0,
     "id": "Córdoba|2027-01-05|2027-01-12|NH Córdoba Urbano|680.0",
-    "fecha_busqueda": "2026-12-10T00:29:08.881099-03:00"
+    "fecha_busqueda": "2026-12-10T02:30:01.941103-03:00"
   },
   "Córdoba|2027-01-05|2027-01-12|Amerian Cordoba|694.0": {
     "destino": "Córdoba",
