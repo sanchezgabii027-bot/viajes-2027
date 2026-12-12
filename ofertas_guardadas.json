@@ -13,7 +13,7 @@
     "total_usd": 418.0,
     "total_ars": 899327.0,
     "id": "Córdoba|2027-01-05|2027-01-12|Posada Elisa|418.0",
-    "fecha_busqueda": "2026-12-11T19:52:37.133844-03:00"
+    "fecha_busqueda": "2026-12-11T21:58:06.379129-03:00"
   },
   "Puerto Iguazú|2027-01-17|2027-01-22|Hotel Iguazu Royal|444.0": {
     "destino": "Puerto Iguazú",
@@ -189,7 +189,7 @@
     "total_usd": 530.0,
     "total_ars": 1140295.0,
     "id": "Córdoba|2027-01-05|2027-01-12|Gran Hotel Victoria|530.0",
-    "fecha_busqueda": "2026-12-11T19:52:37.133844-03:00"
+    "fecha_busqueda": "2026-12-11T21:58:06.379129-03:00"
   },
   "Puerto Iguazú|2027-01-14|2027-01-21|Hotel Iguazu Royal|532.0": {
     "destino": "Puerto Iguazú",
@@ -222,6 +222,22 @@
     "total_ars": 1153204.0,
     "id": "Mendoza|2027-01-08|2027-01-13|Umbral Del Aconcagua|536.0",
     "fecha_busqueda": "2026-12-10T14:17:53.682000-03:00"
+  },
+  "Puerto Iguazú|2027-01-17|2027-01-22|Marcopolo Suites Iguazu|536.0": {
+    "destino": "Puerto Iguazú",
+    "bandera": "🇦🇷",
+    "salida": "2027-01-17",
+    "regreso": "2027-01-22",
+    "noches": 5,
+    "hotel": "Marcopolo Suites Iguazu",
+    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312806-d1738090-Reviews-Marcopolo_Suites_Iguazu-Puerto_Iguazu_Province_of_Misiones_Litoral.html",
+    "proveedor": "Trip.com",
+    "vuelo_usd": 276.0,
+    "hotel_usd": 260.0,
+    "total_usd": 536.0,
+    "total_ars": 1153204.0,
+    "id": "Puerto Iguazú|2027-01-17|2027-01-22|Marcopolo Suites Iguazu|536.0",
+    "fecha_busqueda": "2026-12-11T21:58:06.379129-03:00"
   },
   "Mendoza|2027-01-08|2027-01-13|Umbral Del Aconcagua|538.0": {
     "destino": "Mendoza",
@@ -286,22 +302,6 @@
     "total_ars": 1192620.0,
     "id": "Mendoza|2027-01-01|2027-01-07|Umbral Del Aconcagua|556.0",
     "fecha_busqueda": "2026-12-10T10:21:15.677345-03:00"
-  },
-  "Mendoza|2027-01-01|2027-01-07|Umbral Del Aconcagua|558.0": {
-    "destino": "Mendoza",
-    "bandera": "🇦🇷",
-    "salida": "2027-01-01",
-    "regreso": "2027-01-07",
-    "noches": 6,
-    "hotel": "Umbral Del Aconcagua",
-    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312781-d15752742-Reviews-Umbral_Del_Aconcagua-Mendoza_Province_of_Mendoza_Cuyo.html",
-    "proveedor": "Booking.com",
-    "vuelo_usd": 252.0,
-    "hotel_usd": 306.0,
-    "total_usd": 558.0,
-    "total_ars": 1196910.0,
-    "id": "Mendoza|2027-01-01|2027-01-07|Umbral Del Aconcagua|558.0",
-    "fecha_busqueda": "2026-12-10T08:25:24.318886-03:00"
   },
   "Mendoza|2027-01-07|2027-01-13|Umbral Del Aconcagua|578.0": {
     "destino": "Mendoza",
@@ -383,6 +383,22 @@
     "id": "Puerto Iguazú|2027-01-17|2027-01-22|Complejo Turistico Americano|583.0",
     "fecha_busqueda": "2026-12-11T17:55:32.763848-03:00"
   },
+  "Puerto Iguazú|2027-01-17|2027-01-22|Complejo Turistico Americano|596.0": {
+    "destino": "Puerto Iguazú",
+    "bandera": "🇦🇷",
+    "salida": "2027-01-17",
+    "regreso": "2027-01-22",
+    "noches": 5,
+    "hotel": "Complejo Turistico Americano",
+    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312806-d1151083-Reviews-Complejo_Turistico_Americano-Puerto_Iguazu_Province_of_Misiones_Litoral.html",
+    "proveedor": "Trip.com",
+    "vuelo_usd": 276.0,
+    "hotel_usd": 320.0,
+    "total_usd": 596.0,
+    "total_ars": 1282294.0,
+    "id": "Puerto Iguazú|2027-01-17|2027-01-22|Complejo Turistico Americano|596.0",
+    "fecha_busqueda": "2026-12-11T21:58:06.379129-03:00"
+  },
   "Puerto Iguazú|2027-01-17|2027-01-22|Complejo Turistico Americano|598.0": {
     "destino": "Puerto Iguazú",
     "bandera": "🇦🇷",
@@ -415,21 +431,21 @@
     "id": "Mendoza|2027-01-20|2027-01-27|Umbral Del Aconcagua|600.0",
     "fecha_busqueda": "2026-12-10T12:29:42.146131-03:00"
   },
-  "Mendoza|2027-01-20|2027-01-27|Umbral Del Aconcagua|602.0": {
-    "destino": "Mendoza",
+  "Puerto Iguazú|2027-01-17|2027-01-22|Exe Hotel Cataratas|621.0": {
+    "destino": "Puerto Iguazú",
     "bandera": "🇦🇷",
-    "salida": "2027-01-20",
-    "regreso": "2027-01-27",
-    "noches": 7,
-    "hotel": "Umbral Del Aconcagua",
-    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312781-d15752742-Reviews-Umbral_Del_Aconcagua-Mendoza_Province_of_Mendoza_Cuyo.html",
-    "proveedor": "Booking.com",
-    "vuelo_usd": 238.0,
-    "hotel_usd": 364.0,
-    "total_usd": 602.0,
-    "total_ars": 1291290.0,
-    "id": "Mendoza|2027-01-20|2027-01-27|Umbral Del Aconcagua|602.0",
-    "fecha_busqueda": "2026-12-10T08:25:24.318886-03:00"
+    "salida": "2027-01-17",
+    "regreso": "2027-01-22",
+    "noches": 5,
+    "hotel": "Exe Hotel Cataratas",
+    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312806-d313123-Reviews-Exe_Hotel_Cataratas-Puerto_Iguazu_Province_of_Misiones_Litoral.html",
+    "proveedor": "Official Site",
+    "vuelo_usd": 276.0,
+    "hotel_usd": 345.0,
+    "total_usd": 621.0,
+    "total_ars": 1336081.5,
+    "id": "Puerto Iguazú|2027-01-17|2027-01-22|Exe Hotel Cataratas|621.0",
+    "fecha_busqueda": "2026-12-11T21:58:06.379129-03:00"
   },
   "Puerto Iguazú|2027-01-17|2027-01-22|Exe Hotel Cataratas|623.0": {
     "destino": "Puerto Iguazú",
@@ -446,6 +462,22 @@
     "total_ars": 1340384.5,
     "id": "Puerto Iguazú|2027-01-17|2027-01-22|Exe Hotel Cataratas|623.0",
     "fecha_busqueda": "2026-12-11T19:52:37.133844-03:00"
+  },
+  "Puerto Iguazú|2027-01-17|2027-01-22|El Pueblito Iguazu|626.0": {
+    "destino": "Puerto Iguazú",
+    "bandera": "🇦🇷",
+    "salida": "2027-01-17",
+    "regreso": "2027-01-22",
+    "noches": 5,
+    "hotel": "El Pueblito Iguazu",
+    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312806-d7905406-Reviews-El_Pueblito_Iguazu-Puerto_Iguazu_Province_of_Misiones_Litoral.html",
+    "proveedor": "Trip.com",
+    "vuelo_usd": 276.0,
+    "hotel_usd": 350.0,
+    "total_usd": 626.0,
+    "total_ars": 1346839.0,
+    "id": "Puerto Iguazú|2027-01-17|2027-01-22|El Pueblito Iguazu|626.0",
+    "fecha_busqueda": "2026-12-11T21:58:06.379129-03:00"
   },
   "Puerto Iguazú|2027-01-17|2027-01-22|El Pueblito Iguazu|628.0": {
     "destino": "Puerto Iguazú",
@@ -493,7 +525,7 @@
     "total_usd": 632.0,
     "total_ars": 1359748.0,
     "id": "Puerto Iguazú|2027-01-14|2027-01-21|Marcopolo Suites Iguazu|632.0",
-    "fecha_busqueda": "2026-12-11T19:52:37.133844-03:00"
+    "fecha_busqueda": "2026-12-11T21:58:06.379129-03:00"
   },
   "Córdoba|2027-01-05|2027-01-12|Amerian Cordoba|635.0": {
     "destino": "Córdoba",
@@ -509,7 +541,7 @@
     "total_usd": 635.0,
     "total_ars": 1366202.5,
     "id": "Córdoba|2027-01-05|2027-01-12|Amerian Cordoba|635.0",
-    "fecha_busqueda": "2026-12-11T19:52:37.133844-03:00"
+    "fecha_busqueda": "2026-12-11T21:58:06.379129-03:00"
   },
   "Santiago de Chile|2027-02-16|2027-02-21|Nobile Hotel Estacion Central|637.0": {
     "destino": "Santiago de Chile",
@@ -589,7 +621,7 @@
     "total_usd": 656.0,
     "total_ars": 1411384.0,
     "id": "Córdoba|2027-01-05|2027-01-12|NH Córdoba Urbano|656.0",
-    "fecha_busqueda": "2026-12-11T19:52:37.133844-03:00"
+    "fecha_busqueda": "2026-12-11T21:58:06.379129-03:00"
   },
   "Córdoba|2027-02-06|2027-02-12|Gran Hotel Victoria|656.0": {
     "destino": "Córdoba",
@@ -653,7 +685,7 @@
     "total_usd": 680.0,
     "total_ars": 1463020.0,
     "id": "Mendoza|2027-01-08|2027-01-13|Amérian Executive Mendoza Hotel|680.0",
-    "fecha_busqueda": "2026-12-11T19:52:37.133844-03:00"
+    "fecha_busqueda": "2026-12-11T21:58:06.379129-03:00"
   },
   "Mendoza|2027-01-08|2027-01-13|Amérian Executive Mendoza Hotel|685.0": {
     "destino": "Mendoza",
@@ -733,7 +765,23 @@
     "total_usd": 710.0,
     "total_ars": 1527565.0,
     "id": "Mendoza|2027-01-08|2027-01-13|Posada El Encuentro|710.0",
-    "fecha_busqueda": "2026-12-11T19:52:37.133844-03:00"
+    "fecha_busqueda": "2026-12-11T21:58:06.379129-03:00"
+  },
+  "Puerto Iguazú|2027-01-14|2027-01-21|Complejo Turistico Americano|716.0": {
+    "destino": "Puerto Iguazú",
+    "bandera": "🇦🇷",
+    "salida": "2027-01-14",
+    "regreso": "2027-01-21",
+    "noches": 7,
+    "hotel": "Complejo Turistico Americano",
+    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312806-d1151083-Reviews-Complejo_Turistico_Americano-Puerto_Iguazu_Province_of_Misiones_Litoral.html",
+    "proveedor": "Trip.com",
+    "vuelo_usd": 268.0,
+    "hotel_usd": 448.0,
+    "total_usd": 716.0,
+    "total_ars": 1540474.0,
+    "id": "Puerto Iguazú|2027-01-14|2027-01-21|Complejo Turistico Americano|716.0",
+    "fecha_busqueda": "2026-12-11T21:58:06.379129-03:00"
   },
   "Mendoza|2027-01-08|2027-01-13|Amérian Executive Mendoza Hotel|725.0": {
     "destino": "Mendoza",
@@ -845,6 +893,6 @@
     "total_usd": 737.0,
     "total_ars": 1585655.5,
     "id": "Puerto Iguazú|2027-01-14|2027-01-21|Exe Hotel Cataratas|737.0",
-    "fecha_busqueda": "2026-12-11T19:52:37.133844-03:00"
+    "fecha_busqueda": "2026-12-11T21:58:06.379129-03:00"
   }
 }
