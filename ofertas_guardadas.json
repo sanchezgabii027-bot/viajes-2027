@@ -13,7 +13,7 @@
     "total_usd": 418.0,
     "total_ars": 899327.0,
     "id": "Córdoba|2027-01-05|2027-01-12|Posada Elisa|418.0",
-    "fecha_busqueda": "2026-12-12T02:07:08.352420-03:00"
+    "fecha_busqueda": "2026-12-12T04:05:11.441453-03:00"
   },
   "Puerto Iguazú|2027-01-17|2027-01-22|Hotel Iguazu Royal|444.0": {
     "destino": "Puerto Iguazú",
@@ -47,22 +47,6 @@
     "id": "Puerto Iguazú|2027-01-17|2027-01-22|Hotel Iguazu Royal|446.0",
     "fecha_busqueda": "2026-12-11T08:20:39.840101-03:00"
   },
-  "Puerto Iguazú|2027-01-17|2027-01-22|Hotel Iguazu Royal|464.0": {
-    "destino": "Puerto Iguazú",
-    "bandera": "🇦🇷",
-    "salida": "2027-01-17",
-    "regreso": "2027-01-22",
-    "noches": 5,
-    "hotel": "Hotel Iguazu Royal",
-    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312806-d2139779-Reviews-Hotel_Iguazu_Royal-Puerto_Iguazu_Province_of_Misiones_Litoral.html",
-    "proveedor": "Booking.com",
-    "vuelo_usd": 274.0,
-    "hotel_usd": 190.0,
-    "total_usd": 464.0,
-    "total_ars": 998296.0,
-    "id": "Puerto Iguazú|2027-01-17|2027-01-22|Hotel Iguazu Royal|464.0",
-    "fecha_busqueda": "2026-12-10T14:17:53.682000-03:00"
-  },
   "Puerto Iguazú|2027-01-14|2027-01-21|Hotel Iguazu Royal|504.0": {
     "destino": "Puerto Iguazú",
     "bandera": "🇦🇷",
@@ -94,22 +78,6 @@
     "total_ars": 1088659.0,
     "id": "Puerto Iguazú|2027-01-14|2027-01-21|Hotel Iguazu Royal|506.0",
     "fecha_busqueda": "2026-12-11T08:20:39.840101-03:00"
-  },
-  "Mendoza|2027-02-18|2027-02-25|Umbral Del Aconcagua|511.0": {
-    "destino": "Mendoza",
-    "bandera": "🇦🇷",
-    "salida": "2027-02-18",
-    "regreso": "2027-02-25",
-    "noches": 7,
-    "hotel": "Umbral Del Aconcagua",
-    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312781-d15752742-Reviews-Umbral_Del_Aconcagua-Mendoza_Province_of_Mendoza_Cuyo.html",
-    "proveedor": "Booking.com",
-    "vuelo_usd": 210.0,
-    "hotel_usd": 301.0,
-    "total_usd": 511.0,
-    "total_ars": 1099416.5,
-    "id": "Mendoza|2027-02-18|2027-02-25|Umbral Del Aconcagua|511.0",
-    "fecha_busqueda": "2026-12-10T14:17:53.682000-03:00"
   },
   "Mendoza|2027-02-18|2027-02-25|Umbral Del Aconcagua|513.0": {
     "destino": "Mendoza",
@@ -191,38 +159,6 @@
     "id": "Córdoba|2027-01-05|2027-01-12|Gran Hotel Victoria|530.0",
     "fecha_busqueda": "2026-12-11T21:58:06.379129-03:00"
   },
-  "Puerto Iguazú|2027-01-14|2027-01-21|Hotel Iguazu Royal|532.0": {
-    "destino": "Puerto Iguazú",
-    "bandera": "🇦🇷",
-    "salida": "2027-01-14",
-    "regreso": "2027-01-21",
-    "noches": 7,
-    "hotel": "Hotel Iguazu Royal",
-    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312806-d2139779-Reviews-Hotel_Iguazu_Royal-Puerto_Iguazu_Province_of_Misiones_Litoral.html",
-    "proveedor": "Booking.com",
-    "vuelo_usd": 266.0,
-    "hotel_usd": 266.0,
-    "total_usd": 532.0,
-    "total_ars": 1144598.0,
-    "id": "Puerto Iguazú|2027-01-14|2027-01-21|Hotel Iguazu Royal|532.0",
-    "fecha_busqueda": "2026-12-10T14:17:53.682000-03:00"
-  },
-  "Mendoza|2027-01-08|2027-01-13|Umbral Del Aconcagua|536.0": {
-    "destino": "Mendoza",
-    "bandera": "🇦🇷",
-    "salida": "2027-01-08",
-    "regreso": "2027-01-13",
-    "noches": 5,
-    "hotel": "Umbral Del Aconcagua",
-    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312781-d15752742-Reviews-Umbral_Del_Aconcagua-Mendoza_Province_of_Mendoza_Cuyo.html",
-    "proveedor": "Booking.com",
-    "vuelo_usd": 276.0,
-    "hotel_usd": 260.0,
-    "total_usd": 536.0,
-    "total_ars": 1153204.0,
-    "id": "Mendoza|2027-01-08|2027-01-13|Umbral Del Aconcagua|536.0",
-    "fecha_busqueda": "2026-12-10T14:17:53.682000-03:00"
-  },
   "Puerto Iguazú|2027-01-17|2027-01-22|Marcopolo Suites Iguazu|536.0": {
     "destino": "Puerto Iguazú",
     "bandera": "🇦🇷",
@@ -301,7 +237,23 @@
     "total_usd": 544.0,
     "total_ars": 1170416.0,
     "id": "Córdoba|2027-01-05|2027-01-12|Gran Hotel Victoria|544.0",
-    "fecha_busqueda": "2026-12-12T02:07:08.352420-03:00"
+    "fecha_busqueda": "2026-12-12T04:05:11.441453-03:00"
+  },
+  "Santiago de Chile|2027-02-16|2027-02-21|Hostal Providencia|546.0": {
+    "destino": "Santiago de Chile",
+    "bandera": "🇨🇱",
+    "salida": "2027-02-16",
+    "regreso": "2027-02-21",
+    "noches": 5,
+    "hotel": "Hostal Providencia",
+    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g294305-d1597207-Reviews-Hostal_Providencia-Santiago_Santiago_Metropolitan_Region.html",
+    "proveedor": "Vio.com",
+    "vuelo_usd": 416.0,
+    "hotel_usd": 130.0,
+    "total_usd": 546.0,
+    "total_ars": 1174719.0,
+    "id": "Santiago de Chile|2027-02-16|2027-02-21|Hostal Providencia|546.0",
+    "fecha_busqueda": "2026-12-12T04:05:11.441453-03:00"
   },
   "Santiago de Chile|2027-02-16|2027-02-21|Hostal Providencia|551.0": {
     "destino": "Santiago de Chile",
@@ -477,7 +429,7 @@
     "total_usd": 621.0,
     "total_ars": 1336081.5,
     "id": "Santiago de Chile|2027-01-24|2027-01-29|Hostal Providencia|621.0",
-    "fecha_busqueda": "2026-12-12T02:07:08.352420-03:00"
+    "fecha_busqueda": "2026-12-12T04:05:11.441453-03:00"
   },
   "Córdoba|2027-01-05|2027-01-12|Amerian Cordoba|621.0": {
     "destino": "Córdoba",
@@ -493,7 +445,7 @@
     "total_usd": 621.0,
     "total_ars": 1336081.5,
     "id": "Córdoba|2027-01-05|2027-01-12|Amerian Cordoba|621.0",
-    "fecha_busqueda": "2026-12-12T02:07:08.352420-03:00"
+    "fecha_busqueda": "2026-12-12T04:05:11.441453-03:00"
   },
   "Puerto Iguazú|2027-01-17|2027-01-22|Exe Hotel Cataratas|623.0": {
     "destino": "Puerto Iguazú",
@@ -607,22 +559,6 @@
     "id": "Santiago de Chile|2027-02-16|2027-02-21|Nobile Hotel Estacion Central|637.0",
     "fecha_busqueda": "2026-12-10T20:00:08.231421-03:00"
   },
-  "Santiago de Chile|2027-02-16|2027-02-21|Nobile Hotel Estacion Central|642.0": {
-    "destino": "Santiago de Chile",
-    "bandera": "🇨🇱",
-    "salida": "2027-02-16",
-    "regreso": "2027-02-21",
-    "noches": 5,
-    "hotel": "Nobile Hotel Estacion Central",
-    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g294305-d17766285-Reviews-Nobile_Hotel_Estacion_Central-Santiago_Santiago_Metropolitan_Region.html",
-    "proveedor": "Vio.com",
-    "vuelo_usd": 412.0,
-    "hotel_usd": 230.0,
-    "total_usd": 642.0,
-    "total_ars": 1381263.0,
-    "id": "Santiago de Chile|2027-02-16|2027-02-21|Nobile Hotel Estacion Central|642.0",
-    "fecha_busqueda": "2026-12-10T16:00:03.316610-03:00"
-  },
   "Córdoba|2027-01-05|2027-01-12|Amerian Cordoba|642.0": {
     "destino": "Córdoba",
     "bandera": "🇦🇷",
@@ -669,7 +605,7 @@
     "total_usd": 656.0,
     "total_ars": 1411384.0,
     "id": "Córdoba|2027-01-05|2027-01-12|NH Córdoba Urbano|656.0",
-    "fecha_busqueda": "2026-12-12T02:07:08.352420-03:00"
+    "fecha_busqueda": "2026-12-12T04:05:11.441453-03:00"
   },
   "Córdoba|2027-02-06|2027-02-12|Gran Hotel Victoria|656.0": {
     "destino": "Córdoba",
@@ -749,7 +685,7 @@
     "total_usd": 680.0,
     "total_ars": 1463020.0,
     "id": "Mendoza|2027-01-08|2027-01-13|Amérian Executive Mendoza Hotel|680.0",
-    "fecha_busqueda": "2026-12-11T21:58:06.379129-03:00"
+    "fecha_busqueda": "2026-12-12T04:05:11.441453-03:00"
   },
   "Mendoza|2027-01-08|2027-01-13|Amérian Executive Mendoza Hotel|685.0": {
     "destino": "Mendoza",
@@ -829,7 +765,7 @@
     "total_usd": 710.0,
     "total_ars": 1527565.0,
     "id": "Mendoza|2027-01-08|2027-01-13|Posada El Encuentro|710.0",
-    "fecha_busqueda": "2026-12-12T02:07:08.352420-03:00"
+    "fecha_busqueda": "2026-12-12T04:05:11.441453-03:00"
   },
   "Puerto Iguazú|2027-01-14|2027-01-21|Complejo Turistico Americano|716.0": {
     "destino": "Puerto Iguazú",
@@ -862,22 +798,6 @@
     "total_ars": 1559837.5,
     "id": "Mendoza|2027-01-08|2027-01-13|Amérian Executive Mendoza Hotel|725.0",
     "fecha_busqueda": "2026-12-11T12:21:26.349177-03:00"
-  },
-  "Mendoza|2027-01-08|2027-01-13|Lujan de Cuyo B&B|726.0": {
-    "destino": "Mendoza",
-    "bandera": "🇦🇷",
-    "salida": "2027-01-08",
-    "regreso": "2027-01-13",
-    "noches": 5,
-    "hotel": "Lujan de Cuyo B&B",
-    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g1102365-d1570216-Reviews-Lujan_de_Cuyo_B_B-Lujan_de_Cuyo_Mendoza_Province_of_Mendoza_Cuyo.html",
-    "proveedor": "Vio.com",
-    "vuelo_usd": 276.0,
-    "hotel_usd": 450.0,
-    "total_usd": 726.0,
-    "total_ars": 1561989.0,
-    "id": "Mendoza|2027-01-08|2027-01-13|Lujan de Cuyo B&B|726.0",
-    "fecha_busqueda": "2026-12-10T14:17:53.682000-03:00"
   },
   "Mendoza|2027-01-07|2027-01-13|Villaggio Hotel Boutique|728.0": {
     "destino": "Mendoza",
