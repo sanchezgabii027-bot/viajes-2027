@@ -13,7 +13,7 @@
     "total_usd": 416.0,
     "total_ars": 895024.0,
     "id": "Córdoba|2027-01-05|2027-01-12|Posada Elisa|416.0",
-    "fecha_busqueda": "2026-12-13T06:30:18.884124-03:00"
+    "fecha_busqueda": "2026-12-13T08:02:46.883647-03:00"
   },
   "Córdoba|2027-01-05|2027-01-12|Posada Elisa|418.0": {
     "destino": "Córdoba",
@@ -63,22 +63,6 @@
     "id": "Puerto Iguazú|2027-01-17|2027-01-22|Marcopolo Suites Iguazu|536.0",
     "fecha_busqueda": "2026-12-11T21:58:06.379129-03:00"
   },
-  "Puerto Iguazú|2027-01-17|2027-01-22|Marcopolo Suites Iguazu|538.0": {
-    "destino": "Puerto Iguazú",
-    "bandera": "🇦🇷",
-    "salida": "2027-01-17",
-    "regreso": "2027-01-22",
-    "noches": 5,
-    "hotel": "Marcopolo Suites Iguazu",
-    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312806-d1738090-Reviews-Marcopolo_Suites_Iguazu-Puerto_Iguazu_Province_of_Misiones_Litoral.html",
-    "proveedor": "Trip.com",
-    "vuelo_usd": 278.0,
-    "hotel_usd": 260.0,
-    "total_usd": 538.0,
-    "total_ars": 1157507.0,
-    "id": "Puerto Iguazú|2027-01-17|2027-01-22|Marcopolo Suites Iguazu|538.0",
-    "fecha_busqueda": "2026-12-11T19:52:37.133844-03:00"
-  },
   "Córdoba|2027-01-05|2027-01-12|Gran Hotel Victoria|542.0": {
     "destino": "Córdoba",
     "bandera": "🇦🇷",
@@ -93,7 +77,7 @@
     "total_usd": 542.0,
     "total_ars": 1166113.0,
     "id": "Córdoba|2027-01-05|2027-01-12|Gran Hotel Victoria|542.0",
-    "fecha_busqueda": "2026-12-13T06:30:18.884124-03:00"
+    "fecha_busqueda": "2026-12-13T08:02:46.883647-03:00"
   },
   "Córdoba|2027-01-05|2027-01-12|Gran Hotel Victoria|544.0": {
     "destino": "Córdoba",
@@ -223,22 +207,6 @@
     "id": "Puerto Iguazú|2027-01-17|2027-01-22|Complejo Turistico Americano|596.0",
     "fecha_busqueda": "2026-12-11T21:58:06.379129-03:00"
   },
-  "Puerto Iguazú|2027-01-17|2027-01-22|Complejo Turistico Americano|598.0": {
-    "destino": "Puerto Iguazú",
-    "bandera": "🇦🇷",
-    "salida": "2027-01-17",
-    "regreso": "2027-01-22",
-    "noches": 5,
-    "hotel": "Complejo Turistico Americano",
-    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312806-d1151083-Reviews-Complejo_Turistico_Americano-Puerto_Iguazu_Province_of_Misiones_Litoral.html",
-    "proveedor": "Trip.com",
-    "vuelo_usd": 278.0,
-    "hotel_usd": 320.0,
-    "total_usd": 598.0,
-    "total_ars": 1286597.0,
-    "id": "Puerto Iguazú|2027-01-17|2027-01-22|Complejo Turistico Americano|598.0",
-    "fecha_busqueda": "2026-12-11T19:52:37.133844-03:00"
-  },
   "Santiago de Chile|2027-01-24|2027-01-29|Hostal Providencia|612.0": {
     "destino": "Santiago de Chile",
     "bandera": "🇨🇱",
@@ -285,7 +253,7 @@
     "total_usd": 619.0,
     "total_ars": 1331778.5,
     "id": "Córdoba|2027-01-05|2027-01-12|Amerian Cordoba|619.0",
-    "fecha_busqueda": "2026-12-13T06:30:18.884124-03:00"
+    "fecha_busqueda": "2026-12-13T08:02:46.883647-03:00"
   },
   "Puerto Iguazú|2027-01-17|2027-01-22|Exe Hotel Cataratas|621.0": {
     "destino": "Puerto Iguazú",
@@ -335,22 +303,6 @@
     "id": "Córdoba|2027-01-05|2027-01-12|Amerian Cordoba|621.0",
     "fecha_busqueda": "2026-12-12T19:50:21.952230-03:00"
   },
-  "Puerto Iguazú|2027-01-17|2027-01-22|Exe Hotel Cataratas|623.0": {
-    "destino": "Puerto Iguazú",
-    "bandera": "🇦🇷",
-    "salida": "2027-01-17",
-    "regreso": "2027-01-22",
-    "noches": 5,
-    "hotel": "Exe Hotel Cataratas",
-    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312806-d313123-Reviews-Exe_Hotel_Cataratas-Puerto_Iguazu_Province_of_Misiones_Litoral.html",
-    "proveedor": "Official Site",
-    "vuelo_usd": 278.0,
-    "hotel_usd": 345.0,
-    "total_usd": 623.0,
-    "total_ars": 1340384.5,
-    "id": "Puerto Iguazú|2027-01-17|2027-01-22|Exe Hotel Cataratas|623.0",
-    "fecha_busqueda": "2026-12-11T19:52:37.133844-03:00"
-  },
   "Puerto Iguazú|2027-01-17|2027-01-22|El Pueblito Iguazu|626.0": {
     "destino": "Puerto Iguazú",
     "bandera": "🇦🇷",
@@ -382,22 +334,6 @@
     "total_ars": 1346839.0,
     "id": "Santiago de Chile|2027-01-23|2027-01-28|Hostal Providencia|626.0",
     "fecha_busqueda": "2026-12-13T00:30:49.849449-03:00"
-  },
-  "Puerto Iguazú|2027-01-17|2027-01-22|El Pueblito Iguazu|628.0": {
-    "destino": "Puerto Iguazú",
-    "bandera": "🇦🇷",
-    "salida": "2027-01-17",
-    "regreso": "2027-01-22",
-    "noches": 5,
-    "hotel": "El Pueblito Iguazu",
-    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312806-d7905406-Reviews-El_Pueblito_Iguazu-Puerto_Iguazu_Province_of_Misiones_Litoral.html",
-    "proveedor": "Trip.com",
-    "vuelo_usd": 278.0,
-    "hotel_usd": 350.0,
-    "total_usd": 628.0,
-    "total_ars": 1351142.0,
-    "id": "Puerto Iguazú|2027-01-17|2027-01-22|El Pueblito Iguazu|628.0",
-    "fecha_busqueda": "2026-12-11T19:52:37.133844-03:00"
   },
   "Santiago de Chile|2027-01-23|2027-01-28|Hostal Providencia|628.0": {
     "destino": "Santiago de Chile",
@@ -525,7 +461,7 @@
     "total_usd": 654.0,
     "total_ars": 1407081.0,
     "id": "Córdoba|2027-01-05|2027-01-12|NH Córdoba Urbano|654.0",
-    "fecha_busqueda": "2026-12-13T06:30:18.884124-03:00"
+    "fecha_busqueda": "2026-12-13T08:02:46.883647-03:00"
   },
   "Córdoba|2027-01-05|2027-01-12|NH Córdoba Urbano|656.0": {
     "destino": "Córdoba",
@@ -590,22 +526,6 @@
     "total_ars": 1473777.5,
     "id": "Mendoza|2027-01-08|2027-01-13|Amérian Executive Mendoza Hotel|685.0",
     "fecha_busqueda": "2026-12-12T17:52:16.008436-03:00"
-  },
-  "Puerto Iguazú|2027-01-14|2027-01-21|Complejo Turistico Americano|695.0": {
-    "destino": "Puerto Iguazú",
-    "bandera": "🇦🇷",
-    "salida": "2027-01-14",
-    "regreso": "2027-01-21",
-    "noches": 7,
-    "hotel": "Complejo Turistico Americano",
-    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312806-d1151083-Reviews-Complejo_Turistico_Americano-Puerto_Iguazu_Province_of_Misiones_Litoral.html",
-    "proveedor": "Agoda.com",
-    "vuelo_usd": 268.0,
-    "hotel_usd": 427.0,
-    "total_usd": 695.0,
-    "total_ars": 1495292.5,
-    "id": "Puerto Iguazú|2027-01-14|2027-01-21|Complejo Turistico Americano|695.0",
-    "fecha_busqueda": "2026-12-11T19:52:37.133844-03:00"
   },
   "Santiago de Chile|2027-01-11|2027-01-18|Hostal Providencia|709.0": {
     "destino": "Santiago de Chile",
