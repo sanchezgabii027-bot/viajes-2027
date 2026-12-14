@@ -13,7 +13,7 @@
     "total_usd": 416.0,
     "total_ars": 895024.0,
     "id": "Córdoba|2027-01-05|2027-01-12|Posada Elisa|416.0",
-    "fecha_busqueda": "2026-12-14T14:21:39.573767-03:00"
+    "fecha_busqueda": "2026-12-14T16:07:12.769218-03:00"
   },
   "Córdoba|2027-01-05|2027-01-12|Gran Hotel Victoria|542.0": {
     "destino": "Córdoba",
@@ -61,7 +61,7 @@
     "total_usd": 577.0,
     "total_ars": 1241415.5,
     "id": "Córdoba|2027-01-05|2027-01-12|Gran Hotel Victoria|577.0",
-    "fecha_busqueda": "2026-12-14T14:21:39.573767-03:00"
+    "fecha_busqueda": "2026-12-14T16:07:12.769218-03:00"
   },
   "Córdoba|2027-01-05|2027-01-12|Amerian Cordoba|619.0": {
     "destino": "Córdoba",
@@ -77,7 +77,7 @@
     "total_usd": 619.0,
     "total_ars": 1331778.5,
     "id": "Córdoba|2027-01-05|2027-01-12|Amerian Cordoba|619.0",
-    "fecha_busqueda": "2026-12-14T14:21:39.573767-03:00"
+    "fecha_busqueda": "2026-12-14T16:07:12.769218-03:00"
   },
   "Córdoba|2027-01-05|2027-01-12|Amerian Cordoba|633.0": {
     "destino": "Córdoba",
@@ -191,6 +191,22 @@
     "id": "Córdoba|2027-01-05|2027-01-12|NH Córdoba Urbano|682.0",
     "fecha_busqueda": "2026-12-14T12:41:35.142174-03:00"
   },
+  "Córdoba|2027-01-05|2027-01-12|NH Córdoba Urbano|689.0": {
+    "destino": "Córdoba",
+    "bandera": "🇦🇷",
+    "salida": "2027-01-05",
+    "regreso": "2027-01-12",
+    "noches": 7,
+    "hotel": "NH Córdoba Urbano",
+    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312768-d305445-Reviews-NH_Cordoba_Urbano-Cordoba_Province_of_Cordoba_Central_Argentina.html",
+    "proveedor": "NH Hotels",
+    "vuelo_usd": 178.0,
+    "hotel_usd": 511.0,
+    "total_usd": 689.0,
+    "total_ars": 1482383.5,
+    "id": "Córdoba|2027-01-05|2027-01-12|NH Córdoba Urbano|689.0",
+    "fecha_busqueda": "2026-12-14T16:07:12.769218-03:00"
+  },
   "Mendoza|2027-02-18|2027-02-25|Amérian Executive Mendoza Hotel|709.0": {
     "destino": "Mendoza",
     "bandera": "🇦🇷",
@@ -237,6 +253,6 @@
     "total_usd": 740.0,
     "total_ars": 1592110.0,
     "id": "Puerto Iguazú|2027-02-19|2027-02-24|Hotel Saint George|740.0",
-    "fecha_busqueda": "2026-12-14T14:21:39.573767-03:00"
+    "fecha_busqueda": "2026-12-14T16:07:12.769218-03:00"
   }
 }
