@@ -13,7 +13,7 @@
     "total_usd": 416.0,
     "total_ars": 895024.0,
     "id": "Córdoba|2027-01-05|2027-01-12|Posada Elisa|416.0",
-    "fecha_busqueda": "2026-12-14T02:33:24.637717-03:00"
+    "fecha_busqueda": "2026-12-14T04:47:45.888993-03:00"
   },
   "Córdoba|2027-01-05|2027-01-12|Posada Elisa|418.0": {
     "destino": "Córdoba",
@@ -45,7 +45,7 @@
     "total_usd": 542.0,
     "total_ars": 1166113.0,
     "id": "Córdoba|2027-01-05|2027-01-12|Gran Hotel Victoria|542.0",
-    "fecha_busqueda": "2026-12-14T02:33:24.637717-03:00"
+    "fecha_busqueda": "2026-12-14T04:47:45.888993-03:00"
   },
   "Córdoba|2027-01-05|2027-01-12|Gran Hotel Victoria|544.0": {
     "destino": "Córdoba",
@@ -221,7 +221,7 @@
     "total_usd": 654.0,
     "total_ars": 1407081.0,
     "id": "Córdoba|2027-01-05|2027-01-12|NH Córdoba Urbano|654.0",
-    "fecha_busqueda": "2026-12-14T02:33:24.637717-03:00"
+    "fecha_busqueda": "2026-12-14T04:47:45.888993-03:00"
   },
   "Córdoba|2027-01-05|2027-01-12|NH Córdoba Urbano|656.0": {
     "destino": "Córdoba",
@@ -238,6 +238,22 @@
     "total_ars": 1411384.0,
     "id": "Córdoba|2027-01-05|2027-01-12|NH Córdoba Urbano|656.0",
     "fecha_busqueda": "2026-12-12T19:50:21.952230-03:00"
+  },
+  "Córdoba|2027-01-05|2027-01-12|Amerian Cordoba|668.0": {
+    "destino": "Córdoba",
+    "bandera": "🇦🇷",
+    "salida": "2027-01-05",
+    "regreso": "2027-01-12",
+    "noches": 7,
+    "hotel": "Amerian Cordoba",
+    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312768-d482464-Reviews-Amerian_Cordoba-Cordoba_Province_of_Cordoba_Central_Argentina.html",
+    "proveedor": "Agoda.com",
+    "vuelo_usd": 178.0,
+    "hotel_usd": 490.0,
+    "total_usd": 668.0,
+    "total_ars": 1437202.0,
+    "id": "Córdoba|2027-01-05|2027-01-12|Amerian Cordoba|668.0",
+    "fecha_busqueda": "2026-12-14T04:47:45.888993-03:00"
   },
   "Córdoba|2027-01-05|2027-01-12|Amerian Cordoba|675.0": {
     "destino": "Córdoba",
@@ -366,5 +382,21 @@
     "total_ars": 1585655.5,
     "id": "Mendoza|2027-02-18|2027-02-25|Amérian Executive Mendoza Hotel|737.0",
     "fecha_busqueda": "2026-12-13T17:42:09.015887-03:00"
+  },
+  "Puerto Iguazú|2027-02-19|2027-02-24|Hotel Saint George|740.0": {
+    "destino": "Puerto Iguazú",
+    "bandera": "🇦🇷",
+    "salida": "2027-02-19",
+    "regreso": "2027-02-24",
+    "noches": 5,
+    "hotel": "Hotel Saint George",
+    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312806-d313122-Reviews-Hotel_Saint_George-Puerto_Iguazu_Province_of_Misiones_Litoral.html",
+    "proveedor": "Agoda.com",
+    "vuelo_usd": 220.0,
+    "hotel_usd": 520.0,
+    "total_usd": 740.0,
+    "total_ars": 1592110.0,
+    "id": "Puerto Iguazú|2027-02-19|2027-02-24|Hotel Saint George|740.0",
+    "fecha_busqueda": "2026-12-14T04:47:45.888993-03:00"
   }
 }
