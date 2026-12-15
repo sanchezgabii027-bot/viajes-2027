@@ -13,7 +13,7 @@
     "total_usd": 416.0,
     "total_ars": 895024.0,
     "id": "Córdoba|2027-01-05|2027-01-12|Posada Elisa|416.0",
-    "fecha_busqueda": "2026-12-15T00:24:43.324817-03:00"
+    "fecha_busqueda": "2026-12-15T02:26:02.259308-03:00"
   },
   "Córdoba|2027-01-05|2027-01-12|Gran Hotel Victoria|542.0": {
     "destino": "Córdoba",
@@ -29,7 +29,7 @@
     "total_usd": 542.0,
     "total_ars": 1166113.0,
     "id": "Córdoba|2027-01-05|2027-01-12|Gran Hotel Victoria|542.0",
-    "fecha_busqueda": "2026-12-15T00:24:43.324817-03:00"
+    "fecha_busqueda": "2026-12-15T02:26:02.259308-03:00"
   },
   "Córdoba|2027-01-05|2027-01-12|Amerian Cordoba|570.0": {
     "destino": "Córdoba",
@@ -87,13 +87,13 @@
     "noches": 7,
     "hotel": "Amerian Cordoba",
     "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312768-d482464-Reviews-Amerian_Cordoba-Cordoba_Province_of_Cordoba_Central_Argentina.html",
-    "proveedor": "Agoda.com",
+    "proveedor": "Trip.com",
     "vuelo_usd": 178.0,
     "hotel_usd": 455.0,
     "total_usd": 633.0,
     "total_ars": 1361899.5,
     "id": "Córdoba|2027-01-05|2027-01-12|Amerian Cordoba|633.0",
-    "fecha_busqueda": "2026-12-14T12:41:35.142174-03:00"
+    "fecha_busqueda": "2026-12-15T02:26:02.259308-03:00"
   },
   "Córdoba|2027-01-05|2027-01-12|Amerian Cordoba|640.0": {
     "destino": "Córdoba",
@@ -189,7 +189,7 @@
     "total_usd": 682.0,
     "total_ars": 1467323.0,
     "id": "Córdoba|2027-01-05|2027-01-12|NH Córdoba Urbano|682.0",
-    "fecha_busqueda": "2026-12-15T00:24:43.324817-03:00"
+    "fecha_busqueda": "2026-12-15T02:26:02.259308-03:00"
   },
   "Córdoba|2027-01-05|2027-01-12|NH Córdoba Urbano|689.0": {
     "destino": "Córdoba",
@@ -206,22 +206,6 @@
     "total_ars": 1482383.5,
     "id": "Córdoba|2027-01-05|2027-01-12|NH Córdoba Urbano|689.0",
     "fecha_busqueda": "2026-12-14T16:07:12.769218-03:00"
-  },
-  "Mendoza|2027-02-18|2027-02-25|Amérian Executive Mendoza Hotel|709.0": {
-    "destino": "Mendoza",
-    "bandera": "🇦🇷",
-    "salida": "2027-02-18",
-    "regreso": "2027-02-25",
-    "noches": 7,
-    "hotel": "Amérian Executive Mendoza Hotel",
-    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312781-d673460-Reviews-Amerian_Executive_Mendoza_Hotel-Mendoza_Province_of_Mendoza_Cuyo.html",
-    "proveedor": "Vio.com",
-    "vuelo_usd": 212.0,
-    "hotel_usd": 497.0,
-    "total_usd": 709.0,
-    "total_ars": 1525413.5,
-    "id": "Mendoza|2027-02-18|2027-02-25|Amérian Executive Mendoza Hotel|709.0",
-    "fecha_busqueda": "2026-12-13T13:52:45.325523-03:00"
   },
   "Mendoza|2027-02-18|2027-02-25|Amérian Executive Mendoza Hotel|737.0": {
     "destino": "Mendoza",
