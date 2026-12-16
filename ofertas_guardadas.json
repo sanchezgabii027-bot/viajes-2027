@@ -1,4 +1,20 @@
 {
+  "Córdoba|2027-01-25|2027-01-31|Posada Elisa|368.0": {
+    "destino": "Córdoba",
+    "bandera": "🇦🇷",
+    "salida": "2027-01-25",
+    "regreso": "2027-01-31",
+    "noches": 6,
+    "hotel": "Posada Elisa",
+    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312768-d4105711-Reviews-Posada_Elisa-Cordoba_Province_of_Cordoba_Central_Argentina.html",
+    "proveedor": "Booking.com",
+    "vuelo_usd": 164.0,
+    "hotel_usd": 204.0,
+    "total_usd": 368.0,
+    "total_ars": 786968.0,
+    "id": "Córdoba|2027-01-25|2027-01-31|Posada Elisa|368.0",
+    "fecha_busqueda": "2026-12-16T19:22:41.553475-03:00"
+  },
   "Córdoba|2027-01-05|2027-01-12|Posada Elisa|416.0": {
     "destino": "Córdoba",
     "bandera": "🇦🇷",
@@ -45,7 +61,7 @@
     "total_usd": 424.0,
     "total_ars": 906724.0,
     "id": "Córdoba|2027-02-12|2027-02-19|Posada Elisa|424.0",
-    "fecha_busqueda": "2026-12-16T17:23:27.803710-03:00"
+    "fecha_busqueda": "2026-12-16T19:22:41.553475-03:00"
   },
   "Santiago de Chile|2027-02-17|2027-02-24|Hostal Providencia|444.0": {
     "destino": "Santiago de Chile",
@@ -95,6 +111,22 @@
     "id": "Santiago de Chile|2027-02-17|2027-02-24|Hostal Providencia|458.0",
     "fecha_busqueda": "2026-12-16T01:30:54.556116-03:00"
   },
+  "Córdoba|2027-01-25|2027-01-31|Gran Hotel Victoria|482.0": {
+    "destino": "Córdoba",
+    "bandera": "🇦🇷",
+    "salida": "2027-01-25",
+    "regreso": "2027-01-31",
+    "noches": 6,
+    "hotel": "Gran Hotel Victoria",
+    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312768-d1820762-Reviews-Gran_Hotel_Victoria-Cordoba_Province_of_Cordoba_Central_Argentina.html",
+    "proveedor": "Vio.com",
+    "vuelo_usd": 164.0,
+    "hotel_usd": 318.0,
+    "total_usd": 482.0,
+    "total_ars": 1030757.0,
+    "id": "Córdoba|2027-01-25|2027-01-31|Gran Hotel Victoria|482.0",
+    "fecha_busqueda": "2026-12-16T19:22:41.553475-03:00"
+  },
   "Córdoba|2027-02-12|2027-02-19|Gran Hotel Victoria|513.0": {
     "destino": "Córdoba",
     "bandera": "🇦🇷",
@@ -125,7 +157,7 @@
     "total_usd": 515.0,
     "total_ars": 1101327.5,
     "id": "Córdoba|2027-02-12|2027-02-19|Gran Hotel Victoria|515.0",
-    "fecha_busqueda": "2026-12-16T17:23:27.803710-03:00"
+    "fecha_busqueda": "2026-12-16T19:22:41.553475-03:00"
   },
   "Córdoba|2027-02-12|2027-02-19|Gran Hotel Victoria|520.0": {
     "destino": "Córdoba",
@@ -222,6 +254,22 @@
     "total_ars": 1254324.5,
     "id": "Córdoba|2027-02-12|2027-02-19|Gran Hotel Victoria|583.0",
     "fecha_busqueda": "2026-12-15T08:24:48.799297-03:00"
+  },
+  "Córdoba|2027-01-25|2027-01-31|NH Córdoba Urbano|590.0": {
+    "destino": "Córdoba",
+    "bandera": "🇦🇷",
+    "salida": "2027-01-25",
+    "regreso": "2027-01-31",
+    "noches": 6,
+    "hotel": "NH Córdoba Urbano",
+    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312768-d305445-Reviews-NH_Cordoba_Urbano-Cordoba_Province_of_Cordoba_Central_Argentina.html",
+    "proveedor": "Vio.com",
+    "vuelo_usd": 164.0,
+    "hotel_usd": 426.0,
+    "total_usd": 590.0,
+    "total_ars": 1261715.0,
+    "id": "Córdoba|2027-01-25|2027-01-31|NH Córdoba Urbano|590.0",
+    "fecha_busqueda": "2026-12-16T19:22:41.553475-03:00"
   },
   "Santiago de Chile|2027-01-24|2027-01-29|Hostal Providencia|610.0": {
     "destino": "Santiago de Chile",
@@ -335,6 +383,22 @@
     "id": "Santiago de Chile|2027-01-23|2027-01-28|Hostal Providencia|629.0",
     "fecha_busqueda": "2026-12-16T05:41:52.198601-03:00"
   },
+  "Córdoba|2027-01-25|2027-01-31|Amerian Cordoba|632.0": {
+    "destino": "Córdoba",
+    "bandera": "🇦🇷",
+    "salida": "2027-01-25",
+    "regreso": "2027-01-31",
+    "noches": 6,
+    "hotel": "Amerian Cordoba",
+    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312768-d482464-Reviews-Amerian_Cordoba-Cordoba_Province_of_Cordoba_Central_Argentina.html",
+    "proveedor": "Vio.com",
+    "vuelo_usd": 164.0,
+    "hotel_usd": 468.0,
+    "total_usd": 632.0,
+    "total_ars": 1351532.0,
+    "id": "Córdoba|2027-01-25|2027-01-31|Amerian Cordoba|632.0",
+    "fecha_busqueda": "2026-12-16T19:22:41.553475-03:00"
+  },
   "Santiago de Chile|2027-01-23|2027-01-28|Hostal Providencia|631.0": {
     "destino": "Santiago de Chile",
     "bandera": "🇨🇱",
@@ -445,7 +509,7 @@
     "total_usd": 739.0,
     "total_ars": 1580351.5,
     "id": "Córdoba|2027-02-12|2027-02-19|Amerian Cordoba|739.0",
-    "fecha_busqueda": "2026-12-16T17:23:27.803710-03:00"
+    "fecha_busqueda": "2026-12-16T19:22:41.553475-03:00"
   },
   "Córdoba|2027-02-12|2027-02-19|Amerian Cordoba|737.0": {
     "destino": "Córdoba",
