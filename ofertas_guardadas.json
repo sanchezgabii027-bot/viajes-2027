@@ -29,7 +29,7 @@
     "total_usd": 422.0,
     "total_ars": 905190.0,
     "id": "Córdoba|2027-02-12|2027-02-19|Posada Elisa|422.0",
-    "fecha_busqueda": "2026-12-16T07:36:57.146222-03:00"
+    "fecha_busqueda": "2026-12-16T11:37:48.076997-03:00"
   },
   "Santiago de Chile|2027-02-17|2027-02-24|Hostal Providencia|444.0": {
     "destino": "Santiago de Chile",
@@ -93,7 +93,7 @@
     "total_usd": 513.0,
     "total_ars": 1100385.0,
     "id": "Córdoba|2027-02-12|2027-02-19|Gran Hotel Victoria|513.0",
-    "fecha_busqueda": "2026-12-16T07:36:57.146222-03:00"
+    "fecha_busqueda": "2026-12-16T11:37:48.076997-03:00"
   },
   "Córdoba|2027-02-12|2027-02-19|Gran Hotel Victoria|520.0": {
     "destino": "Córdoba",
@@ -174,22 +174,6 @@
     "total_ars": 1237665.0,
     "id": "Santiago de Chile|2027-02-17|2027-02-24|Nobile Hotel Estacion Central|577.0",
     "fecha_busqueda": "2026-12-16T01:30:54.556116-03:00"
-  },
-  "Córdoba|2027-01-05|2027-01-12|Gran Hotel Victoria|577.0": {
-    "destino": "Córdoba",
-    "bandera": "🇦🇷",
-    "salida": "2027-01-05",
-    "regreso": "2027-01-12",
-    "noches": 7,
-    "hotel": "Gran Hotel Victoria",
-    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312768-d1820762-Reviews-Gran_Hotel_Victoria-Cordoba_Province_of_Cordoba_Central_Argentina.html",
-    "proveedor": "Booking.com",
-    "vuelo_usd": 178.0,
-    "hotel_usd": 399.0,
-    "total_usd": 577.0,
-    "total_ars": 1241415.5,
-    "id": "Córdoba|2027-01-05|2027-01-12|Gran Hotel Victoria|577.0",
-    "fecha_busqueda": "2026-12-14T20:01:34.461559-03:00"
   },
   "Córdoba|2027-02-12|2027-02-19|Gran Hotel Victoria|583.0": {
     "destino": "Córdoba",
@@ -445,7 +429,7 @@
     "total_usd": 737.0,
     "total_ars": 1580865.0,
     "id": "Córdoba|2027-02-12|2027-02-19|Amerian Cordoba|737.0",
-    "fecha_busqueda": "2026-12-16T05:41:52.198601-03:00"
+    "fecha_busqueda": "2026-12-16T11:37:48.076997-03:00"
   },
   "Santiago de Chile|2027-01-24|2027-01-29|Nobile Hotel Estacion Central|740.0": {
     "destino": "Santiago de Chile",
