@@ -43,9 +43,9 @@
     "vuelo_usd": 186.0,
     "hotel_usd": 238.0,
     "total_usd": 424.0,
-    "total_ars": 909480.0,
+    "total_ars": 906724.0,
     "id": "Córdoba|2027-02-12|2027-02-19|Posada Elisa|424.0",
-    "fecha_busqueda": "2026-12-16T13:21:47.588062-03:00"
+    "fecha_busqueda": "2026-12-16T15:26:11.952539-03:00"
   },
   "Santiago de Chile|2027-02-17|2027-02-24|Hostal Providencia|444.0": {
     "destino": "Santiago de Chile",
@@ -123,9 +123,9 @@
     "vuelo_usd": 186.0,
     "hotel_usd": 329.0,
     "total_usd": 515.0,
-    "total_ars": 1104675.0,
+    "total_ars": 1101327.5,
     "id": "Córdoba|2027-02-12|2027-02-19|Gran Hotel Victoria|515.0",
-    "fecha_busqueda": "2026-12-16T13:21:47.588062-03:00"
+    "fecha_busqueda": "2026-12-16T15:26:11.952539-03:00"
   },
   "Córdoba|2027-02-12|2027-02-19|Gran Hotel Victoria|520.0": {
     "destino": "Córdoba",
@@ -351,22 +351,6 @@
     "id": "Santiago de Chile|2027-01-23|2027-01-28|Hostal Providencia|631.0",
     "fecha_busqueda": "2026-12-15T19:58:12.374537-03:00"
   },
-  "Córdoba|2027-01-05|2027-01-12|Amerian Cordoba|633.0": {
-    "destino": "Córdoba",
-    "bandera": "🇦🇷",
-    "salida": "2027-01-05",
-    "regreso": "2027-01-12",
-    "noches": 7,
-    "hotel": "Amerian Cordoba",
-    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312768-d482464-Reviews-Amerian_Cordoba-Cordoba_Province_of_Cordoba_Central_Argentina.html",
-    "proveedor": "Trip.com",
-    "vuelo_usd": 178.0,
-    "hotel_usd": 455.0,
-    "total_usd": 633.0,
-    "total_ars": 1361899.5,
-    "id": "Córdoba|2027-01-05|2027-01-12|Amerian Cordoba|633.0",
-    "fecha_busqueda": "2026-12-15T02:26:02.259308-03:00"
-  },
   "Santiago de Chile|2027-01-23|2027-01-28|Hostal Providencia|636.0": {
     "destino": "Santiago de Chile",
     "bandera": "🇨🇱",
@@ -447,6 +431,22 @@
     "id": "Santiago de Chile|2027-01-23|2027-01-28|Nobile Hotel Estacion Central|736.0",
     "fecha_busqueda": "2026-12-15T16:00:10.876101-03:00"
   },
+  "Córdoba|2027-02-12|2027-02-19|Amerian Cordoba|739.0": {
+    "destino": "Córdoba",
+    "bandera": "🇦🇷",
+    "salida": "2027-02-12",
+    "regreso": "2027-02-19",
+    "noches": 7,
+    "hotel": "Amerian Cordoba",
+    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312768-d482464-Reviews-Amerian_Cordoba-Cordoba_Province_of_Cordoba_Central_Argentina.html",
+    "proveedor": "Vio.com",
+    "vuelo_usd": 186.0,
+    "hotel_usd": 553.0,
+    "total_usd": 739.0,
+    "total_ars": 1580351.5,
+    "id": "Córdoba|2027-02-12|2027-02-19|Amerian Cordoba|739.0",
+    "fecha_busqueda": "2026-12-16T15:26:11.952539-03:00"
+  },
   "Córdoba|2027-02-12|2027-02-19|Amerian Cordoba|737.0": {
     "destino": "Córdoba",
     "bandera": "🇦🇷",
@@ -462,22 +462,6 @@
     "total_ars": 1580865.0,
     "id": "Córdoba|2027-02-12|2027-02-19|Amerian Cordoba|737.0",
     "fecha_busqueda": "2026-12-16T11:37:48.076997-03:00"
-  },
-  "Córdoba|2027-02-12|2027-02-19|Amerian Cordoba|739.0": {
-    "destino": "Córdoba",
-    "bandera": "🇦🇷",
-    "salida": "2027-02-12",
-    "regreso": "2027-02-19",
-    "noches": 7,
-    "hotel": "Amerian Cordoba",
-    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312768-d482464-Reviews-Amerian_Cordoba-Cordoba_Province_of_Cordoba_Central_Argentina.html",
-    "proveedor": "Vio.com",
-    "vuelo_usd": 186.0,
-    "hotel_usd": 553.0,
-    "total_usd": 739.0,
-    "total_ars": 1585155.0,
-    "id": "Córdoba|2027-02-12|2027-02-19|Amerian Cordoba|739.0",
-    "fecha_busqueda": "2026-12-16T13:21:47.588062-03:00"
   },
   "Santiago de Chile|2027-01-24|2027-01-29|Nobile Hotel Estacion Central|740.0": {
     "destino": "Santiago de Chile",
