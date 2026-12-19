@@ -61,7 +61,7 @@
     "total_usd": 376.0,
     "total_ars": 806520.0,
     "id": "Córdoba|2027-01-05|2027-01-12|Posada Elisa|376.0",
-    "fecha_busqueda": "2026-12-18T23:28:53.722236-03:00"
+    "fecha_busqueda": "2026-12-19T01:27:07.360227-03:00"
   },
   "Córdoba|2027-01-06|2027-01-13|Posada Elisa|386.0": {
     "destino": "Córdoba",
@@ -93,7 +93,7 @@
     "total_usd": 388.0,
     "total_ars": 832260.0,
     "id": "Córdoba|2027-01-06|2027-01-13|Posada Elisa|388.0",
-    "fecha_busqueda": "2026-12-18T23:28:53.722236-03:00"
+    "fecha_busqueda": "2026-12-19T01:27:07.360227-03:00"
   },
   "Córdoba|2027-01-20|2027-01-27|Posada Elisa|390.0": {
     "destino": "Córdoba",
@@ -125,7 +125,7 @@
     "total_usd": 392.0,
     "total_ars": 840840.0,
     "id": "Córdoba|2027-01-20|2027-01-27|Posada Elisa|392.0",
-    "fecha_busqueda": "2026-12-18T23:28:53.722236-03:00"
+    "fecha_busqueda": "2026-12-19T01:27:07.360227-03:00"
   },
   "Córdoba|2027-02-12|2027-02-19|Posada Elisa|420.0": {
     "destino": "Córdoba",
@@ -237,7 +237,7 @@
     "total_usd": 488.0,
     "total_ars": 1046760.0,
     "id": "Córdoba|2027-01-05|2027-01-12|Gran Hotel Victoria|488.0",
-    "fecha_busqueda": "2026-12-18T23:28:53.722236-03:00"
+    "fecha_busqueda": "2026-12-19T01:27:07.360227-03:00"
   },
   "Córdoba|2027-01-06|2027-01-13|Gran Hotel Victoria|498.0": {
     "destino": "Córdoba",
@@ -269,7 +269,7 @@
     "total_usd": 500.0,
     "total_ars": 1072500.0,
     "id": "Córdoba|2027-01-06|2027-01-13|Gran Hotel Victoria|500.0",
-    "fecha_busqueda": "2026-12-18T23:28:53.722236-03:00"
+    "fecha_busqueda": "2026-12-19T01:27:07.360227-03:00"
   },
   "Córdoba|2027-02-12|2027-02-19|Gran Hotel Victoria|511.0": {
     "destino": "Córdoba",
@@ -343,13 +343,13 @@
     "noches": 5,
     "hotel": "Nobile Hotel Estacion Central",
     "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g294305-d17766285-Reviews-Nobile_Hotel_Estacion_Central-Santiago_Santiago_Metropolitan_Region.html",
-    "proveedor": "Trip.com",
+    "proveedor": "Vio.com",
     "vuelo_usd": 300.0,
     "hotel_usd": 230.0,
     "total_usd": 530.0,
     "total_ars": 1136850.0,
     "id": "Santiago de Chile|2027-02-18|2027-02-23|Nobile Hotel Estacion Central|530.0",
-    "fecha_busqueda": "2026-12-18T23:28:53.722236-03:00"
+    "fecha_busqueda": "2026-12-19T01:27:07.360227-03:00"
   },
   "Córdoba|2027-01-05|2027-01-12|Gran Hotel Victoria|535.0": {
     "destino": "Córdoba",
@@ -383,6 +383,22 @@
     "id": "Santiago de Chile|2027-02-17|2027-02-24|Nobile Hotel Estacion Central|542.0",
     "fecha_busqueda": "2026-12-18T23:28:53.722236-03:00"
   },
+  "Córdoba|2027-01-06|2027-01-13|Amerian Cordoba|542.0": {
+    "destino": "Córdoba",
+    "bandera": "🇦🇷",
+    "salida": "2027-01-06",
+    "regreso": "2027-01-13",
+    "noches": 7,
+    "hotel": "Amerian Cordoba",
+    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312768-d482464-Reviews-Amerian_Cordoba-Cordoba_Province_of_Cordoba_Central_Argentina.html",
+    "proveedor": "Vio.com",
+    "vuelo_usd": 150.0,
+    "hotel_usd": 392.0,
+    "total_usd": 542.0,
+    "total_ars": 1162590.0,
+    "id": "Córdoba|2027-01-06|2027-01-13|Amerian Cordoba|542.0",
+    "fecha_busqueda": "2026-12-19T01:27:07.360227-03:00"
+  },
   "Córdoba|2027-01-20|2027-01-27|Gran Hotel Victoria|544.0": {
     "destino": "Córdoba",
     "bandera": "🇦🇷",
@@ -413,7 +429,7 @@
     "total_usd": 546.0,
     "total_ars": 1171170.0,
     "id": "Córdoba|2027-01-20|2027-01-27|Gran Hotel Victoria|546.0",
-    "fecha_busqueda": "2026-12-18T23:28:53.722236-03:00"
+    "fecha_busqueda": "2026-12-19T01:27:07.360227-03:00"
   },
   "Córdoba|2027-01-05|2027-01-12|Amerian Cordoba|549.0": {
     "destino": "Córdoba",
@@ -461,7 +477,7 @@
     "total_usd": 570.0,
     "total_ars": 1222650.0,
     "id": "Santiago de Chile|2027-02-17|2027-02-24|Nobile Hotel Estacion Central|570.0",
-    "fecha_busqueda": "2026-12-18T21:24:34.090918-03:00"
+    "fecha_busqueda": "2026-12-19T01:27:07.360227-03:00"
   },
   "Córdoba|2027-01-25|2027-01-31|NH Córdoba Urbano|576.0": {
     "destino": "Córdoba",
@@ -509,7 +525,7 @@
     "total_usd": 579.0,
     "total_ars": 1241955.0,
     "id": "Córdoba|2027-01-05|2027-01-12|Amerian Cordoba|579.0",
-    "fecha_busqueda": "2026-12-18T23:28:53.722236-03:00"
+    "fecha_busqueda": "2026-12-19T01:27:07.360227-03:00"
   },
   "Córdoba|2027-01-05|2027-01-12|Amerian Cordoba|584.0": {
     "destino": "Córdoba",
@@ -606,6 +622,22 @@
     "total_ars": 1283100.0,
     "id": "Córdoba|2027-01-20|2027-01-27|NH Córdoba Urbano|600.0",
     "fecha_busqueda": "2026-12-18T09:27:30.898824-03:00"
+  },
+  "Córdoba|2027-01-20|2027-01-27|NH Córdoba Urbano|602.0": {
+    "destino": "Córdoba",
+    "bandera": "🇦🇷",
+    "salida": "2027-01-20",
+    "regreso": "2027-01-27",
+    "noches": 7,
+    "hotel": "NH Córdoba Urbano",
+    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312768-d305445-Reviews-NH_Cordoba_Urbano-Cordoba_Province_of_Cordoba_Central_Argentina.html",
+    "proveedor": "Vio.com",
+    "vuelo_usd": 154.0,
+    "hotel_usd": 448.0,
+    "total_usd": 602.0,
+    "total_ars": 1291290.0,
+    "id": "Córdoba|2027-01-20|2027-01-27|NH Córdoba Urbano|602.0",
+    "fecha_busqueda": "2026-12-19T01:27:07.360227-03:00"
   },
   "Córdoba|2027-01-06|2027-01-13|Amerian Cordoba|605.0": {
     "destino": "Córdoba",
@@ -813,7 +845,7 @@
     "total_usd": 642.0,
     "total_ars": 1377090.0,
     "id": "Córdoba|2027-01-05|2027-01-12|NH Córdoba Urbano|642.0",
-    "fecha_busqueda": "2026-12-18T23:28:53.722236-03:00"
+    "fecha_busqueda": "2026-12-19T01:27:07.360227-03:00"
   },
   "Córdoba|2027-01-25|2027-01-31|Amerian Cordoba|644.0": {
     "destino": "Córdoba",
@@ -909,7 +941,7 @@
     "total_usd": 668.0,
     "total_ars": 1432860.0,
     "id": "Córdoba|2027-01-06|2027-01-13|NH Córdoba Urbano|668.0",
-    "fecha_busqueda": "2026-12-18T23:28:53.722236-03:00"
+    "fecha_busqueda": "2026-12-19T01:27:07.360227-03:00"
   },
   "Córdoba|2027-01-25|2027-01-31|NH Córdoba Urbano|674.0": {
     "destino": "Córdoba",
@@ -926,6 +958,22 @@
     "total_ars": 1441349.0,
     "id": "Córdoba|2027-01-25|2027-01-31|NH Córdoba Urbano|674.0",
     "fecha_busqueda": "2026-12-18T03:29:25.256210-03:00"
+  },
+  "Santiago de Chile|2027-01-29|2027-02-05|Nobile Hotel Estacion Central|672.0": {
+    "destino": "Santiago de Chile",
+    "bandera": "🇨🇱",
+    "salida": "2027-01-29",
+    "regreso": "2027-02-05",
+    "noches": 7,
+    "hotel": "Nobile Hotel Estacion Central",
+    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g294305-d17766285-Reviews-Nobile_Hotel_Estacion_Central-Santiago_Santiago_Metropolitan_Region.html",
+    "proveedor": "Vio.com",
+    "vuelo_usd": 392.0,
+    "hotel_usd": 280.0,
+    "total_usd": 672.0,
+    "total_ars": 1441440.0,
+    "id": "Santiago de Chile|2027-01-29|2027-02-05|Nobile Hotel Estacion Central|672.0",
+    "fecha_busqueda": "2026-12-19T01:27:07.360227-03:00"
   },
   "Córdoba|2027-01-20|2027-01-27|Amerian Cordoba|691.0": {
     "destino": "Córdoba",
@@ -1005,7 +1053,7 @@
     "total_usd": 707.0,
     "total_ars": 1516515.0,
     "id": "Córdoba|2027-01-20|2027-01-27|Amerian Cordoba|707.0",
-    "fecha_busqueda": "2026-12-18T23:28:53.722236-03:00"
+    "fecha_busqueda": "2026-12-19T01:27:07.360227-03:00"
   },
   "Santiago de Chile|2027-01-29|2027-02-05|Nobile Hotel Estacion Central|712.0": {
     "destino": "Santiago de Chile",
@@ -1165,7 +1213,7 @@
     "total_usd": 725.0,
     "total_ars": 1555125.0,
     "id": "Santiago de Chile|2027-02-18|2027-02-23|Novotel Santiago Las Condes|725.0",
-    "fecha_busqueda": "2026-12-18T23:28:53.722236-03:00"
+    "fecha_busqueda": "2026-12-19T01:27:07.360227-03:00"
   },
   "Córdoba|2027-01-20|2027-01-27|Amerian Cordoba|728.0": {
     "destino": "Córdoba",
@@ -1310,6 +1358,22 @@
     "total_ars": 1576575.0,
     "id": "Santiago de Chile|2027-01-29|2027-02-05|Nobile Hotel Estacion Central|735.0",
     "fecha_busqueda": "2026-12-18T23:28:53.722236-03:00"
+  },
+  "Puerto Iguazú|2027-02-19|2027-02-24|O2 Hotel Iguazú|735.0": {
+    "destino": "Puerto Iguazú",
+    "bandera": "🇦🇷",
+    "salida": "2027-02-19",
+    "regreso": "2027-02-24",
+    "noches": 5,
+    "hotel": "O2 Hotel Iguazú",
+    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312806-d17487509-Reviews-O2_Hotel_Iguazu-Puerto_Iguazu_Province_of_Misiones_Litoral.html",
+    "proveedor": "Agoda.com",
+    "vuelo_usd": 220.0,
+    "hotel_usd": 515.0,
+    "total_usd": 735.0,
+    "total_ars": 1576575.0,
+    "id": "Puerto Iguazú|2027-02-19|2027-02-24|O2 Hotel Iguazú|735.0",
+    "fecha_busqueda": "2026-12-19T01:27:07.360227-03:00"
   },
   "Puerto Iguazú|2027-02-19|2027-02-24|O2 Hotel Iguazú|738.0": {
     "destino": "Puerto Iguazú",
