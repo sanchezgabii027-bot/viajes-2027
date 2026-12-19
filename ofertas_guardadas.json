@@ -1551,22 +1551,6 @@
     "id": "Puerto Iguazú|2027-02-24|2027-03-03|INGA by DOT Suites|723.0",
     "fecha_busqueda": "2026-12-19T05:26:36.691271-03:00"
   },
-  "Mendoza|2027-01-11|2027-01-16|Amérian Executive Mendoza Hotel|726.0": {
-    "destino": "Mendoza",
-    "bandera": "🇦🇷",
-    "salida": "2027-01-11",
-    "regreso": "2027-01-16",
-    "noches": 5,
-    "hotel": "Amérian Executive Mendoza Hotel",
-    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312781-d673460-Reviews-Amerian_Executive_Mendoza_Hotel-Mendoza_Province_of_Mendoza_Cuyo.html",
-    "proveedor": "Agoda.com",
-    "vuelo_usd": 346.0,
-    "hotel_usd": 380.0,
-    "total_usd": 726.0,
-    "total_ars": 1552551.0,
-    "id": "Mendoza|2027-01-11|2027-01-16|Amérian Executive Mendoza Hotel|726.0",
-    "fecha_busqueda": "2026-12-18T01:32:52.890386-03:00"
-  },
   "Santiago de Chile|2027-02-18|2027-02-23|Novotel Santiago Las Condes|725.0": {
     "destino": "Santiago de Chile",
     "bandera": "🇨🇱",
