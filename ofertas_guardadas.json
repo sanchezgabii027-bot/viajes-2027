@@ -109,7 +109,7 @@
     "total_usd": 428.0,
     "total_ars": 920842.0,
     "id": "Santiago de Chile|2027-02-18|2027-02-23|Hostal Providencia|428.0",
-    "fecha_busqueda": "2026-12-24T09:33:14.910163-03:00"
+    "fecha_busqueda": "2026-12-24T11:36:25.928141-03:00"
   },
   "Santiago de Chile|2027-02-18|2027-02-23|Hostal Providencia|430.0": {
     "destino": "Santiago de Chile",
@@ -158,6 +158,22 @@
     "total_ars": 1021962.5,
     "id": "Córdoba|2027-02-17|2027-02-24|Gran Hotel Victoria|475.0",
     "fecha_busqueda": "2026-12-23T21:27:16.873064-03:00"
+  },
+  "Santiago de Chile|2027-01-20|2027-01-26|Hostal Providencia|478.0": {
+    "destino": "Santiago de Chile",
+    "bandera": "🇨🇱",
+    "salida": "2027-01-20",
+    "regreso": "2027-01-26",
+    "noches": 6,
+    "hotel": "Hostal Providencia",
+    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g294305-d1597207-Reviews-Hostal_Providencia-Santiago_Santiago_Metropolitan_Region.html",
+    "proveedor": "ZenHotels.com",
+    "vuelo_usd": 322.0,
+    "hotel_usd": 156.0,
+    "total_usd": 478.0,
+    "total_ars": 1028417.0,
+    "id": "Santiago de Chile|2027-01-20|2027-01-26|Hostal Providencia|478.0",
+    "fecha_busqueda": "2026-12-24T11:36:25.928141-03:00"
   },
   "Santiago de Chile|2027-01-20|2027-01-26|Hostal Providencia|480.0": {
     "destino": "Santiago de Chile",
@@ -301,7 +317,7 @@
     "total_usd": 496.0,
     "total_ars": 1067144.0,
     "id": "Santiago de Chile|2027-02-20|2027-02-27|Hostal Providencia|496.0",
-    "fecha_busqueda": "2026-12-24T09:33:14.910163-03:00"
+    "fecha_busqueda": "2026-12-24T11:36:25.928141-03:00"
   },
   "Santiago de Chile|2027-02-20|2027-02-27|Hostal Providencia|498.0": {
     "destino": "Santiago de Chile",
@@ -461,7 +477,7 @@
     "total_usd": 535.0,
     "total_ars": 1151052.5,
     "id": "Córdoba|2027-01-06|2027-01-13|Amerian Cordoba|535.0",
-    "fecha_busqueda": "2026-12-24T09:33:14.910163-03:00"
+    "fecha_busqueda": "2026-12-24T11:36:25.928141-03:00"
   },
   "Córdoba|2027-01-06|2027-01-13|Mediterránea Hostel & Spa|535.0": {
     "destino": "Córdoba",
@@ -477,7 +493,7 @@
     "total_usd": 535.0,
     "total_ars": 1151052.5,
     "id": "Córdoba|2027-01-06|2027-01-13|Mediterránea Hostel & Spa|535.0",
-    "fecha_busqueda": "2026-12-24T09:33:14.910163-03:00"
+    "fecha_busqueda": "2026-12-24T11:36:25.928141-03:00"
   },
   "Córdoba|2027-01-06|2027-01-13|Amerian Cordoba|537.0": {
     "destino": "Córdoba",
@@ -589,7 +605,7 @@
     "total_usd": 544.0,
     "total_ars": 1170416.0,
     "id": "Córdoba|2027-01-20|2027-01-27|Amerian Cordoba|544.0",
-    "fecha_busqueda": "2026-12-24T09:33:14.910163-03:00"
+    "fecha_busqueda": "2026-12-24T11:36:25.928141-03:00"
   },
   "Córdoba|2027-01-20|2027-01-27|Amerian Cordoba|546.0": {
     "destino": "Córdoba",
@@ -637,7 +653,7 @@
     "total_usd": 551.0,
     "total_ars": 1185476.5,
     "id": "Córdoba|2027-01-20|2027-01-27|NH Córdoba Urbano|551.0",
-    "fecha_busqueda": "2026-12-24T09:33:14.910163-03:00"
+    "fecha_busqueda": "2026-12-24T11:36:25.928141-03:00"
   },
   "Córdoba|2027-01-20|2027-01-27|NH Córdoba Urbano|553.0": {
     "destino": "Córdoba",
@@ -654,6 +670,22 @@
     "total_ars": 1189779.5,
     "id": "Córdoba|2027-01-20|2027-01-27|NH Córdoba Urbano|553.0",
     "fecha_busqueda": "2026-12-24T07:40:02.687266-03:00"
+  },
+  "Córdoba|2027-01-20|2027-01-27|Mediterránea Hostel & Spa|558.0": {
+    "destino": "Córdoba",
+    "bandera": "🇦🇷",
+    "salida": "2027-01-20",
+    "regreso": "2027-01-27",
+    "noches": 7,
+    "hotel": "Mediterránea Hostel & Spa",
+    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312768-d1758224-Reviews-Mediterranea_Hostel_Spa-Cordoba_Province_of_Cordoba_Central_Argentina.html",
+    "proveedor": "Vio.com",
+    "vuelo_usd": 152.0,
+    "hotel_usd": 406.0,
+    "total_usd": 558.0,
+    "total_ars": 1200537.0,
+    "id": "Córdoba|2027-01-20|2027-01-27|Mediterránea Hostel & Spa|558.0",
+    "fecha_busqueda": "2026-12-24T11:36:25.928141-03:00"
   },
   "Córdoba|2027-01-20|2027-01-27|Amérian Executive Córdoba Hotel|560.0": {
     "destino": "Córdoba",
@@ -686,6 +718,22 @@
     "total_ars": 1204840.0,
     "id": "Córdoba|2027-01-20|2027-01-27|Mediterránea Hostel & Spa|560.0",
     "fecha_busqueda": "2026-12-24T07:40:02.687266-03:00"
+  },
+  "Córdoba|2027-02-17|2027-02-24|Mediterránea Hostel & Spa|564.0": {
+    "destino": "Córdoba",
+    "bandera": "🇦🇷",
+    "salida": "2027-02-17",
+    "regreso": "2027-02-24",
+    "noches": 7,
+    "hotel": "Mediterránea Hostel & Spa",
+    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312768-d1758224-Reviews-Mediterranea_Hostel_Spa-Cordoba_Province_of_Cordoba_Central_Argentina.html",
+    "proveedor": "Vio.com",
+    "vuelo_usd": 158.0,
+    "hotel_usd": 406.0,
+    "total_usd": 564.0,
+    "total_ars": 1213446.0,
+    "id": "Córdoba|2027-02-17|2027-02-24|Mediterránea Hostel & Spa|564.0",
+    "fecha_busqueda": "2026-12-24T11:36:25.928141-03:00"
   },
   "Córdoba|2027-01-20|2027-01-27|Mediterránea Hostel & Spa|565.0": {
     "destino": "Córdoba",
@@ -1005,7 +1053,7 @@
     "total_usd": 599.0,
     "total_ars": 1288748.5,
     "id": "Córdoba|2027-02-17|2027-02-24|Amerian Cordoba|599.0",
-    "fecha_busqueda": "2026-12-24T09:33:14.910163-03:00"
+    "fecha_busqueda": "2026-12-24T11:36:25.928141-03:00"
   },
   "Córdoba|2027-02-17|2027-02-24|Amerian Cordoba|601.0": {
     "destino": "Córdoba",
@@ -1053,7 +1101,7 @@
     "total_usd": 612.0,
     "total_ars": 1316718.0,
     "id": "Córdoba|2027-01-06|2027-01-13|NH Córdoba Urbano|612.0",
-    "fecha_busqueda": "2026-12-24T09:33:14.910163-03:00"
+    "fecha_busqueda": "2026-12-24T11:36:25.928141-03:00"
   },
   "Mendoza|2027-01-24|2027-01-30|Amérian Executive Mendoza Hotel|614.0": {
     "destino": "Mendoza",
@@ -1069,7 +1117,7 @@
     "total_usd": 614.0,
     "total_ars": 1321021.0,
     "id": "Mendoza|2027-01-24|2027-01-30|Amérian Executive Mendoza Hotel|614.0",
-    "fecha_busqueda": "2026-12-24T09:33:14.910163-03:00"
+    "fecha_busqueda": "2026-12-24T11:36:25.928141-03:00"
   },
   "Córdoba|2027-01-06|2027-01-13|NH Córdoba Urbano|614.0": {
     "destino": "Córdoba",
@@ -1165,7 +1213,7 @@
     "total_usd": 627.0,
     "total_ars": 1348990.5,
     "id": "Córdoba|2027-02-17|2027-02-24|NH Córdoba Urbano|627.0",
-    "fecha_busqueda": "2026-12-24T09:33:14.910163-03:00"
+    "fecha_busqueda": "2026-12-24T11:36:25.928141-03:00"
   },
   "Mendoza|2027-01-26|2027-02-01|Amérian Executive Mendoza Hotel|638.0": {
     "destino": "Mendoza",
@@ -1181,7 +1229,7 @@
     "total_usd": 638.0,
     "total_ars": 1372657.0,
     "id": "Mendoza|2027-01-26|2027-02-01|Amérian Executive Mendoza Hotel|638.0",
-    "fecha_busqueda": "2026-12-24T09:33:14.910163-03:00"
+    "fecha_busqueda": "2026-12-24T11:36:25.928141-03:00"
   },
   "Mendoza|2027-01-26|2027-02-01|Amérian Executive Mendoza Hotel|642.0": {
     "destino": "Mendoza",
@@ -1231,6 +1279,22 @@
     "id": "Santiago de Chile|2027-01-20|2027-01-26|Novotel Santiago Las Condes|698.0",
     "fecha_busqueda": "2026-12-24T07:40:02.687266-03:00"
   },
+  "Santiago de Chile|2027-02-18|2027-02-23|Novotel Santiago Las Condes|718.0": {
+    "destino": "Santiago de Chile",
+    "bandera": "🇨🇱",
+    "salida": "2027-02-18",
+    "regreso": "2027-02-23",
+    "noches": 5,
+    "hotel": "Novotel Santiago Las Condes",
+    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g294305-d306832-Reviews-Novotel_Santiago_Las_Condes-Santiago_Santiago_Metropolitan_Region.html",
+    "proveedor": "ZenHotels.com",
+    "vuelo_usd": 298.0,
+    "hotel_usd": 420.0,
+    "total_usd": 718.0,
+    "total_ars": 1544777.0,
+    "id": "Santiago de Chile|2027-02-18|2027-02-23|Novotel Santiago Las Condes|718.0",
+    "fecha_busqueda": "2026-12-24T11:36:25.928141-03:00"
+  },
   "Santiago de Chile|2027-02-20|2027-02-27|Novotel Santiago Las Condes|720.0": {
     "destino": "Santiago de Chile",
     "bandera": "🇨🇱",
@@ -1245,7 +1309,7 @@
     "total_usd": 720.0,
     "total_ars": 1549080.0,
     "id": "Santiago de Chile|2027-02-20|2027-02-27|Novotel Santiago Las Condes|720.0",
-    "fecha_busqueda": "2026-12-24T09:33:14.910163-03:00"
+    "fecha_busqueda": "2026-12-24T11:36:25.928141-03:00"
   },
   "Santiago de Chile|2027-02-20|2027-02-27|Novotel Santiago Las Condes|722.0": {
     "destino": "Santiago de Chile",
@@ -1262,6 +1326,22 @@
     "total_ars": 1553383.0,
     "id": "Santiago de Chile|2027-02-20|2027-02-27|Novotel Santiago Las Condes|722.0",
     "fecha_busqueda": "2026-12-24T07:40:02.687266-03:00"
+  },
+  "Puerto Iguazú|2027-01-24|2027-01-29|Hotel Saint George|728.0": {
+    "destino": "Puerto Iguazú",
+    "bandera": "🇦🇷",
+    "salida": "2027-01-24",
+    "regreso": "2027-01-29",
+    "noches": 5,
+    "hotel": "Hotel Saint George",
+    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312806-d313122-Reviews-Hotel_Saint_George-Puerto_Iguazu_Province_of_Misiones_Litoral.html",
+    "proveedor": "ZenHotels.com",
+    "vuelo_usd": 298.0,
+    "hotel_usd": 430.0,
+    "total_usd": 728.0,
+    "total_ars": 1566292.0,
+    "id": "Puerto Iguazú|2027-01-24|2027-01-29|Hotel Saint George|728.0",
+    "fecha_busqueda": "2026-12-24T11:36:25.928141-03:00"
   },
   "Puerto Iguazú|2027-01-24|2027-01-29|Hotel Saint George|730.0": {
     "destino": "Puerto Iguazú",
