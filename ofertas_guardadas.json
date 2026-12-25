@@ -189,7 +189,7 @@
     "total_usd": 466.0,
     "total_ars": 1002599.0,
     "id": "Córdoba|2027-02-17|2027-02-24|Gran Hotel Victoria|466.0",
-    "fecha_busqueda": "2026-12-25T03:42:45.098341-03:00"
+    "fecha_busqueda": "2026-12-25T05:40:46.851516-03:00"
   },
   "Córdoba|2027-02-17|2027-02-24|Gran Hotel Victoria|468.0": {
     "destino": "Córdoba",
@@ -367,38 +367,6 @@
     "id": "Santiago de Chile|2027-01-20|2027-01-26|Hostal Providencia|490.0",
     "fecha_busqueda": "2026-12-24T17:26:48.147866-03:00"
   },
-  "Santiago de Chile|2027-02-20|2027-02-27|Hostal Providencia|491.0": {
-    "destino": "Santiago de Chile",
-    "bandera": "🇨🇱",
-    "salida": "2027-02-20",
-    "regreso": "2027-02-27",
-    "noches": 7,
-    "hotel": "Hostal Providencia",
-    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g294305-d1597207-Reviews-Hostal_Providencia-Santiago_Santiago_Metropolitan_Region.html",
-    "proveedor": "ZenHotels.com",
-    "vuelo_usd": 316.0,
-    "hotel_usd": 175.0,
-    "total_usd": 491.0,
-    "total_ars": 1056386.5,
-    "id": "Santiago de Chile|2027-02-20|2027-02-27|Hostal Providencia|491.0",
-    "fecha_busqueda": "2026-12-23T17:25:48.725716-03:00"
-  },
-  "Santiago de Chile|2027-02-18|2027-02-23|Nobile Hotel Estacion Central|495.0": {
-    "destino": "Santiago de Chile",
-    "bandera": "🇨🇱",
-    "salida": "2027-02-18",
-    "regreso": "2027-02-23",
-    "noches": 5,
-    "hotel": "Nobile Hotel Estacion Central",
-    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g294305-d17766285-Reviews-Nobile_Hotel_Estacion_Central-Santiago_Santiago_Metropolitan_Region.html",
-    "proveedor": "ZenHotels.com",
-    "vuelo_usd": 300.0,
-    "hotel_usd": 195.0,
-    "total_usd": 495.0,
-    "total_ars": 1064992.5,
-    "id": "Santiago de Chile|2027-02-18|2027-02-23|Nobile Hotel Estacion Central|495.0",
-    "fecha_busqueda": "2026-12-23T17:25:48.725716-03:00"
-  },
   "Santiago de Chile|2027-02-20|2027-02-27|Hostal Providencia|496.0": {
     "destino": "Santiago de Chile",
     "bandera": "🇨🇱",
@@ -463,22 +431,6 @@
     "id": "Córdoba|2027-01-06|2027-01-13|Gran Hotel Victoria|502.0",
     "fecha_busqueda": "2026-12-23T23:37:41.311148-03:00"
   },
-  "Córdoba|2027-01-06|2027-01-13|Gran Hotel Victoria|509.0": {
-    "destino": "Córdoba",
-    "bandera": "🇦🇷",
-    "salida": "2027-01-06",
-    "regreso": "2027-01-13",
-    "noches": 7,
-    "hotel": "Gran Hotel Victoria",
-    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312768-d1820762-Reviews-Gran_Hotel_Victoria-Cordoba_Province_of_Cordoba_Central_Argentina.html",
-    "proveedor": "Algotels",
-    "vuelo_usd": 152.0,
-    "hotel_usd": 357.0,
-    "total_usd": 509.0,
-    "total_ars": 1095113.5,
-    "id": "Córdoba|2027-01-06|2027-01-13|Gran Hotel Victoria|509.0",
-    "fecha_busqueda": "2026-12-23T17:25:48.725716-03:00"
-  },
   "Córdoba|2027-01-20|2027-01-27|NH Córdoba Urbano|518.0": {
     "destino": "Córdoba",
     "bandera": "🇦🇷",
@@ -509,7 +461,7 @@
     "total_usd": 522.0,
     "total_ars": 1123083.0,
     "id": "Córdoba|2027-01-06|2027-01-13|Gran Hotel Victoria|522.0",
-    "fecha_busqueda": "2026-12-25T03:42:45.098341-03:00"
+    "fecha_busqueda": "2026-12-25T05:40:46.851516-03:00"
   },
   "Córdoba|2027-01-20|2027-01-27|Gran Hotel Victoria|525.0": {
     "destino": "Córdoba",
@@ -797,7 +749,7 @@
     "total_usd": 550.0,
     "total_ars": 1183325.0,
     "id": "Córdoba|2027-01-05|2027-01-12|Gran Hotel Victoria|550.0",
-    "fecha_busqueda": "2026-12-25T03:42:45.098341-03:00"
+    "fecha_busqueda": "2026-12-25T05:40:46.851516-03:00"
   },
   "Córdoba|2027-01-20|2027-01-27|NH Córdoba Urbano|551.0": {
     "destino": "Córdoba",
@@ -909,7 +861,7 @@
     "total_usd": 564.0,
     "total_ars": 1213446.0,
     "id": "Córdoba|2027-01-06|2027-01-13|Amerian Cordoba|564.0",
-    "fecha_busqueda": "2026-12-25T03:42:45.098341-03:00"
+    "fecha_busqueda": "2026-12-25T05:40:46.851516-03:00"
   },
   "Córdoba|2027-01-20|2027-01-27|Mediterránea Hostel & Spa|565.0": {
     "destino": "Córdoba",
@@ -1053,7 +1005,7 @@
     "total_usd": 585.0,
     "total_ars": 1258627.5,
     "id": "Córdoba|2027-01-05|2027-01-12|Amerian Cordoba|585.0",
-    "fecha_busqueda": "2026-12-25T03:42:45.098341-03:00"
+    "fecha_busqueda": "2026-12-25T05:40:46.851516-03:00"
   },
   "Santiago de Chile|2027-02-18|2027-02-23|Novotel Santiago Las Condes|586.0": {
     "destino": "Santiago de Chile",
@@ -1135,22 +1087,6 @@
     "id": "Córdoba|2027-02-17|2027-02-24|Amerian Cordoba|594.0",
     "fecha_busqueda": "2026-12-23T21:27:16.873064-03:00"
   },
-  "Santiago de Chile|2027-02-20|2027-02-27|Nobile Hotel Estacion Central|596.0": {
-    "destino": "Santiago de Chile",
-    "bandera": "🇨🇱",
-    "salida": "2027-02-20",
-    "regreso": "2027-02-27",
-    "noches": 7,
-    "hotel": "Nobile Hotel Estacion Central",
-    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g294305-d17766285-Reviews-Nobile_Hotel_Estacion_Central-Santiago_Santiago_Metropolitan_Region.html",
-    "proveedor": "ZenHotels.com",
-    "vuelo_usd": 316.0,
-    "hotel_usd": 280.0,
-    "total_usd": 596.0,
-    "total_ars": 1282294.0,
-    "id": "Santiago de Chile|2027-02-20|2027-02-27|Nobile Hotel Estacion Central|596.0",
-    "fecha_busqueda": "2026-12-23T17:25:48.725716-03:00"
-  },
   "Córdoba|2027-02-17|2027-02-24|Amerian Cordoba|599.0": {
     "destino": "Córdoba",
     "bandera": "🇦🇷",
@@ -1165,7 +1101,7 @@
     "total_usd": 599.0,
     "total_ars": 1288748.5,
     "id": "Córdoba|2027-02-17|2027-02-24|Amerian Cordoba|599.0",
-    "fecha_busqueda": "2026-12-25T03:42:45.098341-03:00"
+    "fecha_busqueda": "2026-12-25T05:40:46.851516-03:00"
   },
   "Córdoba|2027-02-17|2027-02-24|Amerian Cordoba|601.0": {
     "destino": "Córdoba",
@@ -1229,7 +1165,7 @@
     "total_usd": 612.0,
     "total_ars": 1316718.0,
     "id": "Mendoza|2027-01-24|2027-01-30|Amérian Executive Mendoza Hotel|612.0",
-    "fecha_busqueda": "2026-12-25T03:42:45.098341-03:00"
+    "fecha_busqueda": "2026-12-25T05:40:46.851516-03:00"
   },
   "Puerto Iguazú|2027-01-24|2027-01-29|Exe Hotel Cataratas|613.0": {
     "destino": "Puerto Iguazú",
@@ -1453,7 +1389,7 @@
     "total_usd": 638.0,
     "total_ars": 1372657.0,
     "id": "Mendoza|2027-01-26|2027-02-01|Amérian Executive Mendoza Hotel|638.0",
-    "fecha_busqueda": "2026-12-25T03:42:45.098341-03:00"
+    "fecha_busqueda": "2026-12-25T05:40:46.851516-03:00"
   },
   "Santiago de Chile|2027-01-23|2027-01-28|Novotel Santiago Las Condes|652.0": {
     "destino": "Santiago de Chile",
@@ -1469,7 +1405,7 @@
     "total_usd": 652.0,
     "total_ars": 1402778.0,
     "id": "Santiago de Chile|2027-01-23|2027-01-28|Novotel Santiago Las Condes|652.0",
-    "fecha_busqueda": "2026-12-25T03:42:45.098341-03:00"
+    "fecha_busqueda": "2026-12-25T05:40:46.851516-03:00"
   },
   "Puerto Iguazú|2027-02-24|2027-03-03|Exe Hotel Cataratas|658.0": {
     "destino": "Puerto Iguazú",
@@ -1565,6 +1501,6 @@
     "total_usd": 728.0,
     "total_ars": 1566292.0,
     "id": "Puerto Iguazú|2027-01-24|2027-01-29|Hotel Saint George|728.0",
-    "fecha_busqueda": "2026-12-25T01:40:53.700170-03:00"
+    "fecha_busqueda": "2026-12-25T05:40:46.851516-03:00"
   }
 }
