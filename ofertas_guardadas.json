@@ -109,7 +109,7 @@
     "total_usd": 462.0,
     "total_ars": 993993.0,
     "id": "Córdoba|2027-02-17|2027-02-24|Gran Hotel Victoria|462.0",
-    "fecha_busqueda": "2026-12-30T03:42:32.216481-03:00"
+    "fecha_busqueda": "2026-12-30T05:41:39.288025-03:00"
   },
   "Bariloche|2027-02-28|2027-03-06|Gran Hotel Panamericano|466.0": {
     "destino": "Bariloche",
@@ -141,7 +141,7 @@
     "total_usd": 467.0,
     "total_ars": 1004750.5,
     "id": "Córdoba|2027-02-16|2027-02-23|Gran Hotel Victoria|467.0",
-    "fecha_busqueda": "2026-12-30T03:42:32.216481-03:00"
+    "fecha_busqueda": "2026-12-30T05:41:39.288025-03:00"
   },
   "Córdoba|2027-02-17|2027-02-24|Gran Hotel Victoria|468.0": {
     "destino": "Córdoba",
@@ -318,22 +318,6 @@
     "total_ars": 1110174.0,
     "id": "Córdoba|2027-01-15|2027-01-21|NH Córdoba Urbano|516.0",
     "fecha_busqueda": "2026-12-29T05:41:51.787846-03:00"
-  },
-  "Córdoba|2027-01-17|2027-01-24|NH Córdoba Urbano|518.0": {
-    "destino": "Córdoba",
-    "bandera": "🇦🇷",
-    "salida": "2027-01-17",
-    "regreso": "2027-01-24",
-    "noches": 7,
-    "hotel": "NH Córdoba Urbano",
-    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312768-d305445-Reviews-NH_Cordoba_Urbano-Cordoba_Province_of_Cordoba_Central_Argentina.html",
-    "proveedor": "Algotels",
-    "vuelo_usd": 168.0,
-    "hotel_usd": 350.0,
-    "total_usd": 518.0,
-    "total_ars": 1114477.0,
-    "id": "Córdoba|2027-01-17|2027-01-24|NH Córdoba Urbano|518.0",
-    "fecha_busqueda": "2026-12-28T17:25:52.691776-03:00"
   },
   "Córdoba|2027-01-19|2027-01-26|NH Córdoba Urbano|521.0": {
     "destino": "Córdoba",
@@ -589,7 +573,7 @@
     "total_usd": 549.0,
     "total_ars": 1181173.5,
     "id": "Córdoba|2027-01-19|2027-01-26|Amerian Cordoba|549.0",
-    "fecha_busqueda": "2026-12-30T03:42:32.216481-03:00"
+    "fecha_busqueda": "2026-12-30T05:41:39.288025-03:00"
   },
   "Córdoba|2027-01-19|2027-01-26|Amerian Cordoba|551.0": {
     "destino": "Córdoba",
@@ -829,7 +813,7 @@
     "total_usd": 570.0,
     "total_ars": 1226355.0,
     "id": "Córdoba|2027-01-19|2027-01-26|Gran Hotel Victoria|570.0",
-    "fecha_busqueda": "2026-12-30T03:42:32.216481-03:00"
+    "fecha_busqueda": "2026-12-30T05:41:39.288025-03:00"
   },
   "Córdoba|2027-01-19|2027-01-26|Gran Hotel Victoria|572.0": {
     "destino": "Córdoba",
@@ -1005,7 +989,7 @@
     "total_usd": 593.0,
     "total_ars": 1275839.5,
     "id": "Córdoba|2027-02-16|2027-02-23|Amerian Cordoba|593.0",
-    "fecha_busqueda": "2026-12-30T03:42:32.216481-03:00"
+    "fecha_busqueda": "2026-12-30T05:41:39.288025-03:00"
   },
   "Córdoba|2027-02-17|2027-02-24|Amerian Cordoba|594.0": {
     "destino": "Córdoba",
@@ -1069,23 +1053,7 @@
     "total_usd": 595.0,
     "total_ars": 1280142.5,
     "id": "Córdoba|2027-02-17|2027-02-24|Amerian Cordoba|595.0",
-    "fecha_busqueda": "2026-12-30T03:42:32.216481-03:00"
-  },
-  "Santiago de Chile|2027-02-20|2027-02-27|Nobile Hotel Estacion Central|596.0": {
-    "destino": "Santiago de Chile",
-    "bandera": "🇨🇱",
-    "salida": "2027-02-20",
-    "regreso": "2027-02-27",
-    "noches": 7,
-    "hotel": "Nobile Hotel Estacion Central",
-    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g294305-d17766285-Reviews-Nobile_Hotel_Estacion_Central-Santiago_Santiago_Metropolitan_Region.html",
-    "proveedor": "StayForLong",
-    "vuelo_usd": 316.0,
-    "hotel_usd": 280.0,
-    "total_usd": 596.0,
-    "total_ars": 1282294.0,
-    "id": "Santiago de Chile|2027-02-20|2027-02-27|Nobile Hotel Estacion Central|596.0",
-    "fecha_busqueda": "2026-12-28T17:25:52.691776-03:00"
+    "fecha_busqueda": "2026-12-30T05:41:39.288025-03:00"
   },
   "Puerto Iguazú|2027-02-15|2027-02-22|Grand Crucero Iguazu Hotel|599.0": {
     "destino": "Puerto Iguazú",
@@ -1325,7 +1293,7 @@
     "total_usd": 630.0,
     "total_ars": 1355445.0,
     "id": "Santiago de Chile|2027-01-20|2027-01-25|Nobile Hotel Estacion Central|630.0",
-    "fecha_busqueda": "2026-12-30T03:42:32.216481-03:00"
+    "fecha_busqueda": "2026-12-30T05:41:39.288025-03:00"
   },
   "Mendoza|2027-02-02|2027-02-07|Argentino Hotel|651.0": {
     "destino": "Mendoza",
@@ -1389,7 +1357,7 @@
     "total_usd": 667.0,
     "total_ars": 1435050.5,
     "id": "Santiago de Chile|2027-02-15|2027-02-22|Nobile Hotel Estacion Central|667.0",
-    "fecha_busqueda": "2026-12-30T03:42:32.216481-03:00"
+    "fecha_busqueda": "2026-12-30T05:41:39.288025-03:00"
   },
   "Córdoba|2027-01-19|2027-01-26|Holiday Inn Cordoba by IHG|682.0": {
     "destino": "Córdoba",
@@ -1405,7 +1373,7 @@
     "total_usd": 682.0,
     "total_ars": 1467323.0,
     "id": "Córdoba|2027-01-19|2027-01-26|Holiday Inn Cordoba by IHG|682.0",
-    "fecha_busqueda": "2026-12-30T03:42:32.216481-03:00"
+    "fecha_busqueda": "2026-12-30T05:41:39.288025-03:00"
   },
   "Bariloche|2027-02-28|2027-03-05|Hampton by Hilton Bariloche|716.0": {
     "destino": "Bariloche",
@@ -1422,6 +1390,22 @@
     "total_ars": 1540474.0,
     "id": "Bariloche|2027-02-28|2027-03-05|Hampton by Hilton Bariloche|716.0",
     "fecha_busqueda": "2026-12-30T01:42:18.573124-03:00"
+  },
+  "Bariloche|2027-02-28|2027-03-05|Hampton by Hilton Bariloche|718.0": {
+    "destino": "Bariloche",
+    "bandera": "🇦🇷",
+    "salida": "2027-02-28",
+    "regreso": "2027-03-05",
+    "noches": 5,
+    "hotel": "Hampton by Hilton Bariloche",
+    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312848-d16869467-Reviews-Hampton_by_Hilton_Bariloche-San_Carlos_de_Bariloche_Province_of_Rio_Negro_Patagonia.html",
+    "proveedor": "Algotels",
+    "vuelo_usd": 258.0,
+    "hotel_usd": 460.0,
+    "total_usd": 718.0,
+    "total_ars": 1544777.0,
+    "id": "Bariloche|2027-02-28|2027-03-05|Hampton by Hilton Bariloche|718.0",
+    "fecha_busqueda": "2026-12-30T05:41:39.288025-03:00"
   },
   "Santiago de Chile|2027-01-28|2027-02-02|Nobile Hotel Estacion Central|731.0": {
     "destino": "Santiago de Chile",
