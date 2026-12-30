@@ -29,7 +29,7 @@
     "total_usd": 413.0,
     "total_ars": 888569.5,
     "id": "Bariloche|2027-02-28|2027-03-05|Gran Hotel Panamericano|413.0",
-    "fecha_busqueda": "2026-12-29T15:31:23.846161-03:00"
+    "fecha_busqueda": "2026-12-29T21:26:17.151999-03:00"
   },
   "Bariloche|2027-02-28|2027-03-05|Gran Hotel Panamericano|431.0": {
     "destino": "Bariloche",
@@ -93,23 +93,7 @@
     "total_usd": 438.0,
     "total_ars": 942357.0,
     "id": "Bariloche|2027-02-28|2027-03-06|Gran Hotel Panamericano|438.0",
-    "fecha_busqueda": "2026-12-29T15:31:23.846161-03:00"
-  },
-  "Bariloche|2027-02-28|2027-03-06|Gran Hotel Panamericano|444.0": {
-    "destino": "Bariloche",
-    "bandera": "🇦🇷",
-    "salida": "2027-02-28",
-    "regreso": "2027-03-06",
-    "noches": 6,
-    "hotel": "Gran Hotel Panamericano",
-    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312848-d1569493-Reviews-Gran_Hotel_Panamericano-San_Carlos_de_Bariloche_Province_of_Rio_Negro_Patagonia.html",
-    "proveedor": "ZenHotels.com",
-    "vuelo_usd": 258.0,
-    "hotel_usd": 186.0,
-    "total_usd": 444.0,
-    "total_ars": 955266.0,
-    "id": "Bariloche|2027-02-28|2027-03-06|Gran Hotel Panamericano|444.0",
-    "fecha_busqueda": "2026-12-28T07:40:31.729453-03:00"
+    "fecha_busqueda": "2026-12-29T21:26:17.151999-03:00"
   },
   "Santiago de Chile|2027-01-23|2027-01-28|Hostal Providencia|463.0": {
     "destino": "Santiago de Chile",
@@ -157,7 +141,7 @@
     "total_usd": 467.0,
     "total_ars": 1004750.5,
     "id": "Córdoba|2027-02-16|2027-02-23|Gran Hotel Victoria|467.0",
-    "fecha_busqueda": "2026-12-29T19:22:39.437491-03:00"
+    "fecha_busqueda": "2026-12-29T21:26:17.151999-03:00"
   },
   "Córdoba|2027-02-17|2027-02-24|Gran Hotel Victoria|468.0": {
     "destino": "Córdoba",
@@ -189,7 +173,7 @@
     "total_usd": 469.0,
     "total_ars": 1009053.5,
     "id": "Córdoba|2027-02-17|2027-02-24|Gran Hotel Victoria|469.0",
-    "fecha_busqueda": "2026-12-29T19:22:39.437491-03:00"
+    "fecha_busqueda": "2026-12-29T21:26:17.151999-03:00"
   },
   "Córdoba|2027-02-17|2027-02-24|Gran Hotel Victoria|475.0": {
     "destino": "Córdoba",
@@ -269,7 +253,7 @@
     "total_usd": 496.0,
     "total_ars": 1067144.0,
     "id": "Bariloche|2027-02-25|2027-03-04|Gran Hotel Panamericano|496.0",
-    "fecha_busqueda": "2026-12-29T19:22:39.437491-03:00"
+    "fecha_busqueda": "2026-12-29T21:26:17.151999-03:00"
   },
   "Santiago de Chile|2027-02-20|2027-02-27|Hostal Providencia|498.0": {
     "destino": "Santiago de Chile",
@@ -350,22 +334,6 @@
     "total_ars": 1084356.0,
     "id": "Córdoba|2027-01-15|2027-01-21|Mediterránea Hostel & Spa|504.0",
     "fecha_busqueda": "2026-12-29T05:41:51.787846-03:00"
-  },
-  "Bariloche|2027-02-25|2027-03-04|Gran Hotel Panamericano|510.0": {
-    "destino": "Bariloche",
-    "bandera": "🇦🇷",
-    "salida": "2027-02-25",
-    "regreso": "2027-03-04",
-    "noches": 7,
-    "hotel": "Gran Hotel Panamericano",
-    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312848-d1569493-Reviews-Gran_Hotel_Panamericano-San_Carlos_de_Bariloche_Province_of_Rio_Negro_Patagonia.html",
-    "proveedor": "ZenHotels.com",
-    "vuelo_usd": 272.0,
-    "hotel_usd": 238.0,
-    "total_usd": 510.0,
-    "total_ars": 1097265.0,
-    "id": "Bariloche|2027-02-25|2027-03-04|Gran Hotel Panamericano|510.0",
-    "fecha_busqueda": "2026-12-28T07:40:31.729453-03:00"
   },
   "Córdoba|2027-01-15|2027-01-21|Gran Hotel Victoria|510.0": {
     "destino": "Córdoba",
@@ -749,7 +717,7 @@
     "total_usd": 549.0,
     "total_ars": 1181173.5,
     "id": "Córdoba|2027-01-19|2027-01-26|Amerian Cordoba|549.0",
-    "fecha_busqueda": "2026-12-29T19:22:39.437491-03:00"
+    "fecha_busqueda": "2026-12-29T21:26:17.151999-03:00"
   },
   "Córdoba|2027-01-19|2027-01-26|Amerian Cordoba|551.0": {
     "destino": "Córdoba",
@@ -813,7 +781,7 @@
     "total_usd": 556.0,
     "total_ars": 1196234.0,
     "id": "Córdoba|2027-01-19|2027-01-26|NH Córdoba Urbano|556.0",
-    "fecha_busqueda": "2026-12-29T19:22:39.437491-03:00"
+    "fecha_busqueda": "2026-12-29T21:26:17.151999-03:00"
   },
   "Córdoba|2027-01-19|2027-01-26|Amérian Executive Córdoba Hotel|556.0": {
     "destino": "Córdoba",
@@ -829,23 +797,7 @@
     "total_usd": 556.0,
     "total_ars": 1196234.0,
     "id": "Córdoba|2027-01-19|2027-01-26|Amérian Executive Córdoba Hotel|556.0",
-    "fecha_busqueda": "2026-12-29T19:22:39.437491-03:00"
-  },
-  "Bariloche|2027-02-28|2027-03-05|Alma Del Lago Suites & Spa|558.0": {
-    "destino": "Bariloche",
-    "bandera": "🇦🇷",
-    "salida": "2027-02-28",
-    "regreso": "2027-03-05",
-    "noches": 5,
-    "hotel": "Alma Del Lago Suites & Spa",
-    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312848-d2040034-Reviews-Alma_Del_Lago_Suites_Spa-San_Carlos_de_Bariloche_Province_of_Rio_Negro_Patagonia.html",
-    "proveedor": "Vio.com",
-    "vuelo_usd": 258.0,
-    "hotel_usd": 300.0,
-    "total_usd": 558.0,
-    "total_ars": 1200537.0,
-    "id": "Bariloche|2027-02-28|2027-03-05|Alma Del Lago Suites & Spa|558.0",
-    "fecha_busqueda": "2026-12-28T07:40:31.729453-03:00"
+    "fecha_busqueda": "2026-12-29T21:26:17.151999-03:00"
   },
   "Córdoba|2027-01-19|2027-01-26|NH Córdoba Urbano|558.0": {
     "destino": "Córdoba",
@@ -1085,7 +1037,7 @@
     "total_usd": 570.0,
     "total_ars": 1226355.0,
     "id": "Córdoba|2027-01-19|2027-01-26|Gran Hotel Victoria|570.0",
-    "fecha_busqueda": "2026-12-29T19:22:39.437491-03:00"
+    "fecha_busqueda": "2026-12-29T21:26:17.151999-03:00"
   },
   "Córdoba|2027-01-19|2027-01-26|Gran Hotel Victoria|572.0": {
     "destino": "Córdoba",
@@ -1181,7 +1133,7 @@
     "total_usd": 586.0,
     "total_ars": 1260779.0,
     "id": "Córdoba|2027-02-16|2027-02-23|Amerian Cordoba|586.0",
-    "fecha_busqueda": "2026-12-29T19:22:39.437491-03:00"
+    "fecha_busqueda": "2026-12-29T21:26:17.151999-03:00"
   },
   "Córdoba|2027-01-17|2027-01-24|Amerian Cordoba|588.0": {
     "destino": "Córdoba",
@@ -1213,7 +1165,7 @@
     "total_usd": 588.0,
     "total_ars": 1265082.0,
     "id": "Córdoba|2027-02-17|2027-02-24|Amerian Cordoba|588.0",
-    "fecha_busqueda": "2026-12-29T19:22:39.437491-03:00"
+    "fecha_busqueda": "2026-12-29T21:26:17.151999-03:00"
   },
   "Santiago de Chile|2027-01-25|2027-01-31|Hostal Providencia|588.0": {
     "destino": "Santiago de Chile",
@@ -1421,7 +1373,7 @@
     "total_usd": 600.0,
     "total_ars": 1290900.0,
     "id": "Córdoba|2027-02-16|2027-02-23|Amérian Executive Córdoba Hotel|600.0",
-    "fecha_busqueda": "2026-12-29T19:22:39.437491-03:00"
+    "fecha_busqueda": "2026-12-29T21:26:17.151999-03:00"
   },
   "Puerto Iguazú|2027-02-15|2027-02-22|Grand Crucero Iguazu Hotel|601.0": {
     "destino": "Puerto Iguazú",
@@ -1453,7 +1405,7 @@
     "total_usd": 601.0,
     "total_ars": 1293051.5,
     "id": "Mendoza|2027-02-02|2027-02-07|Amérian Executive Mendoza Hotel|601.0",
-    "fecha_busqueda": "2026-12-29T15:31:23.846161-03:00"
+    "fecha_busqueda": "2026-12-29T21:26:17.151999-03:00"
   },
   "Córdoba|2027-01-17|2027-01-24|Amérian Executive Córdoba Hotel|602.0": {
     "destino": "Córdoba",
@@ -1501,7 +1453,7 @@
     "total_usd": 603.0,
     "total_ars": 1297354.5,
     "id": "Santiago de Chile|2027-02-20|2027-02-27|Nobile Hotel Estacion Central|603.0",
-    "fecha_busqueda": "2026-12-29T19:22:39.437491-03:00"
+    "fecha_busqueda": "2026-12-29T21:26:17.151999-03:00"
   },
   "Córdoba|2027-01-19|2027-01-26|Gran Hotel Victoria|605.0": {
     "destino": "Córdoba",
@@ -1533,7 +1485,7 @@
     "total_usd": 609.0,
     "total_ars": 1310263.5,
     "id": "Córdoba|2027-02-17|2027-02-24|Amérian Executive Córdoba Hotel|609.0",
-    "fecha_busqueda": "2026-12-29T15:31:23.846161-03:00"
+    "fecha_busqueda": "2026-12-29T21:26:17.151999-03:00"
   },
   "Mendoza|2027-02-18|2027-02-23|Argentino Hotel|613.0": {
     "destino": "Mendoza",
@@ -1575,13 +1527,13 @@
     "noches": 7,
     "hotel": "NH Córdoba Urbano",
     "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312768-d305445-Reviews-NH_Cordoba_Urbano-Cordoba_Province_of_Cordoba_Central_Argentina.html",
-    "proveedor": "ZenHotels.com",
+    "proveedor": "Algotels",
     "vuelo_usd": 152.0,
     "hotel_usd": 462.0,
     "total_usd": 614.0,
     "total_ars": 1321021.0,
     "id": "Córdoba|2027-02-16|2027-02-23|NH Córdoba Urbano|614.0",
-    "fecha_busqueda": "2026-12-29T19:22:39.437491-03:00"
+    "fecha_busqueda": "2026-12-29T21:26:17.151999-03:00"
   },
   "Córdoba|2027-02-17|2027-02-24|NH Córdoba Urbano|616.0": {
     "destino": "Córdoba",
@@ -1597,6 +1549,54 @@
     "total_usd": 616.0,
     "total_ars": 1325324.0,
     "id": "Córdoba|2027-02-17|2027-02-24|NH Córdoba Urbano|616.0",
-    "fecha_busqueda": "2026-12-29T19:22:39.437491-03:00"
+    "fecha_busqueda": "2026-12-29T21:26:17.151999-03:00"
+  },
+  "Santiago de Chile|2027-01-20|2027-01-25|Nobile Hotel Estacion Central|630.0": {
+    "destino": "Santiago de Chile",
+    "bandera": "🇨🇱",
+    "salida": "2027-01-20",
+    "regreso": "2027-01-25",
+    "noches": 5,
+    "hotel": "Nobile Hotel Estacion Central",
+    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g294305-d17766285-Reviews-Nobile_Hotel_Estacion_Central-Santiago_Santiago_Metropolitan_Region.html",
+    "proveedor": "ZenHotels.com",
+    "vuelo_usd": 430.0,
+    "hotel_usd": 200.0,
+    "total_usd": 630.0,
+    "total_ars": 1355445.0,
+    "id": "Santiago de Chile|2027-01-20|2027-01-25|Nobile Hotel Estacion Central|630.0",
+    "fecha_busqueda": "2026-12-29T21:26:17.151999-03:00"
+  },
+  "Mendoza|2027-02-02|2027-02-07|Argentino Hotel|651.0": {
+    "destino": "Mendoza",
+    "bandera": "🇦🇷",
+    "salida": "2027-02-02",
+    "regreso": "2027-02-07",
+    "noches": 5,
+    "hotel": "Argentino Hotel",
+    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312781-d488821-Reviews-Argentino_Hotel-Mendoza_Province_of_Mendoza_Cuyo.html",
+    "proveedor": "ZenHotels.com",
+    "vuelo_usd": 296.0,
+    "hotel_usd": 355.0,
+    "total_usd": 651.0,
+    "total_ars": 1400626.5,
+    "id": "Mendoza|2027-02-02|2027-02-07|Argentino Hotel|651.0",
+    "fecha_busqueda": "2026-12-29T21:26:17.151999-03:00"
+  },
+  "Mendoza|2027-02-18|2027-02-23|Argentino Hotel|651.0": {
+    "destino": "Mendoza",
+    "bandera": "🇦🇷",
+    "salida": "2027-02-18",
+    "regreso": "2027-02-23",
+    "noches": 5,
+    "hotel": "Argentino Hotel",
+    "hotel_url": "https://www.tripadvisor.com/Hotel_Review-g312781-d488821-Reviews-Argentino_Hotel-Mendoza_Province_of_Mendoza_Cuyo.html",
+    "proveedor": "ZenHotels.com",
+    "vuelo_usd": 296.0,
+    "hotel_usd": 355.0,
+    "total_usd": 651.0,
+    "total_ars": 1400626.5,
+    "id": "Mendoza|2027-02-18|2027-02-23|Argentino Hotel|651.0",
+    "fecha_busqueda": "2026-12-29T21:26:17.151999-03:00"
   }
 }
